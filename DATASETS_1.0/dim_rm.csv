@@ -1,0 +1,217 @@
+rm_emp_id,rm_name,grade_band,band_title,numeric_tier,branch_id,branch_city,region,doj,reports_to_emp_id
+1830453,Vijay Murthy,D1,Off-role Employee,Junior,IDFB0548363,Chennai,South,2020-10-02,495640.0
+1494367,Poonam Kumar,D1,Off-role Employee,Junior,IDFB0521154,Jaipur,North,2023-07-10,394979.0
+1477250,Rupa Patil,D1,Off-role Employee,Junior,IDFB0765100,Kochi,South,2017-07-01,495640.0
+802236,Meena Das,D1,Off-role Employee,Junior,IDFB0223514,Bangalore,South,2017-11-04,364830.0
+1503742,Dinesh Kamath,D1,Off-role Employee,Junior,IDFB0428988,Pune,West,2014-04-05,481432.0
+1607836,Rahul Mehta,D1,Off-role Employee,Junior,IDFB0800675,Pune,West,2021-09-27,474943.0
+556712,Sushma Chandra,D1,Off-role Employee,Junior,IDFB0126739,Surat,West,2024-12-21,382931.0
+1960030,Neha Kamath,D1,Off-role Employee,Junior,IDFB0698646,Bangalore,South,2018-02-11,364830.0
+1245948,Naresh Shetty,D1,Off-role Employee,Junior,IDFB0832948,Kolkata,East,2020-01-28,430629.0
+1191357,Naresh Modi,D1,Off-role Employee,Junior,IDFB0165271,Kochi,South,2023-02-06,434187.0
+1002032,Vimala Das,D1,Off-role Employee,Junior,IDFB0185831,Kolkata,East,2023-01-04,358543.0
+919258,Gopal Naidu,D1,Off-role Employee,Junior,IDFB0685184,Pune,West,2017-12-27,383767.0
+558588,Pooja Patil,D1,Off-role Employee,Junior,IDFB0139317,Mumbai,West,2016-11-27,481432.0
+1952323,Tanuja Murthy,D1,Off-role Employee,Junior,IDFB0185831,Kolkata,East,2019-01-06,430629.0
+1264696,Mohan Verma,D1,Off-role Employee,Junior,IDFB0274447,Jaipur,North,2015-02-23,458758.0
+1485829,Lakshmi Krishnan,D1,Off-role Employee,Junior,IDFB0685184,Pune,West,2016-04-17,413363.0
+1808762,Rohit Ghosh,D1,Off-role Employee,Junior,IDFB0604913,Kochi,South,2014-01-08,495640.0
+1869394,Sunil Banerjee,D1,Off-role Employee,Junior,IDFB0604913,Kochi,South,2021-03-19,495640.0
+1885348,Poonam Sarkar,D2,BDM (New),Junior,IDFB0223514,Bangalore,South,2018-05-11,495640.0
+1502507,Prakash Trivedi,D2,BDM (New),Junior,IDFB0141111,Pune,West,2022-11-07,443393.0
+681927,Satish Kulkarni,D2,BDM (New),Junior,IDFB0620625,Jaipur,North,2018-07-03,350600.0
+833145,Usha Rao,D2,BDM (New),Junior,IDFB0223514,Bangalore,South,2014-04-23,354615.0
+1739023,Sudha Banerjee,D2,BDM (New),Junior,IDFB0548363,Chennai,South,2021-05-10,495640.0
+1782562,Mohit Patil,D2,BDM (New),Junior,IDFB0657549,Chennai,South,2021-05-16,364830.0
+826972,Tarun Gowda,D2,BDM (New),Junior,IDFB0274447,Jaipur,North,2015-06-21,401322.0
+529869,Meena Kamath,D2,BDM (New),Junior,IDFB0325127,Mumbai,West,2022-05-28,399648.0
+1409764,Girish Roy,D2,BDM (New),Junior,IDFB0846702,Hyderabad,South,2023-10-20,352537.0
+558707,Vijay Sinha,D2,BDM (New),Junior,IDFB0181390,Pune,West,2017-04-14,443393.0
+1004447,Rashmi Rajan,D2,BDM (New),Junior,IDFB0165271,Kochi,South,2016-11-28,495640.0
+1378733,Ravi Singh,D2,BDM (New),Junior,IDFB0126739,Surat,West,2024-03-16,372254.0
+1460833,Vivek Roy,D2,BDM (New),Junior,IDFB0571007,Jaipur,North,2024-02-21,355823.0
+1382121,Shyam Rao,D2,BDM (New),Junior,IDFB0170619,Kochi,South,2019-12-19,434187.0
+1597872,Beena Patel,D2,BDM (New),Junior,IDFB0548363,Chennai,South,2023-10-16,411818.0
+884005,Tanuja Sharma,D2,BDM (New),Junior,IDFB0231587,Chandigarh,North,2022-09-14,316253.0
+861437,Manoj Patil,D2,BDM (New),Junior,IDFB0548363,Chennai,South,2020-12-10,352537.0
+1667013,Deepa Rajan,D2,BDM (New),Junior,IDFB0202163,Hyderabad,South,2021-08-26,495640.0
+1613013,Pallavi Patil,D2,BDM (New),Junior,IDFB0170619,Kochi,South,2022-10-18,354615.0
+1675026,Deepa Pillai,D2,BDM (New),Junior,IDFB0687472,Bangalore,South,2016-02-23,352537.0
+588497,Arjun Hegde,D2,BDM (New),Junior,IDFB0706020,Ahmedabad,West,2019-01-27,328575.0
+558438,Ramesh Shukla,D2,BDM (New),Junior,IDFB0318054,Surat,West,2017-08-26,399648.0
+1771162,Beena Mishra,D3,Assistant Manager,Junior,IDFB0165271,Kochi,South,2021-10-08,354615.0
+1448637,Beena Shetty,D3,Assistant Manager,Junior,IDFB0706020,Ahmedabad,West,2023-01-20,429222.0
+1564832,Seema Walia,D3,Assistant Manager,Junior,IDFB0604913,Kochi,South,2019-11-14,495640.0
+1673385,Lakshmi Ghosh,D3,Assistant Manager,Junior,IDFB0428988,Pune,West,2019-01-08,443393.0
+1373751,Poonam Dubey,D3,Assistant Manager,Junior,IDFB0846702,Hyderabad,South,2018-12-16,411818.0
+652140,Ajay Trivedi,D3,Assistant Manager,Junior,IDFB0851438,Ahmedabad,West,2014-10-27,399648.0
+1903984,Arun Mukherjee,D3,Assistant Manager,Junior,IDFB0181390,Pune,West,2015-05-17,443393.0
+1849429,Rahul Mehta,D3,Assistant Manager,Junior,IDFB0548363,Chennai,South,2016-11-02,300752.0
+1480913,Naresh Das,D3,Assistant Manager,Junior,IDFB0846702,Hyderabad,South,2024-09-06,411818.0
+1335205,Nilesh Joshi,D3,Assistant Manager,Junior,IDFB0423466,Bangalore,South,2021-06-28,411818.0
+838618,Padma Hegde,D3,Assistant Manager,Junior,IDFB0901710,Pune,West,2018-07-13,474943.0
+1383480,Lakshmi Murthy,D3,Assistant Manager,Junior,IDFB0184495,Jaipur,North,2017-07-28,355823.0
+1267458,Amit Krishnan,D3,Assistant Manager,Junior,IDFB0698646,Bangalore,South,2020-03-19,343419.0
+1423707,Amit Pandey,D3,Assistant Manager,Junior,IDFB0640531,Chandigarh,North,2017-09-19,351305.0
+1808469,Divya Hegde,D3,Assistant Manager,Junior,IDFB0170619,Kochi,South,2024-10-10,411818.0
+736663,Kamala Mitra,D3,Assistant Manager,Junior,IDFB0164867,Delhi,North,2015-03-06,486655.0
+1056928,Sanjay Reddy,D3,Assistant Manager,Junior,IDFB0223514,Bangalore,South,2024-02-28,411818.0
+1067166,Ravi Roy,D3,Assistant Manager,Junior,IDFB0355953,Kolkata,East,2018-09-26,360505.0
+1351334,Rekha Shetty,D3,Assistant Manager,Junior,IDFB0428988,Pune,West,2024-04-22,399648.0
+1696624,Varsha Walia,D3,Assistant Manager,Junior,IDFB0299868,Kochi,South,2017-09-01,354615.0
+1085236,Deepa Banerjee,D3,Assistant Manager,Junior,IDFB0698646,Bangalore,South,2021-09-19,354615.0
+1391954,Kavita Shah,D3,Assistant Manager,Junior,IDFB0355953,Kolkata,East,2024-07-10,358543.0
+1830516,Sita Banerjee,D3,Assistant Manager,Junior,IDFB0325127,Mumbai,West,2016-12-03,383767.0
+1775440,Naresh Nair,D3,Assistant Manager,Junior,IDFB0223514,Bangalore,South,2016-12-19,352537.0
+1451632,Priya Krishnan,E1,New RM,Junior,IDFB0202163,Hyderabad,South,2020-03-15,343419.0
+1061742,Aarti Rao,E1,New RM,Junior,IDFB0344670,Lucknow,North,2014-06-26,461737.0
+1988006,Ajay Kumar,E1,New RM,Junior,IDFB0318904,Kochi,South,2024-11-13,343419.0
+1049234,Suresh Agarwal,E1,New RM,Junior,IDFB0914983,Chennai,South,2016-04-06,352537.0
+1818418,Smita Kamath,E1,New RM,Junior,IDFB0398420,Ahmedabad,West,2022-07-08,382931.0
+1108091,Latha Hegde,E1,New RM,Junior,IDFB0800675,Pune,West,2021-07-16,493758.0
+1067326,Sunil Banerjee,E1,New RM,Junior,IDFB0917710,Kolkata,East,2014-03-16,430629.0
+577488,Priya Patel,E1,New RM,Junior,IDFB0958105,Pune,West,2022-03-22,474943.0
+1655633,Girish Hegde,E1,New RM,Junior,IDFB0165271,Kochi,South,2019-04-29,411818.0
+1437543,Meena Khanna,E1,New RM,Junior,IDFB0927425,Pune,West,2023-03-09,399648.0
+1876800,Varsha Shetty,E1,New RM,Junior,IDFB0608520,Lucknow,North,2023-05-12,307938.0
+1562597,Smita Walia,E1,New RM,Junior,IDFB0258647,Lucknow,North,2016-05-31,410148.0
+1218703,Lakshmi Ghosh,E1,New RM,Junior,IDFB0685184,Pune,West,2023-11-22,426272.0
+1348712,Sunil Singh,E1,New RM,Junior,IDFB0846702,Hyderabad,South,2023-05-22,354615.0
+529895,Kavita Bajaj,E1,New RM,Junior,IDFB0674351,Hyderabad,South,2022-04-23,495640.0
+1403328,Dinesh Singh,E1,New RM,Junior,IDFB0958105,Pune,West,2014-12-13,413363.0
+1561039,Karthik Desai,E1,New RM,Junior,IDFB0391335,Jaipur,North,2016-09-19,307938.0
+594869,Anil Agarwal,E1,New RM,Junior,IDFB0961850,Ahmedabad,West,2015-10-08,493758.0
+1434961,Rajesh Menon,E1,New RM,Junior,IDFB0778563,Ahmedabad,West,2018-01-31,383767.0
+1647296,Nirmala Pillai,E1,New RM,Junior,IDFB0620625,Jaipur,North,2014-05-22,398011.0
+956897,Hemlata Agarwal,E1,New RM,Junior,IDFB0398420,Ahmedabad,West,2014-01-05,399648.0
+1300329,Mohan Patil,E1,New RM,Junior,IDFB0620625,Jaipur,North,2017-02-16,316253.0
+1875769,Lakshmi Pillai,E1,New RM,Junior,IDFB0165271,Kochi,South,2019-08-30,354615.0
+690529,Neha Roy,E1,New RM,Junior,IDFB0160816,Mumbai,West,2015-01-03,429222.0
+1337835,Rashmi Reddy,E1,New RM,Junior,IDFB0657549,Chennai,South,2018-06-02,364830.0
+1128403,Arun Bajaj,E1,New RM,Junior,IDFB0325127,Mumbai,West,2016-08-11,426272.0
+1728057,Sushma Chakraborty,E1,New RM,Junior,IDFB0223514,Bangalore,South,2022-06-02,300752.0
+1878969,Mohit Pandey,E1,New RM,Junior,IDFB0548363,Chennai,South,2022-07-28,411818.0
+1536393,Rekha Bhat,E1,New RM,Junior,IDFB0504531,Ahmedabad,West,2022-02-14,493758.0
+591830,Beena Bajaj,E1,New RM,Junior,IDFB0657549,Chennai,South,2018-10-25,343419.0
+792149,Sushma Dey,E1,New RM,Junior,IDFB0165271,Kochi,South,2019-08-28,411818.0
+533721,Vivek Banerjee,E1,New RM,Junior,IDFB0743898,Surat,West,2024-01-06,383767.0
+678450,Sunita Reddy,E1,New RM,Junior,IDFB0685184,Pune,West,2015-06-30,383767.0
+720025,Rakesh Ghosh,E1,New RM,Junior,IDFB0521154,Jaipur,North,2019-01-23,306358.0
+606494,Amit Bajaj,E1,New RM,Junior,IDFB0318054,Surat,West,2019-12-17,372254.0
+1526124,Neha Sharma,E1,New RM,Junior,IDFB0927425,Pune,West,2019-02-15,429222.0
+1554806,Yogesh Iyer,E1,New RM,Junior,IDFB0164867,Delhi,North,2021-05-24,486655.0
+638517,Hemant Menon,E1,New RM,Junior,IDFB0318904,Kochi,South,2023-01-28,495640.0
+1056915,Ajay Sen,E1,New RM,Junior,IDFB0705136,Delhi,North,2022-06-26,350600.0
+983888,Anil Naidu,E1,New RM,Junior,IDFB0800675,Pune,West,2023-06-26,413363.0
+660935,Rupa Sarkar,E1,New RM,Junior,IDFB0391335,Jaipur,North,2021-09-01,313589.0
+598036,Rohit Bajaj,E1,New RM,Junior,IDFB0814328,Ahmedabad,West,2021-03-17,481432.0
+662470,Mohit Mehta,E2,Existing / Portfolio RM,Junior,IDFB0141111,Pune,West,2017-09-20,383767.0
+1866366,Arun Modi,E2,Existing / Portfolio RM,Junior,IDFB0958105,Pune,West,2020-05-14,474943.0
+526149,Rupa Singh,E2,Existing / Portfolio RM,Junior,IDFB0846702,Hyderabad,South,2019-06-13,300752.0
+1909289,Arjun Walia,E2,Existing / Portfolio RM,Junior,IDFB0778563,Ahmedabad,West,2016-06-10,426272.0
+1109970,Gopal Bhat,E2,Existing / Portfolio RM,Junior,IDFB0765100,Kochi,South,2019-03-19,343419.0
+1477984,Poonam Basu,E2,Existing / Portfolio RM,Junior,IDFB0747592,Chandigarh,North,2020-02-28,350600.0
+1153629,Mohan Paul,E2,Existing / Portfolio RM,Junior,IDFB0141111,Pune,West,2019-04-22,383767.0
+1107311,Anil Nair,E2,Existing / Portfolio RM,Junior,IDFB0325127,Mumbai,West,2023-03-13,481432.0
+1442566,Sanjay Pandey,E2,Existing / Portfolio RM,Junior,IDFB0165271,Kochi,South,2016-05-09,352537.0
+656474,Vivek Iyer,E2,Existing / Portfolio RM,Junior,IDFB0800675,Pune,West,2015-08-04,382931.0
+1049053,Rahul Rao,E2,Existing / Portfolio RM,Junior,IDFB0318904,Kochi,South,2020-10-07,300752.0
+1086296,Ashok Bose,E2,Existing / Portfolio RM,Junior,IDFB0299868,Kochi,South,2018-02-04,434187.0
+1544146,Nilesh Dubey,E2,Existing / Portfolio RM,Junior,IDFB0685184,Pune,West,2014-04-12,383767.0
+507529,Nilesh Arora,E2,Existing / Portfolio RM,Junior,IDFB0914983,Chennai,South,2019-01-21,352537.0
+1133237,Manoj Yadav,E2,Existing / Portfolio RM,Junior,IDFB0343224,Lucknow,North,2017-11-09,486655.0
+1162863,Poonam Ghosh,E2,Existing / Portfolio RM,Junior,IDFB0391335,Jaipur,North,2017-09-19,455923.0
+1180625,Radha Ghosh,E2,Existing / Portfolio RM,Junior,IDFB0160816,Mumbai,West,2018-06-20,383767.0
+910498,Priya Basu,E2,Existing / Portfolio RM,Junior,IDFB0202163,Hyderabad,South,2022-04-19,411818.0
+1031024,Shilpa Nair,E2,Existing / Portfolio RM,Junior,IDFB0961850,Ahmedabad,West,2018-05-29,328575.0
+1735593,Kavita Tiwari,E2,Existing / Portfolio RM,Junior,IDFB0243577,Jaipur,North,2024-05-18,306358.0
+1077042,Suresh Shah,E2,Existing / Portfolio RM,Junior,IDFB0112649,Lucknow,North,2015-02-21,455923.0
+1888268,Karthik Bajaj,E2,Existing / Portfolio RM,Junior,IDFB0757911,Delhi,North,2024-06-29,306358.0
+1022871,Sanjay Trivedi,E2,Existing / Portfolio RM,Junior,IDFB0548363,Chennai,South,2019-09-24,352537.0
+898142,Shilpa Mukherjee,E2,Existing / Portfolio RM,Junior,IDFB0851438,Ahmedabad,West,2024-09-21,481432.0
+560841,Vimala Sarkar,E2,Existing / Portfolio RM,Junior,IDFB0112649,Lucknow,North,2023-10-27,306358.0
+1651814,Venkat Sen,E2,Existing / Portfolio RM,Junior,IDFB0173731,Surat,West,2014-11-27,399648.0
+1361690,Latha Modi,E2,Existing / Portfolio RM,Junior,IDFB0757911,Delhi,North,2022-06-10,484720.0
+1851594,Karthik Naidu,E2,Existing / Portfolio RM,Junior,IDFB0846702,Hyderabad,South,2014-07-20,334788.0
+766991,Usha Patil,E2,Existing / Portfolio RM,Junior,IDFB0173731,Surat,West,2018-08-27,493758.0
+1090864,Arun Menon,E2,Existing / Portfolio RM,Junior,IDFB0184495,Jaipur,North,2022-04-16,355823.0
+1351882,Ajay Chandra,E2,Existing / Portfolio RM,Junior,IDFB0428988,Pune,West,2019-06-03,429222.0
+1902734,Satish Kumar,E2,Existing / Portfolio RM,Junior,IDFB0318054,Surat,West,2015-11-17,328575.0
+657644,Venkat Hegde,E2,Existing / Portfolio RM,Junior,IDFB0914983,Chennai,South,2024-02-28,411818.0
+1654244,Naresh Shukla,E2,Existing / Portfolio RM,Junior,IDFB0519894,Kochi,South,2024-03-01,411818.0
+1443635,Girija Rao,E2,Existing / Portfolio RM,Junior,IDFB0620625,Jaipur,North,2020-02-22,458758.0
+1011884,Sita Agarwal,E2,Existing / Portfolio RM,Junior,IDFB0185831,Kolkata,East,2017-11-01,358543.0
+691038,Ganesh Pillai,E2,Existing / Portfolio RM,Junior,IDFB0318054,Surat,West,2018-02-17,474943.0
+1694574,Lakshmi Mitra,E2,Existing / Portfolio RM,Junior,IDFB0428988,Pune,West,2014-03-24,328575.0
+1302869,Bala Das,E2,Existing / Portfolio RM,Junior,IDFB0790504,Lucknow,North,2019-11-17,310656.0
+1290344,Sanjay Krishnan,E2,Existing / Portfolio RM,Junior,IDFB0800675,Pune,West,2022-06-08,481432.0
+1544687,Pooja Naik,E2,Existing / Portfolio RM,Junior,IDFB0711316,Delhi,North,2024-11-07,458758.0
+763976,Shyam Kamath,E2,Existing / Portfolio RM,Junior,IDFB0521154,Jaipur,North,2021-01-22,313589.0
+694192,Sanjay Basu,E2,Existing / Portfolio RM,Junior,IDFB0181390,Pune,West,2016-10-14,474943.0
+1338351,Latha Trivedi,E2,Existing / Portfolio RM,Junior,IDFB0243577,Jaipur,North,2024-09-12,313589.0
+545739,Ravi Reddy,E2,Existing / Portfolio RM,Junior,IDFB0398420,Ahmedabad,West,2018-10-08,413363.0
+1731398,Nilesh Sharma,E2,Existing / Portfolio RM,Junior,IDFB0786782,Chandigarh,North,2014-10-27,401322.0
+1607005,Sudha Shukla,E2,Existing / Portfolio RM,Junior,IDFB0258647,Lucknow,North,2016-10-14,410148.0
+969343,Rekha Mehta,E2,Existing / Portfolio RM,Junior,IDFB0687472,Bangalore,South,2019-11-10,352537.0
+1970111,Anil Iyer,E2,Existing / Portfolio RM,Junior,IDFB0687472,Bangalore,South,2020-03-08,300752.0
+502864,Ravi Verma,E2,Existing / Portfolio RM,Junior,IDFB0761259,Delhi,North,2020-05-21,310656.0
+1853723,Arun Rao,E2,Existing / Portfolio RM,Junior,IDFB0190122,Mumbai,West,2021-01-10,429222.0
+1607827,Padma Walia,E2,Existing / Portfolio RM,Junior,IDFB0958105,Pune,West,2022-07-26,481432.0
+708550,Kavita Chandra,E2,Existing / Portfolio RM,Junior,IDFB0955770,Bangalore,South,2019-11-19,495640.0
+1313866,Neha Verma,E2,Existing / Portfolio RM,Junior,IDFB0185831,Kolkata,East,2022-11-12,358543.0
+521939,Yogesh Chandra,E2,Existing / Portfolio RM,Junior,IDFB0160816,Mumbai,West,2019-03-02,372254.0
+382931,Seema Patil,E3,Team Lead,SeniorMid,IDFB0706020,Ahmedabad,West,2019-11-26,11770.0
+443393,Seema Patel,E3,Team Lead,SeniorMid,IDFB0700861,Pune,West,2024-10-09,11770.0
+484720,Smita Singh,E3,Team Lead,SeniorMid,IDFB0790504,Lucknow,North,2014-03-31,8675.0
+430629,Manju Iyer,E3,Team Lead,SeniorMid,IDFB0185831,Kolkata,East,2016-11-19,13693.0
+474943,Girija Paul,E3,Team Lead,SeniorMid,IDFB0685184,Pune,West,2018-02-25,10716.0
+429222,Vikram Walia,E3,Team Lead,SeniorMid,IDFB0685184,Pune,West,2017-10-16,11770.0
+394979,Satish Mishra,E3,Team Lead,SeniorMid,IDFB0344670,Lucknow,North,2014-01-28,23326.0
+493758,Shyam Nair,E3,Team Lead,SeniorMid,IDFB0961850,Ahmedabad,West,2016-04-20,9527.0
+352537,Smita Chatterjee,E3,Team Lead,SeniorMid,IDFB0519894,Kochi,South,2023-03-13,28550.0
+360505,Sudha Verma,E3,Team Lead,SeniorMid,IDFB0185831,Kolkata,East,2016-12-21,13693.0
+328575,Aarti Naidu,E3,Team Lead,SeniorMid,IDFB0961850,Ahmedabad,West,2020-11-03,19624.0
+358543,Nilesh Yadav,E3,Team Lead,SeniorMid,IDFB0355953,Kolkata,East,2024-03-17,13693.0
+455923,Manoj Paul,E3,Team Lead,SeniorMid,IDFB0711316,Delhi,North,2018-05-31,23326.0
+355823,Sunita Desai,E3,Team Lead,SeniorMid,IDFB0757911,Delhi,North,2015-08-05,8675.0
+313589,Deepa Agarwal,E3,Team Lead,SeniorMid,IDFB0344670,Lucknow,North,2018-05-31,23326.0
+486655,Ganesh Sen,E3,Team Lead,SeniorMid,IDFB0824035,Chandigarh,North,2015-04-09,23326.0
+343419,Harish Mishra,E3,Team Lead,SeniorMid,IDFB0223514,Bangalore,South,2016-01-30,28550.0
+495640,Sudha Reddy,E3,Team Lead,SeniorMid,IDFB0318904,Kochi,South,2017-07-01,28550.0
+398011,Harish Shukla,E3,Team Lead,SeniorMid,IDFB0391335,Jaipur,North,2015-11-25,23326.0
+300752,Mohan Shah,E3,Team Lead,SeniorMid,IDFB0687472,Bangalore,South,2014-11-27,28550.0
+410148,Poonam Gowda,E3,Team Lead,SeniorMid,IDFB0274447,Jaipur,North,2024-10-24,23326.0
+399648,Hemlata Chatterjee,E3,Team Lead,SeniorMid,IDFB0800675,Pune,West,2023-03-20,9527.0
+413363,Sita Singh,E3,Team Lead,SeniorMid,IDFB0398420,Ahmedabad,West,2021-11-28,19624.0
+351305,Shilpa Shetty,E3,Team Lead,SeniorMid,IDFB0786782,Chandigarh,North,2024-04-24,8675.0
+350600,Nirmala Tiwari,E3,Team Lead,SeniorMid,IDFB0824035,Chandigarh,North,2022-04-09,8675.0
+307938,Bala Pillai,E3,Team Lead,SeniorMid,IDFB0786782,Chandigarh,North,2023-02-08,8675.0
+310656,Rakesh Reddy,F1,Cluster Head (CH),SeniorMid,IDFB0343224,Lucknow,North,2019-03-16,8675.0
+316253,Vijay Mishra,F1,Cluster Head (CH),SeniorMid,IDFB0164867,Delhi,North,2022-05-19,23326.0
+458758,Radha Tiwari,F1,Cluster Head (CH),SeniorMid,IDFB0164867,Delhi,North,2017-01-20,8675.0
+461737,Anita Menon,F1,Cluster Head (CH),SeniorMid,IDFB0620625,Jaipur,North,2022-05-16,23326.0
+372254,Arun Sharma,F1,Cluster Head (CH),SeniorMid,IDFB0851438,Ahmedabad,West,2022-02-03,11770.0
+306358,Kamala Gupta,F1,Cluster Head (CH),SeniorMid,IDFB0164867,Delhi,North,2019-05-01,23326.0
+401322,Vijay Sarkar,F1,Cluster Head (CH),SeniorMid,IDFB0747592,Chandigarh,North,2018-10-28,8675.0
+334788,Varsha Agarwal,F1,Cluster Head (CH),SeniorMid,IDFB0519894,Kochi,South,2014-02-05,28550.0
+481432,Rekha Desai,F1,Cluster Head (CH),SeniorMid,IDFB0567288,Ahmedabad,West,2016-08-25,11770.0
+383767,Anil Tiwari,F1,Cluster Head (CH),SeniorMid,IDFB0504531,Ahmedabad,West,2022-10-16,19624.0
+434187,Lakshmi Dubey,F1,Cluster Head (CH),SeniorMid,IDFB0223514,Bangalore,South,2022-06-11,28550.0
+364830,Bala Nair,F1,Cluster Head (CH),SeniorMid,IDFB0914983,Chennai,South,2021-04-14,28550.0
+426272,Tarun Shetty,F1,Cluster Head (CH),SeniorMid,IDFB0190122,Mumbai,West,2017-08-27,11770.0
+411818,Meena Nair,F1,Cluster Head (CH),SeniorMid,IDFB0914983,Chennai,South,2016-12-20,28550.0
+354615,Arjun Yadav,F1,Cluster Head (CH),SeniorMid,IDFB0223514,Bangalore,South,2019-08-04,28550.0
+8675,Kamala Rao,F2,Regional Head (RH),Regional,IDFB0824035,Chandigarh,North,2018-09-04,17716.0
+23326,Ajay Das,F2,Regional Head (RH),Regional,IDFB0640531,Chandigarh,North,2020-01-15,5461.0
+28550,Divya Bhat,F2,Regional Head (RH),Regional,IDFB0202163,Hyderabad,South,2017-02-18,5461.0
+11770,Shilpa Menon,F2,Regional Head (RH),Regional,IDFB0743898,Surat,West,2022-04-12,17716.0
+9527,Santosh Pillai,F2,Regional Head (RH),Regional,IDFB0428988,Pune,West,2016-01-31,17716.0
+10716,Rekha Bhat,F2,Regional Head (RH),Regional,IDFB0927425,Pune,West,2023-12-01,17716.0
+13693,Ramesh Dubey,F2,Regional Head (RH),Regional,IDFB0185831,Kolkata,East,2016-10-27,17716.0
+19624,Sushma Verma,F2,Regional Head (RH),Regional,IDFB0927425,Pune,West,2021-04-14,5461.0
+24408,Sudha Reddy,F3,Zonal Head (ZH),Regional,IDFB0423466,Bangalore,South,2015-02-24,5461.0
+18557,Kamala Ghosh,F3,Zonal Head (ZH),Regional,IDFB0160816,Mumbai,West,2019-01-11,17716.0
+4322,Divya Verma,F3,Zonal Head (ZH),Regional,IDFB0676129,Jaipur,North,2015-05-04,5461.0
+9211,Mohit Roy,F3,Zonal Head (ZH),Regional,IDFB0757911,Delhi,North,2020-07-16,17716.0
+5461,Shilpa Hegde,G1,Business Head (BH),Regional,IDFB0185831,Kolkata,East,2023-09-18,
+17716,Tanuja Menon,G1,Business Head (BH),Regional,IDFB0917710,Kolkata,East,2022-09-10,

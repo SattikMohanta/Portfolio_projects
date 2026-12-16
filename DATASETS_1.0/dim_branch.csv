@@ -1,0 +1,75 @@
+branch_id,branch_locality,city,state,region,city_tier,branch_open_date,city_seniority_rank
+IDFB0160816,New Town,Mumbai,Maharashtra,West,Tier1_Metro,2013-04-09,1
+IDFB0632084,Commercial Complex,Mumbai,Maharashtra,West,Tier1_Metro,2013-05-29,2
+IDFB0325127,Station Road,Mumbai,Maharashtra,West,Tier1_Metro,2013-11-05,3
+IDFB0139317,Central Avenue,Mumbai,Maharashtra,West,Tier1_Metro,2015-03-20,4
+IDFB0190122,City Centre,Mumbai,Maharashtra,West,Tier1_Metro,2016-08-26,5
+IDFB0761259,Business District,Delhi,Delhi,North,Tier1_Metro,2013-05-24,1
+IDFB0757911,MG Road,Delhi,Delhi,North,Tier1_Metro,2013-07-05,2
+IDFB0711316,City Centre,Delhi,Delhi,North,Tier1_Metro,2014-05-08,3
+IDFB0164867,Station Road,Delhi,Delhi,North,Tier1_Metro,2015-05-07,4
+IDFB0705136,Market Yard,Delhi,Delhi,North,Tier1_Metro,2016-02-03,5
+IDFB0223514,Civil Lines,Bangalore,Karnataka,South,Tier1_Metro,2013-04-06,1
+IDFB0698646,Ring Road,Bangalore,Karnataka,South,Tier1_Metro,2013-04-12,2
+IDFB0423466,Business District,Bangalore,Karnataka,South,Tier1_Metro,2014-03-29,3
+IDFB0687472,Old City,Bangalore,Karnataka,South,Tier1_Metro,2016-02-15,4
+IDFB0955770,Commercial Complex,Bangalore,Karnataka,South,Tier1_Metro,2017-10-25,5
+IDFB0202163,Industrial Area,Hyderabad,Telangana,South,Tier1_Metro,2014-07-31,1
+IDFB0674351,Market Yard,Hyderabad,Telangana,South,Tier1_Metro,2017-03-15,2
+IDFB0846702,Central Avenue,Hyderabad,Telangana,South,Tier1_Metro,2017-04-06,3
+IDFB0657549,Market Yard,Chennai,Tamil Nadu,South,Tier1_Metro,2014-05-03,1
+IDFB0548363,Main Road,Chennai,Tamil Nadu,South,Tier1_Metro,2017-03-01,2
+IDFB0914983,Industrial Area,Chennai,Tamil Nadu,South,Tier1_Metro,2017-06-21,3
+IDFB0832948,Ring Road,Kolkata,West Bengal,East,Tier1_Metro,2017-01-10,1
+IDFB0917710,Market Yard,Kolkata,West Bengal,East,Tier1_Metro,2017-07-17,2
+IDFB0355953,Model Town,Kolkata,West Bengal,East,Tier1_Metro,2017-08-11,3
+IDFB0185831,Civil Lines,Kolkata,West Bengal,East,Tier1_Metro,2018-04-14,4
+IDFB0141111,Station Road,Pune,Maharashtra,West,Tier2,2017-08-12,1
+IDFB0800675,Old City,Pune,Maharashtra,West,Tier2,2017-09-06,2
+IDFB0181390,Commercial Complex,Pune,Maharashtra,West,Tier2,2017-12-04,3
+IDFB0901710,Business District,Pune,Maharashtra,West,Tier2,2018-07-08,4
+IDFB0685184,Civil Lines,Pune,Maharashtra,West,Tier2,2018-10-10,5
+IDFB0700861,Central Avenue,Pune,Maharashtra,West,Tier2,2018-12-11,6
+IDFB0927425,Industrial Area,Pune,Maharashtra,West,Tier2,2019-06-01,7
+IDFB0958105,Main Road,Pune,Maharashtra,West,Tier2,2020-02-02,8
+IDFB0428988,Market Yard,Pune,Maharashtra,West,Tier2,2020-11-27,9
+IDFB0778563,New Town,Ahmedabad,Gujarat,West,Tier2,2016-05-20,1
+IDFB0706020,Station Road,Ahmedabad,Gujarat,West,Tier2,2017-12-18,2
+IDFB0814328,Ring Road,Ahmedabad,Gujarat,West,Tier2,2018-07-23,3
+IDFB0961850,Main Road,Ahmedabad,Gujarat,West,Tier2,2018-10-14,4
+IDFB0567288,Industrial Area,Ahmedabad,Gujarat,West,Tier2,2019-04-02,5
+IDFB0398420,Old City,Ahmedabad,Gujarat,West,Tier2,2019-05-02,6
+IDFB0851438,MG Road,Ahmedabad,Gujarat,West,Tier2,2019-11-24,7
+IDFB0504531,Model Town,Ahmedabad,Gujarat,West,Tier2,2020-06-20,8
+IDFB0620625,MG Road,Jaipur,Rajasthan,North,Tier2,2017-02-16,1
+IDFB0184495,Market Yard,Jaipur,Rajasthan,North,Tier2,2017-08-28,2
+IDFB0274447,Model Town,Jaipur,Rajasthan,North,Tier2,2017-12-11,3
+IDFB0571007,Ring Road,Jaipur,Rajasthan,North,Tier2,2018-12-12,4
+IDFB0521154,Civil Lines,Jaipur,Rajasthan,North,Tier2,2018-12-29,5
+IDFB0676129,New Town,Jaipur,Rajasthan,North,Tier2,2019-08-04,6
+IDFB0391335,Business District,Jaipur,Rajasthan,North,Tier2,2019-10-09,7
+IDFB0243577,Commercial Complex,Jaipur,Rajasthan,North,Tier2,2020-06-05,8
+IDFB0258647,Industrial Area,Lucknow,Uttar Pradesh,North,Tier3,2019-07-25,1
+IDFB0343224,Business District,Lucknow,Uttar Pradesh,North,Tier3,2020-01-05,2
+IDFB0790504,Market Yard,Lucknow,Uttar Pradesh,North,Tier3,2020-04-30,3
+IDFB0344670,Civil Lines,Lucknow,Uttar Pradesh,North,Tier3,2021-01-31,4
+IDFB0112649,Station Road,Lucknow,Uttar Pradesh,North,Tier3,2021-12-17,5
+IDFB0608520,Gandhi Nagar,Lucknow,Uttar Pradesh,North,Tier3,2022-11-05,6
+IDFB0231587,Commercial Complex,Chandigarh,Chandigarh,North,Tier3,2018-01-09,1
+IDFB0824035,Central Avenue,Chandigarh,Chandigarh,North,Tier3,2018-10-26,2
+IDFB0640531,City Centre,Chandigarh,Chandigarh,North,Tier3,2019-06-23,3
+IDFB0747592,Model Town,Chandigarh,Chandigarh,North,Tier3,2019-08-01,4
+IDFB0786782,New Town,Chandigarh,Chandigarh,North,Tier3,2020-05-08,5
+IDFB0604913,Model Town,Kochi,Kerala,South,Tier3,2019-04-21,1
+IDFB0765100,Commercial Complex,Kochi,Kerala,South,Tier3,2021-07-24,2
+IDFB0519894,Business District,Kochi,Kerala,South,Tier3,2022-10-25,3
+IDFB0165271,Old City,Kochi,Kerala,South,Tier3,2023-02-24,4
+IDFB0299868,Gandhi Nagar,Kochi,Kerala,South,Tier3,2023-05-17,5
+IDFB0170619,Industrial Area,Kochi,Kerala,South,Tier3,2023-11-19,6
+IDFB0318904,Station Road,Kochi,Kerala,South,Tier3,2023-11-27,7
+IDFB0743550,MG Road,Surat,Gujarat,West,Tier3,2019-04-18,1
+IDFB0126739,City Centre,Surat,Gujarat,West,Tier3,2019-07-29,2
+IDFB0173731,Civil Lines,Surat,Gujarat,West,Tier3,2019-08-14,3
+IDFB0318054,Commercial Complex,Surat,Gujarat,West,Tier3,2019-11-29,4
+IDFB0743898,Station Road,Surat,Gujarat,West,Tier3,2020-11-27,5
+IDFB0494505,Central Avenue,Surat,Gujarat,West,Tier3,2022-05-15,6

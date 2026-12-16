@@ -1,0 +1,1051 @@
+cust_id,cust_name,segment,cust_type,constitution,occupation,industry,gstin_flag,annual_turnover_cr,annual_income_lakhs,personal_cibil_score,cmr_rating,kyc_status,onboarding_date,mobile,email,rm_emp_id,branch_id,city
+10106360,Meena Bajaj,Retail,Individual,,Salaried,,N/A,,61.49,727.0,,Fully KYC Compliant,2021-10-24,7034093056,meena96@yahoo.in,1607005,IDFB0258647,Lucknow
+13106220,Aarti Chandra,Retail,Individual,,Self-Employed Professional,,N/A,,20.48,670.0,,Fully KYC Compliant,2018-09-17,9168281264,aarti62@yahoo.in,1502507,IDFB0141111,Pune
+15160601,Manju Singh,Retail,Individual,,Salaried,,N/A,,64.37,745.0,,Fully KYC Compliant,2018-03-16,8366306261,manju21@yahoo.in,1403328,IDFB0958105,Pune
+19693803,Rahul Kulkarni,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,17.17,781.0,,Fully KYC Compliant,2025-03-09,9199582254,rahul30@outlook.com,434187,IDFB0223514,Bangalore
+12882080,Ramesh Gupta,Retail,Individual,,Self-Employed Professional,,N/A,,43.73,725.0,,Fully KYC Compliant,2018-06-28,9509619239,ramesh61@outlook.com,606494,IDFB0318054,Surat
+13290230,Hemant Agarwal,Retail,Individual,,Self-Employed Professional,,N/A,,21.67,496.0,,Fully KYC Compliant,2022-01-11,6233080516,hemant86@yahoo.in,1302869,IDFB0790504,Lucknow
+19228339,Smita Kapoor,Retail,Individual,,Salaried,,N/A,,28.97,488.0,,Fully KYC Compliant,2023-01-05,9200977379,smita68@gmail.com,1866366,IDFB0958105,Pune
+17939295,Vimala Gupta,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,14.4,611.0,,Fully KYC Compliant,2023-08-28,6021581086,vimala93@gmail.com,1869394,IDFB0604913,Kochi
+10433800,Ramesh Modi,Retail,Individual,,Salaried,,N/A,,60.1,551.0,,Fully KYC Compliant,2021-03-25,7315942594,ramesh68@gmail.com,310656,IDFB0343224,Lucknow
+14264121,Shyam Sarkar,Retail,Individual,,Salaried,,N/A,,20.87,813.0,,Fully KYC Compliant,2021-07-30,8032624562,shyam43@gmail.com,1180625,IDFB0160816,Mumbai
+18904025,Suresh Bajaj,Retail,Individual,,Salaried,,N/A,,82.26,837.0,,Fully KYC Compliant,2019-03-05,8865465925,suresh52@gmail.com,1536393,IDFB0504531,Ahmedabad
+17420255,Kamala Agarwal,Retail,Individual,,Self-Employed Professional,,N/A,,64.23,786.0,,Fully KYC Compliant,2021-06-24,8003249668,kamala56@gmail.com,1607827,IDFB0958105,Pune
+12214984,Nilesh Verma,Retail,Individual,,Salaried,,N/A,,56.9,782.0,,Pending Periodic Update,2021-12-24,8185836949,nilesh27@gmail.com,1853723,IDFB0190122,Mumbai
+16144396,Aarti Ghosh,Retail,Individual,,Salaried,,N/A,,16.85,781.0,,Fully KYC Compliant,2023-01-21,6124640085,aarti86@outlook.com,1162863,IDFB0391335,Jaipur
+19705159,Santosh Desai,Retail,Individual,,Self-Employed Professional,,N/A,,63.42,600.0,,Fully KYC Compliant,2018-09-10,6623201098,santosh94@gmail.com,1361690,IDFB0757911,Delhi
+12386837,Bala Mishra,Retail,Individual,,Self-Employed Professional,,N/A,,53.25,753.0,,Fully KYC Compliant,2023-09-15,8140780667,bala20@outlook.com,1361690,IDFB0757911,Delhi
+17591477,Prakash Verma,Retail,Individual,,Salaried,,N/A,,25.18,615.0,,Fully KYC Compliant,2020-12-14,6486844318,prakash11@gmail.com,1409764,IDFB0846702,Hyderabad
+14368262,Ajay Ghosh,Retail,Individual,,Salaried,,N/A,,20.42,800.0,,Fully KYC Compliant,2021-09-07,7687780063,ajay83@yahoo.in,461737,IDFB0620625,Jaipur
+13556202,Satish Modi,Retail,Individual,,Salaried,,N/A,,10.3,896.0,,Fully KYC Compliant,2018-04-21,6192520002,satish98@outlook.com,1338351,IDFB0243577,Jaipur
+10715487,Ramesh Das,Retail,Individual,,Salaried,,N/A,,9.33,855.0,,Fully KYC Compliant,2018-09-28,9133310014,ramesh71@gmail.com,919258,IDFB0685184,Pune
+12225561,Arjun Mukherjee,Retail,Individual,,Salaried,,N/A,,56.35,817.0,,Pending Periodic Update,2020-12-05,6544055987,arjun46@outlook.com,401322,IDFB0747592,Chandigarh
+10519781,Bala Patel,Retail,Individual,,Salaried,,N/A,,46.01,792.0,,Fully KYC Compliant,2024-01-13,7194260834,bala16@gmail.com,1477984,IDFB0747592,Chandigarh
+15835178,Nilesh Gupta,Retail,Individual,,Salaried,,N/A,,60.31,885.0,,Fully KYC Compliant,2023-10-12,8924337211,nilesh72@outlook.com,1735593,IDFB0243577,Jaipur
+19416291,Meena Bajaj,Retail,Individual,,Salaried,,N/A,,32.8,831.0,,Pending Periodic Update,2022-09-26,6534468826,meena90@gmail.com,1647296,IDFB0620625,Jaipur
+17732754,Ravi Shetty,Retail,Individual,,Salaried,,N/A,,65.11,777.0,,Fully KYC Compliant,2021-11-28,8827852774,ravi84@gmail.com,1607005,IDFB0258647,Lucknow
+12114887,Harish Kulkarni,Retail,Individual,,Salaried,,N/A,,75.7,764.0,,Fully KYC Compliant,2021-05-19,7235985235,harish34@yahoo.in,430629,IDFB0185831,Kolkata
+11708031,Usha Khanna,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,19.83,718.0,,Pending Periodic Update,2022-11-17,8311436700,usha61@yahoo.in,1409764,IDFB0846702,Hyderabad
+13732129,Shyam Bajaj,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,41.53,798.0,,Fully KYC Compliant,2018-01-23,7699639321,shyam68@yahoo.in,1562597,IDFB0258647,Lucknow
+15251509,Neha Bajaj,Retail,Individual,,Self-Employed Professional,,N/A,,11.93,380.0,,Fully KYC Compliant,2020-10-21,9770968250,neha59@yahoo.in,398011,IDFB0391335,Jaipur
+11784761,Vikram Menon,Retail,Individual,,Salaried,,N/A,,21.65,871.0,,Fully KYC Compliant,2019-02-19,9837805856,vikram68@gmail.com,1654244,IDFB0519894,Kochi
+13083697,Satish Hegde,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,79.55,645.0,,Fully KYC Compliant,2020-10-31,8660016659,satish43@gmail.com,481432,IDFB0567288,Ahmedabad
+13765266,Arun Das,Retail,Individual,,Salaried,,N/A,,80.13,847.0,,Fully KYC Compliant,2020-05-18,7213783256,arun69@yahoo.in,1056915,IDFB0705136,Delhi
+19198406,Ravi Chatterjee,Retail,Individual,,Self-Employed Professional,,N/A,,32.73,888.0,,Fully KYC Compliant,2020-11-04,9270453457,ravi72@yahoo.in,1133237,IDFB0343224,Lucknow
+11433136,Rahul Mehta,Retail,Individual,,Self-Employed Professional,,N/A,,73.21,787.0,,Fully KYC Compliant,2019-07-30,8900314491,rahul84@gmail.com,1348712,IDFB0846702,Hyderabad
+13919853,Saroja Chatterjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,32.06,799.0,,Pending Periodic Update,2019-11-19,6843738171,saroja81@gmail.com,656474,IDFB0800675,Pune
+14437479,Manju Verma,Retail,Individual,,Salaried,,N/A,,42.33,851.0,,Fully KYC Compliant,2019-08-15,9372890257,manju99@outlook.com,1667013,IDFB0202163,Hyderabad
+18348452,Divya Ghosh,Retail,Individual,,Salaried,,N/A,,34.37,833.0,,Fully KYC Compliant,2025-02-18,6090518772,divya14@gmail.com,507529,IDFB0914983,Chennai
+16972470,Ravi Krishnan,Retail,Individual,,Salaried,,N/A,,73.8,826.0,,Fully KYC Compliant,2024-03-19,7465648044,ravi55@yahoo.in,826972,IDFB0274447,Jaipur
+16773461,Harish Hegde,Retail,Individual,,Self-Employed Professional,,N/A,,74.71,824.0,,Fully KYC Compliant,2019-04-29,8354291068,harish61@outlook.com,1108091,IDFB0800675,Pune
+19630862,Suresh Dubey,Retail,Individual,,Salaried,,N/A,,12.79,660.0,,Fully KYC Compliant,2023-08-14,9929130721,suresh94@gmail.com,1218703,IDFB0685184,Pune
+10620382,Manju Chatterjee,Retail,Individual,,Salaried,,N/A,,78.04,701.0,,Fully KYC Compliant,2021-06-21,8426050699,manju16@yahoo.in,529869,IDFB0325127,Mumbai
+19521194,Gopal Reddy,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,66.68,773.0,,Fully KYC Compliant,2023-01-03,6069927681,gopal20@outlook.com,1460833,IDFB0571007,Jaipur
+17922076,Geetha Basu,Retail,Individual,,Self-Employed Professional,,N/A,,54.78,834.0,,Fully KYC Compliant,2018-12-28,7127049372,geetha16@yahoo.in,588497,IDFB0706020,Ahmedabad
+12429334,Mohan Bhat,Retail,Individual,,Salaried,,N/A,,49.16,758.0,,Pending Periodic Update,2018-08-04,6000916449,mohan31@yahoo.in,521939,IDFB0160816,Mumbai
+11002926,Ganesh Tiwari,Retail,Individual,,Salaried,,N/A,,62.95,721.0,,Pending Periodic Update,2022-01-27,7676749544,ganesh17@outlook.com,763976,IDFB0521154,Jaipur
+15570708,Tanuja Sen,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,71.33,739.0,,Fully KYC Compliant,2020-10-05,9669374054,tanuja44@yahoo.in,802236,IDFB0223514,Bangalore
+12638728,Rashmi Sarkar,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,75.88,785.0,,Fully KYC Compliant,2019-08-26,8875818876,rashmi35@outlook.com,481432,IDFB0567288,Ahmedabad
+13926410,Smita Desai,Retail,Individual,,Self-Employed Professional,,N/A,,58.89,726.0,,Fully KYC Compliant,2022-04-26,9818513698,smita43@outlook.com,1264696,IDFB0274447,Jaipur
+15385366,Rupa Hegde,Retail,Individual,,Salaried,,N/A,,20.35,611.0,,V-CIP Pending,2021-04-02,8995682307,rupa57@gmail.com,545739,IDFB0398420,Ahmedabad
+16235560,Sudha Mukherjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,16.65,703.0,,Fully KYC Compliant,2023-10-29,6103979934,sudha45@yahoo.in,681927,IDFB0620625,Jaipur
+11629198,Latha Chatterjee,Retail,Individual,,Salaried,,N/A,,70.33,473.0,,Fully KYC Compliant,2020-04-03,7610008577,latha18@outlook.com,1731398,IDFB0786782,Chandigarh
+16667210,Poonam Bose,Retail,Individual,,Salaried,,N/A,,24.83,682.0,,Fully KYC Compliant,2023-09-06,9272533204,poonam55@gmail.com,1782562,IDFB0657549,Chennai
+19275032,Sunita Ghosh,Retail,Individual,,Salaried,,N/A,,24.89,845.0,,Fully KYC Compliant,2019-08-17,8034997175,sunita57@yahoo.in,558588,IDFB0139317,Mumbai
+16543922,Poonam Tiwari,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,34.75,836.0,,Fully KYC Compliant,2023-04-01,7023195271,poonam59@gmail.com,910498,IDFB0202163,Hyderabad
+11260876,Latha Krishnan,Retail,Individual,,Salaried,,N/A,,70.67,680.0,,Fully KYC Compliant,2019-08-08,8302782724,latha63@yahoo.in,1434961,IDFB0778563,Ahmedabad
+14139896,Rekha Patel,Retail,Individual,,Salaried,,N/A,,50.25,742.0,,Fully KYC Compliant,2023-07-05,6577128038,rekha71@yahoo.in,1108091,IDFB0800675,Pune
+11999662,Vijay Dey,Retail,Individual,,Salaried,,N/A,,82.63,630.0,,Fully KYC Compliant,2019-02-04,9462042078,vijay53@outlook.com,1383480,IDFB0184495,Jaipur
+12351217,Santosh Sharma,Retail,Individual,,Salaried,,N/A,,27.2,826.0,,Fully KYC Compliant,2020-06-13,8922283239,santosh20@gmail.com,766991,IDFB0173731,Surat
+18312781,Pooja Agarwal,Retail,Individual,,Salaried,,N/A,,15.1,865.0,,Fully KYC Compliant,2020-04-08,6186085547,pooja21@gmail.com,1267458,IDFB0698646,Bangalore
+16870552,Rupa Rao,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,25.57,318.0,,Pending Periodic Update,2019-11-01,8990587811,rupa55@outlook.com,360505,IDFB0185831,Kolkata
+14105822,Nirmala Chatterjee,Retail,Individual,,Salaried,,N/A,,74.32,637.0,,Fully KYC Compliant,2023-07-20,9808820313,nirmala89@gmail.com,399648,IDFB0800675,Pune
+12816567,Meena Chandra,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,48.98,612.0,,Fully KYC Compliant,2020-12-06,6997837151,meena32@gmail.com,1451632,IDFB0202163,Hyderabad
+14580400,Poonam Kulkarni,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,51.46,614.0,,Fully KYC Compliant,2019-05-13,9289332976,poonam31@gmail.com,1077042,IDFB0112649,Lucknow
+16522055,Manju Desai,Retail,Individual,,Salaried,,N/A,,46.57,706.0,,Pending Periodic Update,2021-10-18,9356956805,manju76@gmail.com,1970111,IDFB0687472,Bangalore
+15929402,Seema Biswas,Retail,Individual,,Salaried,,N/A,,57.71,781.0,,Fully KYC Compliant,2020-02-07,6563803266,seema68@outlook.com,526149,IDFB0846702,Hyderabad
+10784534,Anita Reddy,Retail,Individual,,Self-Employed Professional,,N/A,,54.29,897.0,,Fully KYC Compliant,2018-05-27,6418063041,anita49@yahoo.in,430629,IDFB0185831,Kolkata
+12801431,Poonam Singh,Retail,Individual,,Salaried,,N/A,,81.69,897.0,,Pending Periodic Update,2023-03-26,7718246944,poonam41@outlook.com,1607005,IDFB0258647,Lucknow
+11473832,Nisha Bhat,Retail,Individual,,Salaried,,N/A,,53.41,852.0,,Fully KYC Compliant,2020-04-04,8784977403,nisha52@gmail.com,1049053,IDFB0318904,Kochi
+13167607,Beena Shetty,Retail,Individual,,Salaried,,N/A,,82.54,830.0,,Fully KYC Compliant,2020-09-04,8857443400,beena30@outlook.com,606494,IDFB0318054,Surat
+11120699,Tanuja Biswas,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,39.64,766.0,,Fully KYC Compliant,2021-12-21,6832655239,tanuja88@yahoo.in,1128403,IDFB0325127,Mumbai
+18686716,Arjun Das,Retail,Individual,,Salaried,,N/A,,78.69,365.0,,Pending Periodic Update,2022-08-19,6068917692,arjun63@yahoo.in,461737,IDFB0620625,Jaipur
+11862709,Rakesh Chakraborty,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,60.1,745.0,,Pending Periodic Update,2022-05-20,9507674284,rakesh28@yahoo.in,656474,IDFB0800675,Pune
+19654161,Rakesh Sawant,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,11.12,897.0,,Fully KYC Compliant,2021-08-27,7600049748,rakesh49@outlook.com,1696624,IDFB0299868,Kochi
+17334324,Gopal Roy,Retail,Individual,,Salaried,,N/A,,62.9,835.0,,Fully KYC Compliant,2018-06-16,8701831658,gopal61@outlook.com,1361690,IDFB0757911,Delhi
+19417701,Swati Mehta,Retail,Individual,,Salaried,,N/A,,82.12,656.0,,Fully KYC Compliant,2023-12-12,6255514821,swati93@yahoo.in,1480913,IDFB0846702,Hyderabad
+15760543,Beena Mitra,Retail,Individual,,Salaried,,N/A,,55.12,737.0,,Pending Periodic Update,2023-08-31,7620991590,beena98@yahoo.in,1866366,IDFB0958105,Pune
+10180083,Rajesh Chandra,Retail,Individual,,Salaried,,N/A,,59.95,738.0,,Fully KYC Compliant,2024-07-29,6032789488,rajesh28@outlook.com,410148,IDFB0274447,Jaipur
+13331070,Bala Desai,Retail,Individual,,Salaried,,N/A,,15.77,765.0,,Fully KYC Compliant,2019-02-15,6287796009,bala51@gmail.com,1382121,IDFB0170619,Kochi
+13997389,Hemlata Shah,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,6.66,860.0,,Pending Periodic Update,2021-11-30,7796003690,hemlata66@gmail.com,1673385,IDFB0428988,Pune
+13997886,Seema Verma,Retail,Individual,,Self-Employed Professional,,N/A,,16.91,303.0,,Pending Periodic Update,2023-02-09,8694713693,seema62@yahoo.in,919258,IDFB0685184,Pune
+16687364,Nilesh Patel,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,11.08,801.0,,Fully KYC Compliant,2018-02-01,8685158656,nilesh93@gmail.com,1830516,IDFB0325127,Mumbai
+12068450,Girija Roy,Retail,Individual,,Self-Employed Professional,,N/A,,48.86,659.0,,Pending Periodic Update,2021-11-11,7604052321,girija35@yahoo.in,1128403,IDFB0325127,Mumbai
+19141339,Ravi Gowda,Retail,Individual,,Salaried,,N/A,,41.83,730.0,,Fully KYC Compliant,2021-12-16,7669347833,ravi67@outlook.com,1107311,IDFB0325127,Mumbai
+12196891,Neha Desai,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,51.59,768.0,,V-CIP Pending,2024-10-27,7218184609,neha28@yahoo.in,1153629,IDFB0141111,Pune
+10251665,Jyoti Bose,Retail,Individual,,Salaried,,N/A,,60.27,729.0,,Fully KYC Compliant,2019-03-23,6858431413,jyoti46@gmail.com,1739023,IDFB0548363,Chennai
+16693653,Karthik Murthy,Retail,Individual,,Salaried,,N/A,,72.39,839.0,,Fully KYC Compliant,2018-05-02,8560736512,karthik47@gmail.com,983888,IDFB0800675,Pune
+14544751,Tanuja Sen,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,61.72,751.0,,Fully KYC Compliant,2022-10-31,7426084293,tanuja82@yahoo.in,1056928,IDFB0223514,Bangalore
+18737229,Vijay Paul,Retail,Individual,,Salaried,,N/A,,58.28,853.0,,Fully KYC Compliant,2021-03-18,6990310535,vijay21@yahoo.in,1477984,IDFB0747592,Chandigarh
+16604108,Rohit Ghosh,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,26.77,791.0,,Fully KYC Compliant,2021-10-25,9803682730,rohit99@outlook.com,1056928,IDFB0223514,Bangalore
+14382168,Prakash Shetty,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,82.52,861.0,,Pending Periodic Update,2020-10-19,6255613422,prakash97@outlook.com,1448637,IDFB0706020,Ahmedabad
+18161164,Rupa Pillai,Retail,Individual,,Salaried,,N/A,,23.58,845.0,,Fully KYC Compliant,2021-05-11,7299351862,rupa96@outlook.com,300752,IDFB0687472,Bangalore
+12596964,Mohit Kulkarni,Retail,Individual,,Self-Employed Professional,,N/A,,36.89,806.0,,Pending Periodic Update,2018-02-20,8730044314,mohit67@gmail.com,383767,IDFB0504531,Ahmedabad
+12706494,Nirmala Shukla,Retail,Individual,,Salaried,,N/A,,50.1,721.0,,Fully KYC Compliant,2018-07-06,6771594176,nirmala72@gmail.com,507529,IDFB0914983,Chennai
+19111234,Nirmala Sharma,Retail,Individual,,Self-Employed Professional,,N/A,,78.48,736.0,,Pending Periodic Update,2020-10-04,6200624528,nirmala97@gmail.com,1878969,IDFB0548363,Chennai
+11714247,Smita Das,Retail,Individual,,Salaried,,N/A,,30.46,640.0,,Fully KYC Compliant,2022-02-18,7854300196,smita16@gmail.com,1607827,IDFB0958105,Pune
+18294318,Girija Naidu,Retail,Individual,,Self-Employed Professional,,N/A,,16.76,818.0,,Fully KYC Compliant,2019-08-05,7227610773,girija37@outlook.com,310656,IDFB0343224,Lucknow
+16249336,Rajesh Reddy,Retail,Individual,,Salaried,,N/A,,73.28,654.0,,Fully KYC Compliant,2021-03-06,6086517022,rajesh58@yahoo.in,1853723,IDFB0190122,Mumbai
+10070356,Santosh Banerjee,Retail,Individual,,Salaried,,N/A,,58.7,660.0,,Fully KYC Compliant,2024-02-01,8876826991,santosh17@outlook.com,1302869,IDFB0790504,Lucknow
+15562349,Tanuja Khanna,Retail,Individual,,Salaried,,N/A,,49.77,370.0,,V-CIP Pending,2021-05-10,8803371295,tanuja81@outlook.com,1218703,IDFB0685184,Pune
+16985646,Rahul Kamath,Retail,Individual,,Salaried,,N/A,,49.75,830.0,,Fully KYC Compliant,2020-01-10,7813413847,rahul39@outlook.com,1391954,IDFB0355953,Kolkata
+17686565,Naresh Shetty,Retail,Individual,,Self-Employed Professional,,N/A,,60.43,874.0,,Pending Periodic Update,2018-11-25,9172888181,naresh68@outlook.com,1544687,IDFB0711316,Delhi
+16576044,Nisha Joshi,Retail,Individual,,Salaried,,N/A,,49.61,711.0,,Fully KYC Compliant,2024-12-09,6630500937,nisha48@gmail.com,1335205,IDFB0423466,Bangalore
+12274908,Girija Sarkar,Retail,Individual,,Salaried,,N/A,,54.31,891.0,,Fully KYC Compliant,2021-12-23,7550413588,girija55@outlook.com,1739023,IDFB0548363,Chennai
+18203858,Anita Roy,Retail,Individual,,Salaried,,N/A,,32.63,770.0,,Fully KYC Compliant,2018-05-20,7453709710,anita72@gmail.com,1970111,IDFB0687472,Bangalore
+11237401,Neha Agarwal,Retail,Individual,,Salaried,,N/A,,48.89,748.0,,Pending Periodic Update,2024-01-15,8700527870,neha14@gmail.com,588497,IDFB0706020,Ahmedabad
+13058238,Aarti Roy,Retail,Individual,,Salaried,,N/A,,59.04,760.0,,Fully KYC Compliant,2022-05-31,7981558342,aarti85@outlook.com,474943,IDFB0685184,Pune
+10732427,Geetha Joshi,Retail,Individual,,Salaried,,N/A,,62.91,773.0,,Fully KYC Compliant,2021-12-19,8059753037,geetha87@gmail.com,1536393,IDFB0504531,Ahmedabad
+12446600,Manoj Shah,Retail,Individual,,Self-Employed Professional,,N/A,,26.14,645.0,,Fully KYC Compliant,2024-06-07,7081369154,manoj40@gmail.com,606494,IDFB0318054,Surat
+11208473,Arun Dey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,63.9,644.0,,Fully KYC Compliant,2022-07-21,8055785335,arun29@gmail.com,690529,IDFB0160816,Mumbai
+13445405,Rajesh Mitra,Retail,Individual,,Salaried,,N/A,,40.7,837.0,,Fully KYC Compliant,2019-11-23,6244498513,rajesh84@gmail.com,328575,IDFB0961850,Ahmedabad
+19813379,Prakash Chandra,Retail,Individual,,Salaried,,N/A,,32.63,745.0,,Fully KYC Compliant,2018-10-05,9524480243,prakash12@gmail.com,694192,IDFB0181390,Pune
+10800179,Vimala Shukla,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,76.32,350.0,,Fully KYC Compliant,2020-03-16,7029011952,vimala10@gmail.com,1383480,IDFB0184495,Jaipur
+14540463,Yogesh Kapoor,Retail,Individual,,Self-Employed Professional,,N/A,,55.83,627.0,,Fully KYC Compliant,2021-08-31,6769520601,yogesh90@outlook.com,802236,IDFB0223514,Bangalore
+15612310,Varsha Desai,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,24.82,701.0,,Fully KYC Compliant,2024-04-29,8069521023,varsha28@outlook.com,1056915,IDFB0705136,Delhi
+11507735,Hemlata Roy,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,38.28,848.0,,Fully KYC Compliant,2024-09-30,8394704878,hemlata45@yahoo.in,1536393,IDFB0504531,Ahmedabad
+18779892,Sushma Shah,Retail,Individual,,Salaried,,N/A,,24.49,851.0,,Fully KYC Compliant,2019-09-09,7610921088,sushma36@outlook.com,884005,IDFB0231587,Chandigarh
+13050424,Neha Desai,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,63.75,895.0,,Fully KYC Compliant,2023-12-05,6537735673,neha51@gmail.com,591830,IDFB0657549,Chennai
+11808656,Priya Nair,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,78.01,866.0,,Fully KYC Compliant,2024-04-29,9663040463,priya39@yahoo.in,474943,IDFB0685184,Pune
+13409219,Nirmala Dey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,56.06,818.0,,Fully KYC Compliant,2019-10-04,9424415073,nirmala30@yahoo.in,526149,IDFB0846702,Hyderabad
+17600882,Geetha Sawant,Retail,Individual,,Salaried,,N/A,,75.51,806.0,,Fully KYC Compliant,2020-01-17,9240120242,geetha74@outlook.com,1952323,IDFB0185831,Kolkata
+15900158,Arjun Dey,Retail,Individual,,Self-Employed Professional,,N/A,,41.62,653.0,,Fully KYC Compliant,2025-03-15,9509330028,arjun86@gmail.com,1673385,IDFB0428988,Pune
+19644396,Padma Walia,Retail,Individual,,Salaried,,N/A,,63.01,608.0,,Pending Periodic Update,2019-05-09,9286023828,padma74@gmail.com,1409764,IDFB0846702,Hyderabad
+18890780,Hemlata Ghosh,Retail,Individual,,Salaried,,N/A,,81.54,627.0,,Fully KYC Compliant,2018-10-24,8204410380,hemlata62@outlook.com,1888268,IDFB0757911,Delhi
+16083585,Sanjay Sharma,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,59.74,863.0,,Fully KYC Compliant,2024-02-26,8646658662,sanjay59@yahoo.in,1647296,IDFB0620625,Jaipur
+16878197,Manoj Basu,Retail,Individual,,Salaried,,N/A,,4.43,493.0,,Pending Periodic Update,2020-09-13,7119006857,manoj80@outlook.com,443393,IDFB0700861,Pune
+15295162,Anil Naik,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,42.35,760.0,,Fully KYC Compliant,2024-08-23,9365168495,anil19@outlook.com,1830453,IDFB0548363,Chennai
+19111163,Naresh Paul,Retail,Individual,,Salaried,,N/A,,66.0,760.0,,Fully KYC Compliant,2023-11-09,9932185838,naresh31@yahoo.in,1853723,IDFB0190122,Mumbai
+14003752,Prakash Mehta,Retail,Individual,,Salaried,,N/A,,41.28,705.0,,Fully KYC Compliant,2022-01-21,9162461558,prakash76@yahoo.in,352537,IDFB0519894,Kochi
+17596809,Sita Shah,Retail,Individual,,Salaried,,N/A,,27.53,837.0,,Fully KYC Compliant,2019-12-16,7025783958,sita53@yahoo.in,638517,IDFB0318904,Kochi
+14242391,Amit Gowda,Retail,Individual,,Self-Employed Professional,,N/A,,4.07,707.0,,Fully KYC Compliant,2021-06-09,8543471871,amit35@gmail.com,1383480,IDFB0184495,Jaipur
+17099207,Divya Modi,Retail,Individual,,Salaried,,N/A,,34.1,785.0,,Fully KYC Compliant,2018-06-21,8669453692,divya89@gmail.com,426272,IDFB0190122,Mumbai
+19734377,Shilpa Nair,Retail,Individual,,Self-Employed Professional,,N/A,,20.45,709.0,,Fully KYC Compliant,2022-04-04,9867019977,shilpa99@yahoo.in,360505,IDFB0185831,Kolkata
+16960745,Hemant Agarwal,Retail,Individual,,Salaried,,N/A,,39.63,717.0,,Fully KYC Compliant,2020-08-09,7680485671,hemant21@gmail.com,1808762,IDFB0604913,Kochi
+11294142,Swati Roy,Retail,Individual,,Salaried,,N/A,,12.24,791.0,,Fully KYC Compliant,2018-08-14,7570869260,swati90@gmail.com,802236,IDFB0223514,Bangalore
+15376905,Harish Mishra,Retail,Individual,,Salaried,,N/A,,83.56,566.0,,Fully KYC Compliant,2020-12-10,6564486860,harish49@yahoo.in,1361690,IDFB0757911,Delhi
+14169516,Rakesh Banerjee,Retail,Individual,,Salaried,,N/A,,73.39,739.0,,V-CIP Pending,2018-08-02,7857792553,rakesh68@outlook.com,1477984,IDFB0747592,Chandigarh
+19330269,Suresh Sen,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,4.69,788.0,,Fully KYC Compliant,2018-05-25,8374339976,suresh66@gmail.com,1561039,IDFB0391335,Jaipur
+13409358,Deepa Agarwal,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,73.51,617.0,,V-CIP Pending,2024-09-08,9208273438,deepa30@gmail.com,1477984,IDFB0747592,Chandigarh
+13471334,Gopal Gupta,Retail,Individual,,Self-Employed Professional,,N/A,,11.71,606.0,,Pending Periodic Update,2020-07-05,8762020274,gopal39@outlook.com,507529,IDFB0914983,Chennai
+15347397,Pallavi Sen,Retail,Individual,,Salaried,,N/A,,29.07,813.0,,Fully KYC Compliant,2019-09-15,7605624381,pallavi35@yahoo.in,558438,IDFB0318054,Surat
+12498492,Saroja Trivedi,Retail,Individual,,Self-Employed Professional,,N/A,,58.99,794.0,,Pending Periodic Update,2020-05-12,6475071374,saroja48@outlook.com,1300329,IDFB0620625,Jaipur
+19796376,Nisha Dey,Retail,Individual,,Salaried,,N/A,,20.31,840.0,,Pending Periodic Update,2024-06-28,8099105324,nisha16@gmail.com,1739023,IDFB0548363,Chennai
+15589082,Sunil Shukla,Retail,Individual,,Salaried,,N/A,,24.04,622.0,,V-CIP Pending,2021-05-06,6871812967,sunil14@gmail.com,910498,IDFB0202163,Hyderabad
+10664572,Beena Sawant,Retail,Individual,,Salaried,,N/A,,37.45,716.0,,Fully KYC Compliant,2021-12-16,6525215074,beena29@yahoo.in,826972,IDFB0274447,Jaipur
+11577280,Meena Mitra,Retail,Individual,,Salaried,,N/A,,13.48,734.0,,Fully KYC Compliant,2019-04-27,8732980845,meena35@yahoo.in,1391954,IDFB0355953,Kolkata
+16773273,Pallavi Sinha,Retail,Individual,,Salaried,,N/A,,77.58,873.0,,Fully KYC Compliant,2019-01-25,6107933122,pallavi43@gmail.com,1597872,IDFB0548363,Chennai
+17113587,Satish Modi,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,12.88,610.0,,Fully KYC Compliant,2020-06-10,7398031951,satish15@gmail.com,1361690,IDFB0757911,Delhi
+12930981,Arun Krishnan,Retail,Individual,,Salaried,,N/A,,69.65,305.0,,Fully KYC Compliant,2021-07-24,9601328225,arun27@gmail.com,833145,IDFB0223514,Bangalore
+13325255,Naresh Arora,Retail,Individual,,Self-Employed Professional,,N/A,,61.4,788.0,,Fully KYC Compliant,2023-07-31,8191305615,naresh84@gmail.com,956897,IDFB0398420,Ahmedabad
+18263783,Varsha Rao,Retail,Individual,,Salaried,,N/A,,71.1,738.0,,Fully KYC Compliant,2024-08-15,7668498114,varsha39@gmail.com,1988006,IDFB0318904,Kochi
+13322117,Rashmi Kulkarni,Retail,Individual,,Salaried,,N/A,,23.17,773.0,,Pending Periodic Update,2022-05-25,9566135964,rashmi10@yahoo.in,1694574,IDFB0428988,Pune
+18204948,Tanuja Patel,Retail,Individual,,Salaried,,N/A,,75.13,840.0,,Fully KYC Compliant,2023-02-17,7583156790,tanuja47@yahoo.in,1004447,IDFB0165271,Kochi
+11475997,Sanjay Agarwal,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,76.05,832.0,,Fully KYC Compliant,2020-06-05,6626452523,sanjay54@outlook.com,398011,IDFB0391335,Jaipur
+16616182,Smita Naidu,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,81.42,777.0,,Fully KYC Compliant,2022-05-21,6021379451,smita80@outlook.com,594869,IDFB0961850,Ahmedabad
+18621257,Rakesh Rao,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,76.4,753.0,,Fully KYC Compliant,2024-12-30,8744546807,rakesh73@yahoo.in,306358,IDFB0164867,Delhi
+10301879,Deepa Mitra,Retail,Individual,,Salaried,,N/A,,13.64,757.0,,Fully KYC Compliant,2019-09-16,9057204239,deepa83@outlook.com,355823,IDFB0757911,Delhi
+10783033,Satish Agarwal,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,51.76,637.0,,Fully KYC Compliant,2018-04-16,9861675452,satish83@yahoo.in,372254,IDFB0851438,Ahmedabad
+10810745,Yogesh Murthy,Retail,Individual,,Salaried,,N/A,,20.26,707.0,,Fully KYC Compliant,2023-11-03,7409465244,yogesh70@gmail.com,1667013,IDFB0202163,Hyderabad
+15383793,Santosh Dubey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,59.21,640.0,,Fully KYC Compliant,2023-04-20,8139786250,santosh29@yahoo.in,558707,IDFB0181390,Pune
+18987207,Hemant Khanna,Retail,Individual,,Self-Employed Professional,,N/A,,72.7,832.0,,Pending Periodic Update,2022-01-25,9841470089,hemant49@yahoo.in,1694574,IDFB0428988,Pune
+16036484,Neha Pillai,Retail,Individual,,Salaried,,N/A,,74.92,792.0,,Pending Periodic Update,2019-04-01,8221665667,neha53@yahoo.in,1869394,IDFB0604913,Kochi
+13116128,Manoj Shetty,Retail,Individual,,Salaried,,N/A,,46.22,736.0,,Fully KYC Compliant,2021-10-19,6618093966,manoj37@outlook.com,316253,IDFB0164867,Delhi
+14593815,Ravi Mehta,Retail,Individual,,Salaried,,N/A,,58.4,664.0,,Fully KYC Compliant,2021-03-03,6642694199,ravi75@yahoo.in,1056928,IDFB0223514,Bangalore
+13574921,Naresh Chandra,Retail,Individual,,Salaried,,N/A,,33.14,852.0,,Fully KYC Compliant,2023-10-20,6153072748,naresh17@yahoo.in,826972,IDFB0274447,Jaipur
+19902677,Pallavi Desai,Retail,Individual,,Self-Employed Professional,,N/A,,7.21,759.0,,Fully KYC Compliant,2020-07-08,8558933834,pallavi83@outlook.com,1245948,IDFB0832948,Kolkata
+10511548,Naresh Chatterjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,6.3,654.0,,Fully KYC Compliant,2018-09-16,8191668963,naresh95@gmail.com,1373751,IDFB0846702,Hyderabad
+16230199,Yogesh Krishnan,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,83.89,368.0,,V-CIP Pending,2022-11-02,9973593162,yogesh46@gmail.com,493758,IDFB0961850,Ahmedabad
+11282621,Gopal Patel,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,66.97,881.0,,Fully KYC Compliant,2020-04-04,8090153608,gopal43@outlook.com,1153629,IDFB0141111,Pune
+15962308,Dinesh Naik,Retail,Individual,,Salaried,,N/A,,29.57,739.0,,Fully KYC Compliant,2019-12-19,8607151257,dinesh72@gmail.com,382931,IDFB0706020,Ahmedabad
+15664625,Ganesh Patil,Retail,Individual,,Salaried,,N/A,,72.85,847.0,,Fully KYC Compliant,2022-05-12,7540348662,ganesh65@gmail.com,1597872,IDFB0548363,Chennai
+12320589,Priya Kumar,Retail,Individual,,Salaried,,N/A,,62.96,848.0,,Fully KYC Compliant,2018-12-19,9039815598,priya69@yahoo.in,1808469,IDFB0170619,Kochi
+13451413,Rajesh Pillai,Retail,Individual,,Salaried,,N/A,,77.37,364.0,,Fully KYC Compliant,2020-03-29,9799719072,rajesh61@outlook.com,1267458,IDFB0698646,Bangalore
+14022995,Hemant Walia,Retail,Individual,,Salaried,,N/A,,53.08,763.0,,Fully KYC Compliant,2018-09-14,7306930313,hemant10@gmail.com,1133237,IDFB0343224,Lucknow
+17827144,Suresh Dubey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,80.23,671.0,,Fully KYC Compliant,2022-08-22,8027071122,suresh77@gmail.com,1391954,IDFB0355953,Kolkata
+18592057,Nirmala Gupta,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,67.74,893.0,,Fully KYC Compliant,2018-05-02,6889998108,nirmala88@yahoo.in,560841,IDFB0112649,Lucknow
+17668556,Satish Khanna,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,49.35,623.0,,Fully KYC Compliant,2023-02-19,7136191885,satish96@gmail.com,1494367,IDFB0521154,Jaipur
+11473739,Ajay Chakraborty,Retail,Individual,,Salaried,,N/A,,11.27,639.0,,Fully KYC Compliant,2019-08-29,9995301101,ajay97@outlook.com,529869,IDFB0325127,Mumbai
+13588347,Gopal Pandey,Retail,Individual,,Salaried,,N/A,,83.68,407.0,,Fully KYC Compliant,2018-11-23,6002602947,gopal42@outlook.com,1049053,IDFB0318904,Kochi
+12250492,Vijay Mukherjee,Retail,Individual,,Salaried,,N/A,,72.55,783.0,,Fully KYC Compliant,2019-10-27,9279543068,vijay12@yahoo.in,1218703,IDFB0685184,Pune
+13871849,Nisha Mitra,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,78.59,698.0,,Fully KYC Compliant,2021-11-04,6821056551,nisha78@gmail.com,1878969,IDFB0548363,Chennai
+17684526,Dinesh Sinha,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,8.33,768.0,,Fully KYC Compliant,2023-10-27,6334046129,dinesh66@outlook.com,1090864,IDFB0184495,Jaipur
+12792288,Karthik Dey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,24.13,611.0,,Fully KYC Compliant,2025-03-11,8992191641,karthik18@outlook.com,1554806,IDFB0164867,Delhi
+11122591,Yogesh Sharma,Retail,Individual,,Salaried,,N/A,,33.28,798.0,,V-CIP Pending,2023-09-22,8721446627,yogesh22@yahoo.in,1885348,IDFB0223514,Bangalore
+15743615,Nirmala Ghosh,Retail,Individual,,Salaried,,N/A,,6.49,728.0,,Fully KYC Compliant,2021-12-07,8490311294,nirmala94@yahoo.in,1267458,IDFB0698646,Bangalore
+13030094,Anita Mehta,Retail,Individual,,Salaried,,N/A,,11.87,632.0,,Pending Periodic Update,2024-05-22,7014042558,anita32@gmail.com,910498,IDFB0202163,Hyderabad
+16197122,Vijay Tiwari,Retail,Individual,,Salaried,,N/A,,17.46,631.0,,Fully KYC Compliant,2021-03-14,9033365374,vijay10@gmail.com,591830,IDFB0657549,Chennai
+11671113,Rakesh Ghosh,Retail,Individual,,Self-Employed Professional,,N/A,,23.02,656.0,,Pending Periodic Update,2019-04-20,6787161772,rakesh39@yahoo.in,792149,IDFB0165271,Kochi
+17386438,Deepa Kumar,Retail,Individual,,Salaried,,N/A,,9.5,826.0,,Pending Periodic Update,2021-10-18,6183739961,deepa17@yahoo.in,1480913,IDFB0846702,Hyderabad
+18805360,Deepa Pillai,Retail,Individual,,Salaried,,N/A,,17.82,890.0,,Pending Periodic Update,2018-12-07,9477217513,deepa45@outlook.com,1851594,IDFB0846702,Hyderabad
+16060526,Ramesh Kumar,Retail,Individual,,Salaried,,N/A,,83.72,841.0,,Fully KYC Compliant,2018-02-14,6708379252,ramesh59@yahoo.in,300752,IDFB0687472,Bangalore
+10700487,Shilpa Khanna,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,18.72,809.0,,Fully KYC Compliant,2018-12-02,9304723459,shilpa35@gmail.com,429222,IDFB0685184,Pune
+16744307,Sunita Arora,Retail,Individual,,Salaried,,N/A,,5.02,608.0,,Pending Periodic Update,2022-03-11,9393373474,sunita38@yahoo.in,1564832,IDFB0604913,Kochi
+10532970,Bala Agarwal,Retail,Individual,,Salaried,,N/A,,37.46,491.0,,Fully KYC Compliant,2019-10-26,7029497788,bala59@gmail.com,690529,IDFB0160816,Mumbai
+14380081,Ajay Gowda,Retail,Individual,,Salaried,,N/A,,26.19,719.0,,Fully KYC Compliant,2019-07-09,8023621976,ajay42@outlook.com,1460833,IDFB0571007,Jaipur
+13740689,Rekha Das,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,82.39,752.0,,Fully KYC Compliant,2022-11-20,6041422618,rekha58@yahoo.in,1818418,IDFB0398420,Ahmedabad
+18603403,Vivek Kumar,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,23.74,767.0,,Fully KYC Compliant,2023-11-08,7619496243,vivek62@yahoo.in,1442566,IDFB0165271,Kochi
+18788988,Vijay Arora,Retail,Individual,,Salaried,,N/A,,60.78,779.0,,Fully KYC Compliant,2020-05-19,8077527536,vijay21@gmail.com,1885348,IDFB0223514,Bangalore
+19102355,Bala Dubey,Retail,Individual,,Self-Employed Professional,,N/A,,76.91,747.0,,Fully KYC Compliant,2022-04-06,9523341082,bala61@outlook.com,861437,IDFB0548363,Chennai
+17059624,Kavita Patil,Retail,Individual,,Salaried,,N/A,,40.78,669.0,,Fully KYC Compliant,2021-11-14,9527026514,kavita80@outlook.com,1338351,IDFB0243577,Jaipur
+13422909,Seema Bose,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,82.27,747.0,,Pending Periodic Update,2020-11-13,7197903098,seema62@outlook.com,1731398,IDFB0786782,Chandigarh
+19406275,Sanjay Patel,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,68.67,887.0,,Pending Periodic Update,2018-01-17,7324300111,sanjay35@gmail.com,1869394,IDFB0604913,Kochi
+17883120,Harish Nair,Retail,Individual,,Salaried,,N/A,,32.26,753.0,,Fully KYC Compliant,2020-11-24,8014241190,harish99@yahoo.in,1851594,IDFB0846702,Hyderabad
+12210651,Harish Krishnan,Retail,Individual,,Salaried,,N/A,,43.84,804.0,,Fully KYC Compliant,2019-09-23,9640341711,harish85@gmail.com,1022871,IDFB0548363,Chennai
+13209420,Latha Banerjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,68.09,611.0,,Fully KYC Compliant,2024-05-03,9203931734,latha74@yahoo.in,507529,IDFB0914983,Chennai
+18755127,Yogesh Krishnan,Retail,Individual,,Salaried,,N/A,,8.62,809.0,,Fully KYC Compliant,2021-04-06,7793234422,yogesh17@gmail.com,350600,IDFB0824035,Chandigarh
+17766667,Radha Roy,Retail,Individual,,Salaried,,N/A,,62.02,739.0,,Fully KYC Compliant,2023-11-12,8095140583,radha29@gmail.com,300752,IDFB0687472,Bangalore
+14113306,Sudha Patel,Retail,Individual,,Salaried,,N/A,,29.97,880.0,,Fully KYC Compliant,2022-01-26,9841119667,sudha18@yahoo.in,838618,IDFB0901710,Pune
+18616034,Naresh Shukla,Retail,Individual,,Salaried,,N/A,,73.04,900.0,,Pending Periodic Update,2024-01-01,9590171420,naresh81@gmail.com,594869,IDFB0961850,Ahmedabad
+11060268,Sudha Arora,Retail,Individual,,Salaried,,N/A,,6.85,708.0,,Fully KYC Compliant,2022-11-27,6261004281,sudha99@gmail.com,708550,IDFB0955770,Bangalore
+15301722,Dinesh Roy,Retail,Individual,,Self-Employed Professional,,N/A,,52.9,721.0,,V-CIP Pending,2022-05-04,9551378114,dinesh59@yahoo.in,1351882,IDFB0428988,Pune
+13799580,Saroja Desai,Retail,Individual,,Salaried,,N/A,,65.46,693.0,,Fully KYC Compliant,2020-03-04,9185304872,saroja88@yahoo.in,1437543,IDFB0927425,Pune
+15258697,Prakash Sen,Retail,Individual,,Salaried,,N/A,,72.74,867.0,,V-CIP Pending,2018-08-19,6395049005,prakash39@yahoo.in,461737,IDFB0620625,Jaipur
+14462348,Rahul Chandra,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,54.04,748.0,,Fully KYC Compliant,2020-07-19,6693022448,rahul93@yahoo.in,533721,IDFB0743898,Surat
+16386597,Padma Ghosh,Retail,Individual,,Self-Employed Professional,,N/A,,14.82,743.0,,Pending Periodic Update,2021-11-15,7528087577,padma37@outlook.com,529895,IDFB0674351,Hyderabad
+15711620,Rahul Pillai,Retail,Individual,,Salaried,,N/A,,12.13,603.0,,Fully KYC Compliant,2022-02-24,6917037647,rahul58@yahoo.in,1808762,IDFB0604913,Kochi
+19675769,Hemant Rajan,Retail,Individual,,Salaried,,N/A,,63.43,745.0,,V-CIP Pending,2024-09-23,6776033358,hemant56@outlook.com,1337835,IDFB0657549,Chennai
+12094762,Nitin Reddy,Retail,Individual,,Self-Employed Professional,,N/A,,51.86,835.0,,Fully KYC Compliant,2022-10-25,6284851390,nitin38@yahoo.in,1544146,IDFB0685184,Pune
+17272388,Dinesh Pandey,Retail,Individual,,Self-Employed Professional,,N/A,,61.5,753.0,,Fully KYC Compliant,2021-05-21,8827880296,dinesh81@gmail.com,484720,IDFB0790504,Lucknow
+13075974,Amit Sarkar,Retail,Individual,,Salaried,,N/A,,48.66,485.0,,Fully KYC Compliant,2018-08-07,6380838728,amit37@gmail.com,429222,IDFB0685184,Pune
+12570397,Santosh Banerjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,38.33,857.0,,Fully KYC Compliant,2020-08-15,9387010523,santosh78@yahoo.in,1960030,IDFB0698646,Bangalore
+13893729,Gopal Roy,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,22.8,725.0,,Fully KYC Compliant,2023-03-09,7468070711,gopal81@outlook.com,1373751,IDFB0846702,Hyderabad
+16963277,Manoj Rajan,Retail,Individual,,Salaried,,N/A,,17.9,769.0,,Fully KYC Compliant,2020-10-01,7326596442,manoj91@gmail.com,1086296,IDFB0299868,Kochi
+17474894,Mohan Mehta,Retail,Individual,,Salaried,,N/A,,51.77,795.0,,Fully KYC Compliant,2022-09-07,9797747837,mohan85@outlook.com,1335205,IDFB0423466,Bangalore
+12426864,Shyam Joshi,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,9.94,608.0,,V-CIP Pending,2019-02-16,8655627980,shyam15@outlook.com,1696624,IDFB0299868,Kochi
+17999403,Hemlata Hegde,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,61.69,655.0,,Pending Periodic Update,2019-10-03,6256599352,hemlata80@outlook.com,382931,IDFB0706020,Ahmedabad
+16753246,Saroja Bhat,Retail,Individual,,Salaried,,N/A,,15.01,703.0,,Pending Periodic Update,2023-05-19,9745805885,saroja91@yahoo.in,1378733,IDFB0126739,Surat
+11950370,Harish Menon,Retail,Individual,,Salaried,,N/A,,53.39,733.0,,Fully KYC Compliant,2022-05-08,6580454726,harish12@gmail.com,1526124,IDFB0927425,Pune
+13240484,Venkat Singh,Retail,Individual,,Salaried,,N/A,,69.25,798.0,,Fully KYC Compliant,2018-08-24,9411288126,venkat34@gmail.com,316253,IDFB0164867,Delhi
+18336031,Jyoti Trivedi,Retail,Individual,,Salaried,,N/A,,54.99,870.0,,Fully KYC Compliant,2021-05-20,6102100521,jyoti69@gmail.com,1782562,IDFB0657549,Chennai
+11797057,Saroja Mishra,Retail,Individual,,Salaried,,N/A,,32.99,725.0,,Fully KYC Compliant,2022-11-15,8664737022,saroja33@gmail.com,502864,IDFB0761259,Delhi
+15889068,Deepa Shukla,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,54.4,656.0,,Fully KYC Compliant,2024-06-16,6770956820,deepa81@outlook.com,1090864,IDFB0184495,Jaipur
+12390252,Varsha Agarwal,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,35.05,664.0,,Fully KYC Compliant,2018-01-23,8639665799,varsha30@yahoo.in,486655,IDFB0824035,Chandigarh
+16318283,Girish Shah,Retail,Individual,,Salaried,,N/A,,68.17,778.0,,Pending Periodic Update,2021-08-29,8849529874,girish20@yahoo.in,1808469,IDFB0170619,Kochi
+10778952,Rekha Trivedi,Retail,Individual,,Salaried,,N/A,,10.69,737.0,,Fully KYC Compliant,2022-10-17,6192164196,rekha66@outlook.com,334788,IDFB0519894,Kochi
+14305100,Mohan Sen,Retail,Individual,,Self-Employed Professional,,N/A,,56.55,792.0,,Fully KYC Compliant,2020-05-28,6445388869,mohan98@outlook.com,1442566,IDFB0165271,Kochi
+14657861,Anil Kapoor,Retail,Individual,,Salaried,,N/A,,36.5,615.0,,Fully KYC Compliant,2019-08-17,8098256348,anil14@yahoo.in,594869,IDFB0961850,Ahmedabad
+18018032,Sunita Iyer,Retail,Individual,,Salaried,,N/A,,72.96,894.0,,Fully KYC Compliant,2024-09-26,9145922128,sunita43@yahoo.in,681927,IDFB0620625,Jaipur
+12755561,Dinesh Sarkar,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,42.39,880.0,,Fully KYC Compliant,2018-09-07,7294168973,dinesh22@yahoo.in,1067166,IDFB0355953,Kolkata
+17879430,Ganesh Arora,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,64.32,759.0,,Fully KYC Compliant,2020-03-13,8281856227,ganesh70@yahoo.in,1485829,IDFB0685184,Pune
+14493704,Nitin Tiwari,Retail,Individual,,Self-Employed Professional,,N/A,,48.88,642.0,,Fully KYC Compliant,2021-11-05,6561279456,nitin83@outlook.com,529869,IDFB0325127,Mumbai
+12989880,Ganesh Chatterjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,29.74,715.0,,Fully KYC Compliant,2025-01-22,8957382539,ganesh34@yahoo.in,1960030,IDFB0698646,Bangalore
+14916980,Seema Bose,Retail,Individual,,Salaried,,N/A,,9.21,781.0,,Fully KYC Compliant,2020-04-22,6314139040,seema64@gmail.com,545739,IDFB0398420,Ahmedabad
+14705847,Ganesh Basu,Retail,Individual,,Salaried,,N/A,,60.14,644.0,,V-CIP Pending,2020-01-11,6932313149,ganesh75@yahoo.in,1290344,IDFB0800675,Pune
+16445014,Vimala Walia,Retail,Individual,,Salaried,,N/A,,9.45,886.0,,Fully KYC Compliant,2023-10-08,7650006986,vimala30@yahoo.in,556712,IDFB0126739,Surat
+16131637,Tarun Rao,Retail,Individual,,Salaried,,N/A,,78.45,732.0,,Fully KYC Compliant,2019-10-28,7221912489,tarun83@gmail.com,1878969,IDFB0548363,Chennai
+19403029,Varsha Yadav,Retail,Individual,,Salaried,,N/A,,48.03,781.0,,Pending Periodic Update,2019-07-30,7035317966,varsha52@yahoo.in,1544146,IDFB0685184,Pune
+10697443,Naresh Khanna,Retail,Individual,,Salaried,,N/A,,40.66,604.0,,Fully KYC Compliant,2020-03-22,6415151641,naresh75@yahoo.in,558588,IDFB0139317,Mumbai
+14100077,Rekha Agarwal,Retail,Individual,,Salaried,,N/A,,38.99,899.0,,Fully KYC Compliant,2022-10-23,7907120480,rekha52@gmail.com,529895,IDFB0674351,Hyderabad
+11718977,Gopal Das,Retail,Individual,,Salaried,,N/A,,62.06,845.0,,Fully KYC Compliant,2020-05-08,9471370361,gopal35@yahoo.in,372254,IDFB0851438,Ahmedabad
+11473214,Yogesh Arora,Retail,Individual,,Salaried,,N/A,,84.5,634.0,,Pending Periodic Update,2020-06-30,6666121108,yogesh34@yahoo.in,1437543,IDFB0927425,Pune
+11675707,Rakesh Hegde,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,43.56,712.0,,Pending Periodic Update,2024-04-23,9419722176,rakesh26@outlook.com,355823,IDFB0757911,Delhi
+10421936,Saroja Sawant,Retail,Individual,,Salaried,,N/A,,7.66,871.0,,Fully KYC Compliant,2020-09-10,6394525642,saroja66@yahoo.in,351305,IDFB0786782,Chandigarh
+13014036,Rajesh Rao,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,48.06,730.0,,V-CIP Pending,2020-12-03,6161302051,rajesh49@outlook.com,1782562,IDFB0657549,Chennai
+15340409,Pallavi Biswas,Retail,Individual,,Self-Employed Professional,,N/A,,39.8,400.0,,Pending Periodic Update,2021-06-28,7752558893,pallavi89@yahoo.in,545739,IDFB0398420,Ahmedabad
+18437066,Ravi Hegde,Retail,Individual,,Salaried,,N/A,,37.92,776.0,,Fully KYC Compliant,2023-12-19,8417587388,ravi58@outlook.com,1607836,IDFB0800675,Pune
+14872051,Divya Dubey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,6.58,812.0,,Fully KYC Compliant,2023-01-26,8475153364,divya91@yahoo.in,410148,IDFB0274447,Jaipur
+10281174,Sanjay Gowda,Retail,Individual,,Salaried,,N/A,,31.68,704.0,,Fully KYC Compliant,2021-06-05,7557127153,sanjay44@yahoo.in,1485829,IDFB0685184,Pune
+10725240,Ravi Basu,Retail,Individual,,Salaried,,N/A,,72.76,636.0,,Fully KYC Compliant,2019-09-29,8222540350,ravi32@gmail.com,1875769,IDFB0165271,Kochi
+17167612,Girija Mishra,Retail,Individual,,Salaried,,N/A,,66.59,765.0,,Fully KYC Compliant,2021-01-17,9869406626,girija11@outlook.com,588497,IDFB0706020,Ahmedabad
+16237203,Ashok Dey,Retail,Individual,,Salaried,,N/A,,30.97,866.0,,Fully KYC Compliant,2020-04-27,6999341333,ashok70@outlook.com,1434961,IDFB0778563,Ahmedabad
+19640969,Nirmala Kumar,Retail,Individual,,Salaried,,N/A,,50.3,846.0,,Fully KYC Compliant,2023-03-01,6337465031,nirmala52@yahoo.in,1191357,IDFB0165271,Kochi
+14032887,Girija Pillai,Retail,Individual,,Self-Employed Professional,,N/A,,51.57,666.0,,Fully KYC Compliant,2021-05-29,8777006739,girija89@gmail.com,1300329,IDFB0620625,Jaipur
+17877084,Tarun Pandey,Retail,Individual,,Salaried,,N/A,,68.77,697.0,,V-CIP Pending,2019-01-08,8730111250,tarun65@yahoo.in,1771162,IDFB0165271,Kochi
+18519281,Anil Bhat,Retail,Individual,,Salaried,,N/A,,32.18,612.0,,Fully KYC Compliant,2023-12-03,9154833655,anil87@outlook.com,398011,IDFB0391335,Jaipur
+19382850,Nitin Shah,Retail,Individual,,Salaried,,N/A,,65.68,747.0,,Fully KYC Compliant,2023-12-20,8251526053,nitin61@gmail.com,1655633,IDFB0165271,Kochi
+12717621,Lakshmi Khanna,Retail,Individual,,Salaried,,N/A,,40.15,388.0,,Fully KYC Compliant,2023-02-16,7500635607,lakshmi79@yahoo.in,1351882,IDFB0428988,Pune
+13313922,Nisha Agarwal,Retail,Individual,,Salaried,,N/A,,56.26,556.0,,Fully KYC Compliant,2019-07-12,7854882791,nisha27@yahoo.in,1869394,IDFB0604913,Kochi
+15178702,Arun Arora,Retail,Individual,,Salaried,,N/A,,48.24,628.0,,Pending Periodic Update,2021-08-02,7577820119,arun89@gmail.com,1383480,IDFB0184495,Jaipur
+19931039,Beena Sen,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,25.67,888.0,,Fully KYC Compliant,2018-04-06,6937178323,beena50@outlook.com,1675026,IDFB0687472,Bangalore
+15684511,Tanuja Patel,Retail,Individual,,Salaried,,N/A,,31.26,788.0,,Fully KYC Compliant,2018-07-27,7444137948,tanuja10@gmail.com,884005,IDFB0231587,Chandigarh
+14803534,Kamala Chandra,Retail,Individual,,Salaried,,N/A,,80.87,661.0,,Fully KYC Compliant,2022-04-14,9673344832,kamala98@yahoo.in,1782562,IDFB0657549,Chennai
+16645339,Anita Verma,Retail,Individual,,Salaried,,N/A,,21.6,881.0,,V-CIP Pending,2021-11-26,9095632576,anita30@outlook.com,826972,IDFB0274447,Jaipur
+12585179,Girija Sarkar,Retail,Individual,,Salaried,,N/A,,42.22,726.0,,Fully KYC Compliant,2021-12-18,6445174699,girija37@yahoo.in,1849429,IDFB0548363,Chennai
+17337913,Rajesh Biswas,Retail,Individual,,Salaried,,N/A,,24.57,670.0,,Pending Periodic Update,2024-09-29,7241676631,rajesh29@yahoo.in,1348712,IDFB0846702,Hyderabad
+12890758,Beena Basu,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,29.74,649.0,,Fully KYC Compliant,2019-09-02,6293279837,beena92@outlook.com,588497,IDFB0706020,Ahmedabad
+18156117,Arjun Patel,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,39.99,613.0,,Fully KYC Compliant,2022-11-19,7493925517,arjun18@outlook.com,1383480,IDFB0184495,Jaipur
+12644523,Smita Mehta,Retail,Individual,,Salaried,,N/A,,48.61,712.0,,Fully KYC Compliant,2018-07-26,7331441472,smita42@gmail.com,1451632,IDFB0202163,Hyderabad
+15035222,Sudha Verma,Retail,Individual,,Salaried,,N/A,,23.65,614.0,,Fully KYC Compliant,2018-02-03,6517703350,sudha50@yahoo.in,533721,IDFB0743898,Surat
+16908023,Yogesh Dubey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,29.31,665.0,,Fully KYC Compliant,2022-11-26,9426630837,yogesh83@gmail.com,1067166,IDFB0355953,Kolkata
+19351917,Beena Biswas,Retail,Individual,,Salaried,,N/A,,10.47,827.0,,Fully KYC Compliant,2020-11-26,9237246326,beena94@gmail.com,1460833,IDFB0571007,Jaipur
+14970800,Amit Pandey,Retail,Individual,,Salaried,,N/A,,62.33,846.0,,Fully KYC Compliant,2018-10-06,7014044821,amit21@outlook.com,1107311,IDFB0325127,Mumbai
+11143154,Arun Patel,Retail,Individual,,Self-Employed Professional,,N/A,,62.65,678.0,,Fully KYC Compliant,2025-02-20,9118747761,arun65@gmail.com,426272,IDFB0190122,Mumbai
+16376521,Lakshmi Rajan,Retail,Individual,,Salaried,,N/A,,56.35,748.0,,Fully KYC Compliant,2024-03-28,8190743276,lakshmi88@yahoo.in,1180625,IDFB0160816,Mumbai
+16063236,Rekha Desai,Retail,Individual,,Salaried,,N/A,,17.88,734.0,,V-CIP Pending,2024-04-16,6610974971,rekha23@gmail.com,1361690,IDFB0757911,Delhi
+16796140,Arun Hegde,Retail,Individual,,Self-Employed Professional,,N/A,,70.25,646.0,,Fully KYC Compliant,2023-04-23,6002831183,arun87@outlook.com,413363,IDFB0398420,Ahmedabad
+11182434,Savita Bhat,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,39.73,730.0,,Fully KYC Compliant,2024-04-26,6864901161,savita83@outlook.com,662470,IDFB0141111,Pune
+13604594,Rashmi Ghosh,Retail,Individual,,Salaried,,N/A,,73.87,763.0,,Fully KYC Compliant,2024-06-10,9047954848,rashmi20@gmail.com,351305,IDFB0786782,Chandigarh
+18663132,Varsha Krishnan,Retail,Individual,,Salaried,,N/A,,33.87,664.0,,Fully KYC Compliant,2021-06-15,8368499367,varsha42@outlook.com,1351334,IDFB0428988,Pune
+13422521,Savita Gowda,Retail,Individual,,Salaried,,N/A,,14.37,601.0,,Fully KYC Compliant,2020-11-20,7549367214,savita94@gmail.com,474943,IDFB0685184,Pune
+13094449,Hemant Kapoor,Retail,Individual,,Salaried,,N/A,,46.82,705.0,,Pending Periodic Update,2022-05-21,9358469686,hemant34@yahoo.in,429222,IDFB0685184,Pune
+12363346,Beena Chatterjee,Retail,Individual,,Salaried,,N/A,,84.4,704.0,,Pending Periodic Update,2018-11-08,7547754952,beena79@outlook.com,1875769,IDFB0165271,Kochi
+12965837,Usha Iyer,Retail,Individual,,Self-Employed Professional,,N/A,,76.26,727.0,,V-CIP Pending,2019-02-24,7283544143,usha60@gmail.com,558438,IDFB0318054,Surat
+17307188,Naresh Pandey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,5.02,348.0,,Fully KYC Compliant,2020-07-24,9430917698,naresh21@gmail.com,507529,IDFB0914983,Chennai
+17523024,Karthik Sinha,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,34.15,784.0,,Fully KYC Compliant,2025-01-19,9826287456,karthik30@gmail.com,1264696,IDFB0274447,Jaipur
+11509757,Swati Mukherjee,Retail,Individual,,Salaried,,N/A,,57.75,822.0,,Fully KYC Compliant,2021-04-01,8085810544,swati94@yahoo.in,426272,IDFB0190122,Mumbai
+17215166,Sushma Shukla,Retail,Individual,,Self-Employed Professional,,N/A,,41.41,772.0,,Fully KYC Compliant,2024-12-13,7132323753,sushma52@outlook.com,656474,IDFB0800675,Pune
+17476338,Rupa Mukherjee,Retail,Individual,,Self-Employed Professional,,N/A,,55.17,707.0,,Fully KYC Compliant,2018-11-08,6700768163,rupa27@gmail.com,919258,IDFB0685184,Pune
+19836263,Bala Pillai,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,28.69,650.0,,Fully KYC Compliant,2025-03-29,6509633500,bala22@gmail.com,1875769,IDFB0165271,Kochi
+17094775,Nilesh Walia,Retail,Individual,,Salaried,,N/A,,82.25,712.0,,Pending Periodic Update,2024-07-05,8064691788,nilesh58@gmail.com,1077042,IDFB0112649,Lucknow
+18254082,Arjun Dubey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,12.28,755.0,,V-CIP Pending,2019-04-20,9409694073,arjun54@outlook.com,493758,IDFB0961850,Ahmedabad
+17860669,Rakesh Gupta,Retail,Individual,,Salaried,,N/A,,54.92,857.0,,V-CIP Pending,2021-06-11,7969067892,rakesh89@outlook.com,1562597,IDFB0258647,Lucknow
+18019699,Arun Bajaj,Retail,Individual,,Salaried,,N/A,,7.66,701.0,,Fully KYC Compliant,2018-09-02,7024363895,arun88@outlook.com,1351882,IDFB0428988,Pune
+12379367,Arjun Pillai,Retail,Individual,,Salaried,,N/A,,45.8,829.0,,Fully KYC Compliant,2019-12-18,8508470120,arjun60@outlook.com,1153629,IDFB0141111,Pune
+11077970,Nirmala Krishnan,Retail,Individual,,Salaried,,N/A,,16.62,738.0,,Fully KYC Compliant,2024-07-05,6782713243,nirmala10@gmail.com,1885348,IDFB0223514,Bangalore
+14333386,Arjun Basu,Retail,Individual,,Salaried,,N/A,,18.74,836.0,,Fully KYC Compliant,2020-01-29,8629744982,arjun27@outlook.com,383767,IDFB0504531,Ahmedabad
+16241087,Rekha Pillai,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,60.48,625.0,,Fully KYC Compliant,2018-01-26,8514782711,rekha54@yahoo.in,343419,IDFB0223514,Bangalore
+13017553,Dinesh Sinha,Retail,Individual,,Salaried,,N/A,,79.55,711.0,,Fully KYC Compliant,2018-12-08,7370671065,dinesh35@gmail.com,1885348,IDFB0223514,Bangalore
+19860279,Padma Bose,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,67.54,848.0,,Fully KYC Compliant,2022-04-27,6464413657,padma46@gmail.com,1337835,IDFB0657549,Chennai
+18063556,Arun Pandey,Retail,Individual,,Salaried,,N/A,,78.65,715.0,,Fully KYC Compliant,2024-05-10,9647461382,arun75@yahoo.in,1313866,IDFB0185831,Kolkata
+13201392,Rajesh Patil,Retail,Individual,,Salaried,,N/A,,71.7,648.0,,Fully KYC Compliant,2024-03-31,6624682457,rajesh69@yahoo.in,720025,IDFB0521154,Jaipur
+19890432,Rupa Modi,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,15.25,897.0,,Fully KYC Compliant,2018-03-06,9048753607,rupa62@outlook.com,1313866,IDFB0185831,Kolkata
+13297900,Sita Iyer,Retail,Individual,,Salaried,,N/A,,83.22,808.0,,Fully KYC Compliant,2022-08-26,8976561314,sita76@gmail.com,484720,IDFB0790504,Lucknow
+19784848,Latha Dey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,57.55,753.0,,Fully KYC Compliant,2020-09-09,9546577079,latha75@gmail.com,598036,IDFB0814328,Ahmedabad
+10900761,Dinesh Singh,Retail,Individual,,Salaried,,N/A,,28.14,790.0,,Fully KYC Compliant,2021-05-08,9868101231,dinesh58@gmail.com,1337835,IDFB0657549,Chennai
+18851776,Arun Tiwari,Retail,Individual,,Salaried,,N/A,,15.47,754.0,,Fully KYC Compliant,2018-06-29,6750645734,arun33@yahoo.in,1869394,IDFB0604913,Kochi
+13044048,Dinesh Roy,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,40.72,697.0,,Fully KYC Compliant,2024-09-06,9813454831,dinesh81@yahoo.in,481432,IDFB0567288,Ahmedabad
+16440177,Kamala Modi,Retail,Individual,,Salaried,,N/A,,5.04,680.0,,Pending Periodic Update,2021-05-20,9393435879,kamala55@outlook.com,594869,IDFB0961850,Ahmedabad
+16351787,Mohan Biswas,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,50.6,703.0,,Fully KYC Compliant,2022-05-10,8736893707,mohan37@yahoo.in,1477250,IDFB0765100,Kochi
+17915869,Rajesh Walia,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,27.66,868.0,,Fully KYC Compliant,2024-12-31,7487923465,rajesh12@gmail.com,1988006,IDFB0318904,Kochi
+14979308,Sunil Sarkar,Retail,Individual,,Salaried,,N/A,,19.65,722.0,,Pending Periodic Update,2019-04-24,8921448647,sunil46@outlook.com,307938,IDFB0786782,Chandigarh
+19414515,Radha Menon,Retail,Individual,,Salaried,,N/A,,80.91,469.0,,Fully KYC Compliant,2020-07-28,8364504408,radha44@gmail.com,493758,IDFB0961850,Ahmedabad
+13558597,Rahul Kumar,Retail,Individual,,Salaried,,N/A,,33.75,795.0,,Fully KYC Compliant,2020-10-21,6977458805,rahul63@outlook.com,484720,IDFB0790504,Lucknow
+14398719,Pallavi Agarwal,Retail,Individual,,Salaried,,N/A,,44.41,896.0,,Pending Periodic Update,2024-10-27,6333038328,pallavi97@yahoo.in,1162863,IDFB0391335,Jaipur
+15881186,Varsha Tiwari,Retail,Individual,,Salaried,,N/A,,8.68,729.0,,Fully KYC Compliant,2023-05-05,7050145172,varsha75@outlook.com,360505,IDFB0185831,Kolkata
+12926786,Arjun Kamath,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,16.04,828.0,,Pending Periodic Update,2024-07-14,8717563507,arjun72@gmail.com,1313866,IDFB0185831,Kolkata
+13338958,Nisha Hegde,Retail,Individual,,Salaried,,N/A,,59.82,676.0,,Fully KYC Compliant,2021-10-12,7138551618,nisha15@yahoo.in,1460833,IDFB0571007,Jaipur
+16449957,Sudha Patil,Retail,Individual,,Salaried,,N/A,,69.8,396.0,,Fully KYC Compliant,2023-06-28,7135963118,sudha15@outlook.com,1108091,IDFB0800675,Pune
+12120867,Amit Kamath,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,39.52,635.0,,Pending Periodic Update,2022-08-09,8804273332,amit13@outlook.com,1031024,IDFB0961850,Ahmedabad
+19781516,Sanjay Rao,Retail,Individual,,Salaried,,N/A,,37.48,700.0,,Fully KYC Compliant,2018-08-22,6790627722,sanjay75@yahoo.in,1031024,IDFB0961850,Ahmedabad
+12205564,Shyam Mitra,Retail,Individual,,Salaried,,N/A,,26.52,730.0,,Fully KYC Compliant,2022-01-30,6888283201,shyam52@gmail.com,1866366,IDFB0958105,Pune
+15254164,Kamala Kumar,Retail,Individual,,Self-Employed Professional,,N/A,,37.87,711.0,,Pending Periodic Update,2020-05-14,9432897720,kamala54@outlook.com,558588,IDFB0139317,Mumbai
+13506011,Harish Basu,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,63.28,836.0,,Fully KYC Compliant,2023-11-01,7049079690,harish26@yahoo.in,1460833,IDFB0571007,Jaipur
+17144741,Manju Nair,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,23.45,666.0,,Fully KYC Compliant,2019-08-27,9454917051,manju60@yahoo.in,1109970,IDFB0765100,Kochi
+17531306,Prakash Sawant,Retail,Individual,,Salaried,,N/A,,33.73,601.0,,Fully KYC Compliant,2018-07-30,8750337477,prakash59@gmail.com,1460833,IDFB0571007,Jaipur
+13917972,Saroja Banerjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,13.26,758.0,,Fully KYC Compliant,2022-10-06,7179792190,saroja63@yahoo.in,591830,IDFB0657549,Chennai
+14187247,Shyam Paul,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,63.15,775.0,,Fully KYC Compliant,2021-11-04,7951792851,shyam51@outlook.com,413363,IDFB0398420,Ahmedabad
+10317534,Ashok Menon,Retail,Individual,,Salaried,,N/A,,79.83,802.0,,Fully KYC Compliant,2023-01-09,6583248928,ashok44@yahoo.in,598036,IDFB0814328,Ahmedabad
+19829634,Pooja Shukla,Retail,Individual,,Salaried,,N/A,,62.79,817.0,,Fully KYC Compliant,2020-05-21,7937235264,pooja61@yahoo.in,411818,IDFB0914983,Chennai
+16651031,Rekha Chatterjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,77.16,732.0,,Fully KYC Compliant,2021-09-28,7642257889,rekha36@gmail.com,591830,IDFB0657549,Chennai
+12970944,Radha Arora,Retail,Individual,,Salaried,,N/A,,48.01,755.0,,Fully KYC Compliant,2020-11-30,6314875934,radha45@yahoo.in,434187,IDFB0223514,Bangalore
+10913017,Nitin Kapoor,Retail,Individual,,Self-Employed Professional,,N/A,,13.19,621.0,,Fully KYC Compliant,2020-11-23,6963378570,nitin49@yahoo.in,493758,IDFB0961850,Ahmedabad
+11967582,Satish Kapoor,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,32.87,770.0,,V-CIP Pending,2020-03-25,8444913019,satish58@yahoo.in,426272,IDFB0190122,Mumbai
+19636748,Saroja Kapoor,Retail,Individual,,Salaried,,N/A,,31.52,814.0,,Fully KYC Compliant,2025-01-22,8291820358,saroja75@yahoo.in,1477984,IDFB0747592,Chandigarh
+12278772,Tarun Sen,Retail,Individual,,Salaried,,N/A,,76.42,605.0,,Fully KYC Compliant,2018-12-19,6520902244,tarun98@gmail.com,1866366,IDFB0958105,Pune
+18497571,Dinesh Mukherjee,Retail,Individual,,Salaried,,N/A,,56.55,737.0,,Fully KYC Compliant,2019-07-03,9276224628,dinesh51@outlook.com,660935,IDFB0391335,Jaipur
+14028594,Vimala Tiwari,Retail,Individual,,Salaried,,N/A,,11.12,777.0,,Fully KYC Compliant,2024-01-04,6949125560,vimala78@gmail.com,354615,IDFB0223514,Bangalore
+11692724,Saroja Bose,Retail,Individual,,Salaried,,N/A,,68.49,733.0,,Fully KYC Compliant,2019-08-19,8155527705,saroja48@yahoo.in,1866366,IDFB0958105,Pune
+18610848,Arjun Das,Retail,Individual,,Self-Employed Professional,,N/A,,75.5,651.0,,Fully KYC Compliant,2024-03-18,8742141360,arjun15@outlook.com,1561039,IDFB0391335,Jaipur
+14746443,Tarun Sarkar,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,18.63,896.0,,Fully KYC Compliant,2019-07-01,7127903030,tarun40@gmail.com,657644,IDFB0914983,Chennai
+16331963,Yogesh Mitra,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,16.08,697.0,,Fully KYC Compliant,2022-06-19,9403548705,yogesh65@gmail.com,434187,IDFB0223514,Bangalore
+17560544,Ravi Naik,Retail,Individual,,Salaried,,N/A,,69.19,847.0,,Fully KYC Compliant,2023-06-28,7057659070,ravi25@yahoo.in,969343,IDFB0687472,Bangalore
+11280812,Sita Naik,Retail,Individual,,Self-Employed Professional,,N/A,,30.07,757.0,,Fully KYC Compliant,2022-12-27,9948985736,sita19@yahoo.in,1056915,IDFB0705136,Delhi
+12074849,Beena Murthy,Retail,Individual,,Salaried,,N/A,,14.22,630.0,,V-CIP Pending,2020-09-11,7506440086,beena48@outlook.com,399648,IDFB0800675,Pune
+19412971,Jyoti Desai,Retail,Individual,,Salaried,,N/A,,28.29,688.0,,Fully KYC Compliant,2023-04-14,9746017952,jyoti91@outlook.com,307938,IDFB0786782,Chandigarh
+10463166,Nilesh Biswas,Retail,Individual,,Salaried,,N/A,,22.71,356.0,,Fully KYC Compliant,2021-09-08,6955691555,nilesh49@gmail.com,1373751,IDFB0846702,Hyderabad
+12950086,Amit Sawant,Retail,Individual,,Salaried,,N/A,,41.4,740.0,,Fully KYC Compliant,2019-03-02,6536845480,amit19@outlook.com,1808762,IDFB0604913,Kochi
+14425650,Pallavi Kapoor,Retail,Individual,,Salaried,,N/A,,9.9,748.0,,Fully KYC Compliant,2018-03-17,8604405090,pallavi40@outlook.com,1536393,IDFB0504531,Ahmedabad
+18876935,Anil Gupta,Retail,Individual,,Salaried,,N/A,,78.53,430.0,,Fully KYC Compliant,2021-11-27,6217732848,anil53@outlook.com,1607005,IDFB0258647,Lucknow
+17957288,Vijay Yadav,Retail,Individual,,Salaried,,N/A,,49.27,610.0,,V-CIP Pending,2024-02-01,6275266946,vijay34@gmail.com,708550,IDFB0955770,Bangalore
+11549950,Nisha Rao,Retail,Individual,,Salaried,,N/A,,24.69,775.0,,Pending Periodic Update,2018-01-22,6955006433,nisha85@gmail.com,1597872,IDFB0548363,Chennai
+17569194,Venkat Paul,Retail,Individual,,Salaried,,N/A,,55.79,713.0,,Fully KYC Compliant,2019-02-09,9915657267,venkat99@gmail.com,1502507,IDFB0141111,Pune
+15436214,Rakesh Mukherjee,Retail,Individual,,Salaried,,N/A,,18.93,587.0,,V-CIP Pending,2023-07-17,6135219677,rakesh58@outlook.com,1442566,IDFB0165271,Kochi
+12295712,Rohit Biswas,Retail,Individual,,Salaried,,N/A,,44.18,581.0,,Fully KYC Compliant,2019-01-26,7553933768,rohit73@yahoo.in,526149,IDFB0846702,Hyderabad
+19041029,Manoj Sinha,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,31.99,609.0,,Fully KYC Compliant,2019-04-28,9277061908,manoj65@gmail.com,1351334,IDFB0428988,Pune
+10453520,Sushma Bajaj,Retail,Individual,,Salaried,,N/A,,20.38,889.0,,Pending Periodic Update,2020-05-07,8938430358,sushma17@gmail.com,1597872,IDFB0548363,Chennai
+15017122,Priya Modi,Retail,Individual,,Salaried,,N/A,,69.51,703.0,,Fully KYC Compliant,2023-11-17,9750972902,priya96@outlook.com,410148,IDFB0274447,Jaipur
+17791472,Ganesh Naik,Retail,Individual,,Self-Employed Professional,,N/A,,66.06,768.0,,Fully KYC Compliant,2021-03-23,8501170861,ganesh71@gmail.com,1818418,IDFB0398420,Ahmedabad
+12027187,Sanjay Sharma,Retail,Individual,,Salaried,,N/A,,11.52,564.0,,V-CIP Pending,2020-08-18,9315908699,sanjay31@outlook.com,1526124,IDFB0927425,Pune
+10133602,Mohan Agarwal,Retail,Individual,,Salaried,,N/A,,22.86,741.0,,Fully KYC Compliant,2018-09-05,8628734803,mohan53@yahoo.in,306358,IDFB0164867,Delhi
+13456580,Latha Walia,Retail,Individual,,Salaried,,N/A,,29.05,888.0,,Fully KYC Compliant,2024-06-06,7696111148,latha25@yahoo.in,1696624,IDFB0299868,Kochi
+10817592,Sita Sen,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,53.88,806.0,,V-CIP Pending,2024-12-11,7996634525,sita90@yahoo.in,343419,IDFB0223514,Bangalore
+12886777,Latha Menon,Retail,Individual,,Salaried,,N/A,,41.78,738.0,,Fully KYC Compliant,2020-07-20,9499985082,latha19@gmail.com,560841,IDFB0112649,Lucknow
+13729255,Ravi Chakraborty,Retail,Individual,,Salaried,,N/A,,17.04,800.0,,Fully KYC Compliant,2022-02-06,9370435264,ravi56@yahoo.in,1607836,IDFB0800675,Pune
+15437046,Manoj Patel,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,71.82,874.0,,Fully KYC Compliant,2020-08-13,6773721878,manoj25@gmail.com,898142,IDFB0851438,Ahmedabad
+15357893,Saroja Modi,Retail,Individual,,Salaried,,N/A,,58.56,777.0,,Fully KYC Compliant,2023-12-13,6039411275,saroja24@gmail.com,657644,IDFB0914983,Chennai
+19455272,Rakesh Shah,Retail,Individual,,Salaried,,N/A,,25.07,714.0,,Fully KYC Compliant,2020-08-15,8661682224,rakesh29@outlook.com,838618,IDFB0901710,Pune
+12383677,Sushma Chatterjee,Retail,Individual,,Salaried,,N/A,,64.95,763.0,,V-CIP Pending,2020-04-27,7226175513,sushma18@outlook.com,495640,IDFB0318904,Kochi
+18887645,Amit Patel,Retail,Individual,,Salaried,,N/A,,11.61,776.0,,Fully KYC Compliant,2019-03-07,8396855696,amit81@outlook.com,358543,IDFB0355953,Kolkata
+12722260,Yogesh Sarkar,Retail,Individual,,Salaried,,N/A,,68.88,404.0,,Fully KYC Compliant,2020-06-05,7967367317,yogesh64@yahoo.in,413363,IDFB0398420,Ahmedabad
+14502046,Arun Trivedi,Retail,Individual,,Salaried,,N/A,,25.37,865.0,,Pending Periodic Update,2023-01-06,9580728441,arun72@yahoo.in,316253,IDFB0164867,Delhi
+11257487,Kavita Mitra,Retail,Individual,,Salaried,,N/A,,39.59,664.0,,Fully KYC Compliant,2023-12-12,8692708154,kavita29@yahoo.in,1673385,IDFB0428988,Pune
+15358916,Nirmala Das,Retail,Individual,,Salaried,,N/A,,43.95,881.0,,V-CIP Pending,2020-04-24,8365629799,nirmala76@gmail.com,598036,IDFB0814328,Ahmedabad
+19944411,Mohit Ghosh,Retail,Individual,,Salaried,,N/A,,31.09,718.0,,Fully KYC Compliant,2024-05-01,6456746853,mohit45@outlook.com,1085236,IDFB0698646,Bangalore
+13901459,Naresh Naidu,Retail,Individual,,Self-Employed Professional,,N/A,,18.43,875.0,,Fully KYC Compliant,2023-04-06,6684111573,naresh70@gmail.com,1108091,IDFB0800675,Pune
+18018784,Shilpa Menon,Retail,Individual,,Salaried,,N/A,,77.89,620.0,,Pending Periodic Update,2024-06-08,9923747016,shilpa43@outlook.com,588497,IDFB0706020,Ahmedabad
+13933891,Beena Chakraborty,Retail,Individual,,Self-Employed Professional,,N/A,,27.03,793.0,,Fully KYC Compliant,2020-10-21,7329897270,beena28@gmail.com,1853723,IDFB0190122,Mumbai
+19017781,Sunil Chandra,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,71.52,900.0,,Pending Periodic Update,2018-10-10,7647241238,sunil37@yahoo.in,1437543,IDFB0927425,Pune
+12802006,Meena Rajan,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,30.23,623.0,,Fully KYC Compliant,2021-02-18,9097111623,meena23@gmail.com,1049053,IDFB0318904,Kochi
+13947686,Suresh Rajan,Retail,Individual,,Salaried,,N/A,,56.86,749.0,,Fully KYC Compliant,2019-02-05,6828817975,suresh21@yahoo.in,1739023,IDFB0548363,Chennai
+11442425,Poonam Dubey,Retail,Individual,,Salaried,,N/A,,31.33,733.0,,Fully KYC Compliant,2018-07-12,8517397133,poonam98@gmail.com,558707,IDFB0181390,Pune
+10079629,Rohit Rao,Retail,Individual,,Salaried,,N/A,,66.23,868.0,,Fully KYC Compliant,2019-12-20,8943115389,rohit10@gmail.com,1313866,IDFB0185831,Kolkata
+13279770,Rohit Yadav,Retail,Individual,,Salaried,,N/A,,45.07,714.0,,Fully KYC Compliant,2020-01-01,6114468657,rohit14@outlook.com,434187,IDFB0223514,Bangalore
+14003502,Ramesh Naik,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,73.29,755.0,,Fully KYC Compliant,2022-04-10,9209597020,ramesh74@yahoo.in,656474,IDFB0800675,Pune
+15269888,Yogesh Desai,Retail,Individual,,Salaried,,N/A,,70.47,711.0,,V-CIP Pending,2020-11-14,7808367355,yogesh42@gmail.com,1888268,IDFB0757911,Delhi
+15050681,Shilpa Pillai,Retail,Individual,,Salaried,,N/A,,9.77,603.0,,Fully KYC Compliant,2021-05-13,8974426531,shilpa97@yahoo.in,1403328,IDFB0958105,Pune
+19820425,Meena Kumar,Retail,Individual,,Salaried,,N/A,,45.81,638.0,,Fully KYC Compliant,2023-06-26,9867085407,meena16@yahoo.in,736663,IDFB0164867,Delhi
+16595660,Rajesh Rajan,Retail,Individual,,Self-Employed Professional,,N/A,,81.78,779.0,,Fully KYC Compliant,2024-02-20,9532160569,rajesh23@outlook.com,1728057,IDFB0223514,Bangalore
+18395509,Anita Reddy,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,40.59,677.0,,Fully KYC Compliant,2018-06-30,8118231476,anita53@outlook.com,606494,IDFB0318054,Surat
+12413824,Saroja Biswas,Retail,Individual,,Salaried,,N/A,,61.07,715.0,,Fully KYC Compliant,2024-12-05,9199525270,saroja94@outlook.com,694192,IDFB0181390,Pune
+13625041,Manoj Chatterjee,Retail,Individual,,Salaried,,N/A,,10.12,669.0,,Fully KYC Compliant,2022-01-15,9152827854,manoj94@yahoo.in,1409764,IDFB0846702,Hyderabad
+13725039,Anil Naik,Retail,Individual,,Salaried,,N/A,,78.41,769.0,,V-CIP Pending,2019-10-09,8756147044,anil23@gmail.com,1067326,IDFB0917710,Kolkata
+11593210,Nilesh Mehta,Retail,Individual,,Salaried,,N/A,,29.98,654.0,,Fully KYC Compliant,2020-05-01,7172441987,nilesh73@gmail.com,364830,IDFB0914983,Chennai
+16442871,Tarun Kapoor,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,58.73,632.0,,Fully KYC Compliant,2018-10-23,8273471294,tarun47@outlook.com,1607836,IDFB0800675,Pune
+13741764,Vijay Sharma,Retail,Individual,,Salaried,,N/A,,33.92,851.0,,V-CIP Pending,2020-12-27,9688710512,vijay78@gmail.com,598036,IDFB0814328,Ahmedabad
+18344124,Neha Ghosh,Retail,Individual,,Salaried,,N/A,,69.03,787.0,,Pending Periodic Update,2021-02-06,7115418817,neha41@yahoo.in,1067166,IDFB0355953,Kolkata
+14633832,Suresh Sen,Retail,Individual,,Self-Employed Professional,,N/A,,73.33,788.0,,Fully KYC Compliant,2021-06-25,8858530891,suresh73@gmail.com,969343,IDFB0687472,Bangalore
+13161196,Rahul Hegde,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,84.76,781.0,,Fully KYC Compliant,2018-09-10,8888225253,rahul80@yahoo.in,1162863,IDFB0391335,Jaipur
+19357205,Prakash Biswas,Retail,Individual,,Salaried,,N/A,,9.59,546.0,,Pending Periodic Update,2024-01-14,6007519256,prakash56@gmail.com,1875769,IDFB0165271,Kochi
+18940771,Venkat Bajaj,Retail,Individual,,Self-Employed Professional,,N/A,,48.31,635.0,,Fully KYC Compliant,2023-05-15,7328816600,venkat62@gmail.com,1153629,IDFB0141111,Pune
+10758058,Tarun Mehta,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,44.7,759.0,,Fully KYC Compliant,2021-08-31,9840832853,tarun54@gmail.com,1988006,IDFB0318904,Kochi
+15820879,Rahul Agarwal,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,78.4,740.0,,Fully KYC Compliant,2019-05-09,8765437985,rahul88@outlook.com,1218703,IDFB0685184,Pune
+17198745,Manju Iyer,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,13.09,798.0,,Fully KYC Compliant,2021-10-28,7332729411,manju96@yahoo.in,1562597,IDFB0258647,Lucknow
+17191834,Tanuja Dey,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,48.06,874.0,,Pending Periodic Update,2022-03-10,6116154584,tanuja12@gmail.com,493758,IDFB0961850,Ahmedabad
+12157223,Ramesh Arora,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,23.26,521.0,,Fully KYC Compliant,2018-04-11,7354949562,ramesh64@outlook.com,560841,IDFB0112649,Lucknow
+12445091,Tarun Naidu,Retail,Individual,,Salaried,,N/A,,20.39,815.0,,Fully KYC Compliant,2021-04-19,8013285012,tarun72@outlook.com,1067326,IDFB0917710,Kolkata
+13408290,Rakesh Agarwal,Retail,Individual,,Salaried,,N/A,,28.74,629.0,,V-CIP Pending,2025-02-09,7081875187,rakesh50@yahoo.in,1651814,IDFB0173731,Surat
+19346109,Vikram Yadav,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,44.94,690.0,,Fully KYC Compliant,2021-11-22,6426908380,vikram27@outlook.com,343419,IDFB0223514,Bangalore
+12729518,Nitin Hegde,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,35.49,886.0,,Fully KYC Compliant,2024-04-15,9820670371,nitin37@gmail.com,1503742,IDFB0428988,Pune
+16812974,Kavita Sawant,Retail,Individual,,Salaried,,N/A,,41.57,785.0,,Pending Periodic Update,2023-05-27,6694706589,kavita81@outlook.com,694192,IDFB0181390,Pune
+13998336,Neha Naidu,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,82.47,743.0,,Fully KYC Compliant,2023-06-13,9646893003,neha69@outlook.com,1485829,IDFB0685184,Pune
+11632778,Sushma Ghosh,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,11.14,892.0,,Fully KYC Compliant,2019-07-03,8690858186,sushma69@gmail.com,1597872,IDFB0548363,Chennai
+16909088,Saroja Walia,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,13.03,680.0,,Fully KYC Compliant,2024-02-03,9551918892,saroja56@outlook.com,399648,IDFB0800675,Pune
+17833571,Lakshmi Patil,Retail,Individual,,Salaried,,N/A,,73.52,803.0,,Fully KYC Compliant,2020-09-16,9647606637,lakshmi65@outlook.com,1675026,IDFB0687472,Bangalore
+17892974,Rahul Chakraborty,Retail,Individual,,Salaried,,N/A,,64.68,701.0,,Fully KYC Compliant,2021-03-25,8231135218,rahul28@gmail.com,352537,IDFB0519894,Kochi
+14556962,Beena Rajan,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,57.79,804.0,,Fully KYC Compliant,2024-09-13,6180918748,beena88@gmail.com,1373751,IDFB0846702,Hyderabad
+18864557,Saroja Yadav,Retail,Individual,,Self-Employed Professional,,N/A,,10.9,719.0,,Fully KYC Compliant,2022-09-04,6478808419,saroja58@yahoo.in,1849429,IDFB0548363,Chennai
+17956515,Kavita Kamath,Retail,Individual,,Salaried,,N/A,,58.03,761.0,,Fully KYC Compliant,2021-07-06,8802310023,kavita43@gmail.com,410148,IDFB0274447,Jaipur
+12079158,Geetha Murthy,Retail,Individual,,Salaried,,N/A,,10.84,840.0,,Fully KYC Compliant,2019-04-02,9812713982,geetha31@gmail.com,1561039,IDFB0391335,Jaipur
+15385016,Poonam Verma,Retail,Individual,,Salaried,,N/A,,19.88,858.0,,Fully KYC Compliant,2022-02-20,8154853699,poonam43@gmail.com,351305,IDFB0786782,Chandigarh
+13773425,Arun Roy,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,71.22,799.0,,Pending Periodic Update,2021-09-09,6787818249,arun99@yahoo.in,306358,IDFB0164867,Delhi
+18189773,Venkat Joshi,Retail,Individual,,Salaried,,N/A,,41.76,859.0,,Fully KYC Compliant,2021-01-06,8801877488,venkat89@yahoo.in,1696624,IDFB0299868,Kochi
+11219383,Usha Roy,Retail,Individual,,Self-Employed Professional,,N/A,,75.65,818.0,,Fully KYC Compliant,2022-06-23,6143083765,usha83@gmail.com,1888268,IDFB0757911,Delhi
+18828751,Vimala Modi,Retail,Individual,,Salaried,,N/A,,45.94,633.0,,Fully KYC Compliant,2019-10-11,8418928074,vimala65@gmail.com,1888268,IDFB0757911,Delhi
+15873137,Sudha Singh,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,27.12,838.0,,Fully KYC Compliant,2024-09-09,9248658785,sudha97@gmail.com,1502507,IDFB0141111,Pune
+11852028,Sita Sharma,Retail,Individual,,Salaried,,N/A,,25.43,709.0,,Fully KYC Compliant,2025-03-11,7581019353,sita26@yahoo.in,350600,IDFB0824035,Chandigarh
+17357364,Nitin Agarwal,Retail,Individual,,Salaried,,N/A,,11.46,760.0,,Fully KYC Compliant,2024-03-30,6172425589,nitin16@outlook.com,861437,IDFB0548363,Chennai
+18991683,Jyoti Hegde,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,25.03,753.0,,Pending Periodic Update,2020-01-16,6495511749,jyoti87@yahoo.in,1970111,IDFB0687472,Bangalore
+15472039,Anil Rao,Retail,Individual,,Salaried,,N/A,,69.75,867.0,,Fully KYC Compliant,2021-01-30,7180325085,anil46@yahoo.in,1902734,IDFB0318054,Surat
+18386242,Ramesh Chakraborty,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,21.57,776.0,,Fully KYC Compliant,2024-04-30,7185121190,ramesh86@yahoo.in,1775440,IDFB0223514,Bangalore
+13971992,Rohit Chandra,Retail,Individual,,Self-Employed Professional,,N/A,,70.42,790.0,,Fully KYC Compliant,2022-02-02,7209162473,rohit61@yahoo.in,1004447,IDFB0165271,Kochi
+13556220,Jyoti Biswas,Retail,Individual,,Salaried,,N/A,,56.87,779.0,,Fully KYC Compliant,2021-10-08,7997884438,jyoti37@yahoo.in,382931,IDFB0706020,Ahmedabad
+10082590,Satish Kamath,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,74.51,626.0,,Fully KYC Compliant,2023-09-13,6787080061,satish43@yahoo.in,352537,IDFB0519894,Kochi
+15261113,Karthik Murthy,Retail,Individual,,Self-Employed Professional,,N/A,,43.78,631.0,,Fully KYC Compliant,2022-03-01,8246815279,karthik63@yahoo.in,736663,IDFB0164867,Delhi
+15876422,Rahul Kulkarni,Retail,Individual,,Salaried,,N/A,,62.98,894.0,,Pending Periodic Update,2019-12-22,8200355277,rahul26@outlook.com,334788,IDFB0519894,Kochi
+16896309,Naresh Pillai,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,59.56,603.0,,Fully KYC Compliant,2021-04-18,8362008301,naresh46@yahoo.in,594869,IDFB0961850,Ahmedabad
+12429955,Aarti Sawant,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,10.3,623.0,,Fully KYC Compliant,2020-09-15,6081332014,aarti29@gmail.com,430629,IDFB0185831,Kolkata
+12674953,Savita Iyer,Retail,Individual,,Salaried,,N/A,,54.34,712.0,,Fully KYC Compliant,2021-03-21,8001828364,savita98@gmail.com,720025,IDFB0521154,Jaipur
+11917605,Rekha Rao,Retail,Individual,,Salaried,,N/A,,66.76,855.0,,Fully KYC Compliant,2019-10-12,6340757029,rekha56@outlook.com,350600,IDFB0824035,Chandigarh
+12167263,Manju Paul,Retail,Individual,,Self-Employed Professional,,N/A,,64.21,838.0,,Fully KYC Compliant,2024-02-20,9635603437,manju38@outlook.com,429222,IDFB0685184,Pune
+12105441,Mohan Kamath,Retail,Individual,,Salaried,,N/A,,64.3,385.0,,Pending Periodic Update,2024-10-31,9151092642,mohan80@outlook.com,736663,IDFB0164867,Delhi
+19765942,Mohit Rao,Retail,Individual,,Self-Employed Professional,,N/A,,51.04,346.0,,Fully KYC Compliant,2020-12-22,8746140058,mohit19@yahoo.in,1675026,IDFB0687472,Bangalore
+17028528,Mohan Biswas,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,76.77,855.0,,Pending Periodic Update,2021-11-03,7223625826,mohan64@outlook.com,1502507,IDFB0141111,Pune
+10002506,Mohan Yadav,Retail,Individual,,Salaried,,N/A,,5.85,796.0,,Fully KYC Compliant,2024-06-10,8830813360,mohan21@outlook.com,1485829,IDFB0685184,Pune
+18029294,Shilpa Banerjee,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,52.82,582.0,,V-CIP Pending,2024-03-09,6613885409,shilpa69@yahoo.in,558588,IDFB0139317,Mumbai
+17325797,Arun Kamath,Retail,Individual,,Salaried,,N/A,,34.67,852.0,,Fully KYC Compliant,2019-06-22,6689460603,arun41@outlook.com,1011884,IDFB0185831,Kolkata
+13874889,Amit Naik,Retail,Individual,,Salaried,,N/A,,81.92,819.0,,Fully KYC Compliant,2018-03-27,6159197003,amit93@outlook.com,1335205,IDFB0423466,Bangalore
+15488333,Ganesh Mehta,Retail,Individual,,Salaried,,N/A,,10.75,677.0,,Fully KYC Compliant,2022-09-09,7953425767,ganesh89@gmail.com,1477250,IDFB0765100,Kochi
+13931851,Kavita Naik,Retail,Individual,,Salaried,,N/A,,67.32,646.0,,Fully KYC Compliant,2023-06-05,9730943065,kavita43@yahoo.in,577488,IDFB0958105,Pune
+19099481,Manoj Biswas,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,32.93,588.0,,Fully KYC Compliant,2022-01-09,7756950832,manoj85@yahoo.in,766991,IDFB0173731,Surat
+11047756,Sita Agarwal,Retail,Individual,,Salaried,,N/A,,61.89,755.0,,Fully KYC Compliant,2024-10-22,8393350891,sita72@yahoo.in,720025,IDFB0521154,Jaipur
+15586095,Priya Walia,Retail,Individual,,Salaried,,N/A,,36.95,842.0,,Fully KYC Compliant,2020-01-13,7575716307,priya24@yahoo.in,1728057,IDFB0223514,Bangalore
+16810142,Pallavi Naidu,Retail,Individual,,Salaried,,N/A,,12.51,666.0,,V-CIP Pending,2024-11-24,6634752245,pallavi53@outlook.com,1885348,IDFB0223514,Bangalore
+15518628,Amit Pillai,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,29.09,741.0,,Pending Periodic Update,2024-05-31,7076321736,amit83@outlook.com,1739023,IDFB0548363,Chennai
+12188276,Arjun Bhat,Retail,Individual,,Self-Employed Professional,,N/A,,9.35,760.0,,Fully KYC Compliant,2023-01-10,7434798380,arjun50@outlook.com,861437,IDFB0548363,Chennai
+10078656,Suresh Mitra,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,12.6,722.0,,V-CIP Pending,2018-09-04,8399755145,suresh18@outlook.com,1031024,IDFB0961850,Ahmedabad
+11013946,Beena Desai,Retail,Individual,,Salaried,,N/A,,64.41,628.0,,Pending Periodic Update,2018-11-19,8771081474,beena53@yahoo.in,1085236,IDFB0698646,Bangalore
+19222462,Padma Menon,Retail,Individual,,Salaried,,N/A,,61.55,809.0,,Fully KYC Compliant,2022-05-06,8330242571,padma51@outlook.com,656474,IDFB0800675,Pune
+12353459,Nilesh Sarkar,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,39.18,748.0,,Pending Periodic Update,2019-09-12,8108167022,nilesh12@gmail.com,884005,IDFB0231587,Chandigarh
+19302279,Sanjay Kamath,Retail,Individual,,Salaried,,N/A,,22.43,760.0,,Fully KYC Compliant,2018-05-29,9916885832,sanjay97@yahoo.in,1673385,IDFB0428988,Pune
+11953321,Rekha Roy,Retail,Individual,,Salaried,,N/A,,29.89,753.0,,Fully KYC Compliant,2018-08-14,7058905995,rekha58@yahoo.in,1460833,IDFB0571007,Jaipur
+10253338,Shilpa Joshi,Retail,Individual,,Salaried,,N/A,,55.7,446.0,,Fully KYC Compliant,2022-06-04,9972538126,shilpa13@yahoo.in,766991,IDFB0173731,Surat
+16468871,Swati Roy,Retail,Individual,,Salaried,,N/A,,27.57,658.0,,Fully KYC Compliant,2018-04-28,6352237249,swati51@outlook.com,1782562,IDFB0657549,Chennai
+15355678,Gopal Mehta,Retail,Individual,,Salaried,,N/A,,26.41,653.0,,Fully KYC Compliant,2024-01-12,8650379072,gopal67@outlook.com,306358,IDFB0164867,Delhi
+17627753,Varsha Tiwari,Retail,Individual,,Salaried,,N/A,,22.63,469.0,,Fully KYC Compliant,2018-08-12,8469474190,varsha57@outlook.com,1004447,IDFB0165271,Kochi
+12643498,Satish Rao,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,22.22,445.0,,V-CIP Pending,2024-07-22,6001647226,satish39@yahoo.in,591830,IDFB0657549,Chennai
+17769209,Kavita Yadav,Retail,Individual,,Salaried,,N/A,,56.1,796.0,,Pending Periodic Update,2018-03-27,8222019401,kavita48@yahoo.in,398011,IDFB0391335,Jaipur
+15316920,Rajesh Bhat,Retail,Individual,,Salaried,,N/A,,11.59,869.0,,Fully KYC Compliant,2024-08-02,8365336977,rajesh49@outlook.com,310656,IDFB0343224,Lucknow
+12524563,Hemant Verma,Retail,Individual,,Salaried,,N/A,,36.44,746.0,,Fully KYC Compliant,2019-08-03,9205845020,hemant49@yahoo.in,826972,IDFB0274447,Jaipur
+14864073,Amit Bose,Retail,Individual,,Salaried,,N/A,,68.06,781.0,,Fully KYC Compliant,2019-09-29,9826757977,amit52@outlook.com,1536393,IDFB0504531,Ahmedabad
+13529970,Rakesh Arora,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,70.88,780.0,,Fully KYC Compliant,2022-11-11,6848193560,rakesh67@yahoo.in,358543,IDFB0355953,Kolkata
+11978397,Girish Chakraborty,Retail,Individual,,Salaried,,N/A,,75.06,727.0,,Fully KYC Compliant,2023-03-09,8776732306,girish88@outlook.com,1654244,IDFB0519894,Kochi
+19446554,Nirmala Chandra,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,58.91,827.0,,Fully KYC Compliant,2021-02-21,7040813676,nirmala59@yahoo.in,969343,IDFB0687472,Bangalore
+14106895,Rahul Banerjee,Retail,Individual,,Salaried,,N/A,,27.39,897.0,,V-CIP Pending,2020-04-18,6218884267,rahul38@yahoo.in,1866366,IDFB0958105,Pune
+12086125,Sushma Kapoor,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,40.22,723.0,,Fully KYC Compliant,2024-06-14,8208054953,sushma92@yahoo.in,1022871,IDFB0548363,Chennai
+13293397,Vikram Sawant,Retail,Individual,,Self-Employed Professional,,N/A,,48.67,580.0,,Fully KYC Compliant,2022-10-02,6869965369,vikram32@gmail.com,1502507,IDFB0141111,Pune
+12672163,Bala Naik,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,71.26,761.0,,Pending Periodic Update,2020-03-10,8101445827,bala46@gmail.com,354615,IDFB0223514,Bangalore
+16258477,Kavita Bajaj,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,32.66,768.0,,Fully KYC Compliant,2018-06-29,9971205514,kavita29@outlook.com,594869,IDFB0961850,Ahmedabad
+11650976,Dinesh Dubey,Retail,Individual,,Salaried,,N/A,,61.76,711.0,,Fully KYC Compliant,2025-02-23,9958876469,dinesh96@outlook.com,660935,IDFB0391335,Jaipur
+15786293,Sunil Krishnan,Retail,Individual,,Salaried,,N/A,,74.47,726.0,,Fully KYC Compliant,2020-02-09,9341993197,sunil92@gmail.com,1109970,IDFB0765100,Kochi
+14016961,Naresh Patil,Retail,Individual,,Salaried,,N/A,,49.38,742.0,,Fully KYC Compliant,2023-02-16,7771683487,naresh84@gmail.com,1696624,IDFB0299868,Kochi
+13165409,Beena Dubey,Retail,Individual,,Salaried,,N/A,,44.41,894.0,,Fully KYC Compliant,2021-03-10,6375181191,beena97@yahoo.in,351305,IDFB0786782,Chandigarh
+17652482,Bala Gupta,Retail,Individual,,Salaried,,N/A,,30.03,848.0,,Fully KYC Compliant,2019-02-21,8780890337,bala30@gmail.com,1853723,IDFB0190122,Mumbai
+12088792,Pallavi Desai,Retail,Individual,,Salaried,,N/A,,13.34,328.0,,Fully KYC Compliant,2018-11-08,8263012285,pallavi68@yahoo.in,458758,IDFB0164867,Delhi
+17794103,Shyam Sharma,Retail,Individual,,Salaried,,N/A,,65.17,826.0,,Fully KYC Compliant,2019-09-11,9272185911,shyam27@outlook.com,1090864,IDFB0184495,Jaipur
+18103133,Manoj Desai,Retail,Individual,,Salaried,,N/A,,48.84,742.0,,V-CIP Pending,2023-09-28,9260410438,manoj27@gmail.com,351305,IDFB0786782,Chandigarh
+15185697,Venkat Murthy,Retail,Individual,,Salaried,,N/A,,82.94,655.0,,Pending Periodic Update,2019-03-08,8442684904,venkat19@outlook.com,493758,IDFB0961850,Ahmedabad
+12237487,Mohit Singh,Retail,Individual,,Salaried,,N/A,,33.48,464.0,,Fully KYC Compliant,2024-04-04,8168170623,mohit22@yahoo.in,1655633,IDFB0165271,Kochi
+11131429,Smita Shetty,Retail,Individual,,Self-Employed - Business Promoter/Director,,N/A,,29.49,828.0,,Fully KYC Compliant,2018-03-27,7698595004,smita97@gmail.com,558707,IDFB0181390,Pune
+12594373,Pooja Rao,Retail,Individual,,Salaried,,N/A,,80.63,865.0,,Fully KYC Compliant,2025-03-11,6494679870,pooja48@outlook.com,1090864,IDFB0184495,Jaipur
+18020728,Nitin Sarkar,Retail,Individual,,Salaried,,N/A,,75.57,769.0,,Fully KYC Compliant,2020-06-22,6612526061,nitin67@outlook.com,1218703,IDFB0685184,Pune
+171950692,Horizon Traders LLP,Wealth,Business Entity,LLP,,Pharmaceuticals,Yes,111.89,,,2.0,Fully KYC Compliant,2022-01-19,7712247861,hori618@company.in,355823,IDFB0757911,Delhi
+149992223,Modern Traders & Co,Wealth,Business Entity,Partnership,,Engineering Goods,Yes,76.59,,,7.0,Fully KYC Compliant,2019-08-01,9815036128,mode758@company.in,884005,IDFB0231587,Chandigarh
+126287107,Integrated Pharma (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Media & Entertainment,Yes,117.68,,,2.0,Fully KYC Compliant,2024-12-13,9693560978,inte625@company.in,521939,IDFB0160816,Mumbai
+157727441,Aarti Ghosh,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,403.3,651.0,,Fully KYC Compliant,2023-07-13,6616535214,aarti50@gmail.com,558707,IDFB0181390,Pune
+146647963,Sushma Hegde,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,145.67,605.0,,Fully KYC Compliant,2023-06-22,7609046288,sushma86@gmail.com,306358,IDFB0164867,Delhi
+140741851,National Logistics,Wealth,Business Entity,Proprietorship,,Education & Training,Yes,120.61,,,6.0,Fully KYC Compliant,2019-01-21,7742259059,nati572@company.in,1300329,IDFB0620625,Jaipur
+116306927,Mohit Trivedi,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,199.46,537.0,,Fully KYC Compliant,2022-08-31,7929032459,mohit21@gmail.com,826972,IDFB0274447,Jaipur
+198792238,Shilpa Menon,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,261.62,733.0,,Fully KYC Compliant,2020-01-17,7682224009,shilpa89@gmail.com,411818,IDFB0914983,Chennai
+165197161,Reliable Traders (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Education & Training,No,142.03,,,2.0,Fully KYC Compliant,2019-10-17,8219265719,reli304@company.in,328575,IDFB0961850,Ahmedabad
+153495213,Advanced Fabricators,Wealth,Business Entity,Proprietorship,,Gems & Jewellery,No,87.62,,,8.0,Fully KYC Compliant,2021-06-21,6491906696,adva832@company.in,1031024,IDFB0961850,Ahmedabad
+159681863,Landmark Traders & Co,Wealth,Business Entity,Partnership,,Education & Training,Yes,142.07,,,5.0,Fully KYC Compliant,2020-03-03,7161303639,land155@company.in,399648,IDFB0800675,Pune
+120212005,Sterling Fabricators LLP,Wealth,Business Entity,LLP,,Chemicals,Yes,38.32,,,2.0,Fully KYC Compliant,2024-08-10,7457836482,ster157@company.in,1437543,IDFB0927425,Pune
+123826539,Global Technologies,Wealth,Business Entity,Proprietorship,,Paper & Packaging,Yes,90.54,,,2.0,Fully KYC Compliant,2022-02-01,6221431883,glob519@company.in,1290344,IDFB0800675,Pune
+184008129,Greenfield Industries Limited,Wealth,Business Entity,Limited,,Construction & Real Estate,Yes,25.0,,,3.0,Fully KYC Compliant,2024-09-18,8675993426,gree451@company.in,461737,IDFB0620625,Jaipur
+190158181,Sudha Hegde,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,406.53,794.0,,Fully KYC Compliant,2021-05-02,9264867661,sudha53@gmail.com,394979,IDFB0344670,Lucknow
+123622082,Dynamic Textiles,Wealth,Business Entity,Proprietorship,,Electrical Equipment,Yes,130.89,,,3.0,Fully KYC Compliant,2020-07-18,6674888046,dyna681@company.in,413363,IDFB0398420,Ahmedabad
+171619377,Apex Manufacturing Ltd,Wealth,Business Entity,Limited,,Hospitality,No,134.83,,,2.0,Fully KYC Compliant,2023-10-24,9747271061,apex328@company.in,1002032,IDFB0185831,Kolkata
+101375163,Progressive Logistics,Wealth,Business Entity,Proprietorship,,Pharmaceuticals,Yes,92.52,,,4.0,Fully KYC Compliant,2024-12-31,8851761741,prog314@company.in,591830,IDFB0657549,Chennai
+148024788,Innovative Healthcare Pvt Ltd,Wealth,Business Entity,Private Limited,,Food Processing,Yes,126.72,,,2.0,Fully KYC Compliant,2019-06-07,6365408558,inno519@company.in,1655633,IDFB0165271,Kochi
+152468053,Horizon Steel Works & Sons,Wealth,Business Entity,Partnership,,IT & Software Services,No,77.99,,,5.0,Fully KYC Compliant,2022-02-06,8268745829,hori486@company.in,1085236,IDFB0698646,Bangalore
+145782536,United Technologies & Associates,Wealth,Business Entity,Partnership,,Chemicals,Yes,98.49,,,1.0,Fully KYC Compliant,2019-07-28,6046385581,unit960@company.in,1739023,IDFB0548363,Chennai
+193433134,Sunrise Agro & Associates,Wealth,Business Entity,Partnership,,Engineering Goods,Yes,73.7,,,2.0,Fully KYC Compliant,2023-08-13,8053597620,sunr584@company.in,956897,IDFB0398420,Ahmedabad
+153720530,Tanuja Modi,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,215.82,751.0,,Fully KYC Compliant,2019-04-16,7077774010,tanuja71@gmail.com,1109970,IDFB0765100,Kochi
+106358948,Hemant Singh,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,312.26,738.0,,Fully KYC Compliant,2022-11-03,6416433044,hemant70@gmail.com,398011,IDFB0391335,Jaipur
+122505996,Rashmi Singh,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,434.52,860.0,,Fully KYC Compliant,2019-03-15,6815577921,rashmi69@gmail.com,556712,IDFB0126739,Surat
+187738779,Advanced Agro (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Auto Ancillaries,Yes,127.82,,,2.0,Fully KYC Compliant,2023-03-06,9520229084,adva840@company.in,652140,IDFB0851438,Ahmedabad
+184638966,Greenfield Solutions LLP,Wealth,Business Entity,LLP,,IT & Software Services,No,109.52,,,4.0,Pending Periodic Update,2020-07-24,9717125532,gree371@company.in,1191357,IDFB0165271,Kochi
+116623066,Ajay Mishra,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,253.57,805.0,,Fully KYC Compliant,2018-07-13,6912486068,ajay41@gmail.com,1153629,IDFB0141111,Pune
+139028411,Beena Kumar,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,260.25,897.0,,Fully KYC Compliant,2021-05-20,9827276446,beena37@gmail.com,1049053,IDFB0318904,Kochi
+127919248,United Distributors (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Gems & Jewellery,Yes,70.23,,,6.0,Fully KYC Compliant,2023-04-08,7554270788,unit928@company.in,521939,IDFB0160816,Mumbai
+170817806,Neha Shetty,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,236.72,788.0,,Fully KYC Compliant,2021-07-19,7871964328,neha63@gmail.com,355823,IDFB0757911,Delhi
+169466837,Bharat Steel Works,Wealth,Business Entity,Proprietorship,,Healthcare & Diagnostics,Yes,85.47,,,2.0,Fully KYC Compliant,2018-05-22,8256586996,bhar297@company.in,884005,IDFB0231587,Chandigarh
+119840459,Greenfield Enterprises LLP,Wealth,Business Entity,LLP,,Electrical Equipment,Yes,85.84,,,5.0,Fully KYC Compliant,2023-05-21,7018298078,gree539@company.in,1442566,IDFB0165271,Kochi
+142488587,Manju Krishnan,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,293.08,659.0,,Fully KYC Compliant,2018-04-08,8858793679,manju94@gmail.com,660935,IDFB0391335,Jaipur
+174976405,Nitin Arora,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,468.88,632.0,,Fully KYC Compliant,2021-02-19,6038934482,nitin74@gmail.com,350600,IDFB0824035,Chandigarh
+123900959,United Logistics,Wealth,Business Entity,Proprietorship,,Steel & Metal Fabrication,Yes,117.99,,,3.0,Fully KYC Compliant,2022-02-15,7269343320,unit666@company.in,652140,IDFB0851438,Ahmedabad
+173528159,Spectrum Textiles,Wealth,Business Entity,Proprietorship,,Trading - Wholesale,Yes,113.86,,,8.0,Fully KYC Compliant,2024-11-22,9183561385,spec603@company.in,1022871,IDFB0548363,Chennai
+125658522,Nilesh Shukla,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,123.56,810.0,,Fully KYC Compliant,2022-11-01,7664677320,nilesh23@gmail.com,1903984,IDFB0181390,Pune
+143428645,Innovative Logistics LLP,Wealth,Business Entity,LLP,,Consumer Electronics,Yes,44.89,,,7.0,Fully KYC Compliant,2018-10-17,9463303268,inno643@company.in,1562597,IDFB0258647,Lucknow
+149556893,United Pharma & Associates,Wealth,Business Entity,Partnership,,Electrical Equipment,Yes,71.33,,,1.0,Fully KYC Compliant,2019-07-26,7228670392,unit427@company.in,556712,IDFB0126739,Surat
+193456117,Nitin Reddy,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,221.94,752.0,,Fully KYC Compliant,2022-09-08,9202533287,nitin26@gmail.com,1960030,IDFB0698646,Bangalore
+104160696,Reliable Agro LLP,Wealth,Business Entity,LLP,,Plastics & Rubber,No,59.9,,,2.0,Fully KYC Compliant,2019-11-26,8344026244,reli350@company.in,413363,IDFB0398420,Ahmedabad
+167139599,Reliable Exports,Wealth,Business Entity,Proprietorship,,Plastics & Rubber,Yes,49.97,,,3.0,Fully KYC Compliant,2025-02-05,8207562794,reli808@company.in,1351882,IDFB0428988,Pune
+114093142,Reliable Healthcare,Wealth,Business Entity,Proprietorship,,Electrical Equipment,Yes,48.37,,,2.0,Fully KYC Compliant,2022-08-30,6599379049,reli196@company.in,360505,IDFB0185831,Kolkata
+172741023,Rakesh Yadav,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,433.63,769.0,,Fully KYC Compliant,2021-08-14,9119996484,rakesh65@gmail.com,1460833,IDFB0571007,Jaipur
+121521722,Manju Basu,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,316.86,647.0,,Fully KYC Compliant,2024-05-06,9986380693,manju97@gmail.com,1004447,IDFB0165271,Kochi
+124595493,Ganesh Kamath,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,297.41,607.0,,Fully KYC Compliant,2019-09-01,7969230585,ganesh92@gmail.com,861437,IDFB0548363,Chennai
+153178155,Karthik Sawant,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,364.51,852.0,,Fully KYC Compliant,2020-11-12,9403705119,karthik77@gmail.com,1878969,IDFB0548363,Chennai
+145283520,Rajesh Kumar,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,80.09,664.0,,Fully KYC Compliant,2020-07-02,9714710097,rajesh77@gmail.com,1952323,IDFB0185831,Kolkata
+150211170,Premier Fabricators Pvt Ltd,Wealth,Business Entity,Private Limited,,Media & Entertainment,No,138.88,,,4.0,Fully KYC Compliant,2020-05-25,9795657425,prem380@company.in,1731398,IDFB0786782,Chandigarh
+179607250,Prakash Basu,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,430.55,454.0,,Fully KYC Compliant,2021-08-03,6819740497,prakash76@gmail.com,1988006,IDFB0318904,Kochi
+149368185,Arun Bhat,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,371.45,723.0,,Fully KYC Compliant,2020-02-26,9535800980,arun33@gmail.com,1876800,IDFB0608520,Lucknow
+174800852,Progressive Constructions Pvt Ltd,Wealth,Business Entity,Private Limited,,Consumer Electronics,Yes,78.79,,,2.0,Fully KYC Compliant,2023-07-07,9207518361,prog272@company.in,1335205,IDFB0423466,Bangalore
+191650507,Reliable Services LLP,Wealth,Business Entity,LLP,,Education & Training,Yes,15.53,,,4.0,Fully KYC Compliant,2022-05-08,6839458962,reli678@company.in,656474,IDFB0800675,Pune
+155781059,Greenfield Logistics,Wealth,Business Entity,Proprietorship,,Engineering Goods,Yes,40.76,,,4.0,Fully KYC Compliant,2018-10-16,9553811802,gree437@company.in,429222,IDFB0685184,Pune
+137866783,Modern Pharma,Wealth,Business Entity,Proprietorship,,Paper & Packaging,Yes,86.06,,,4.0,Pending Periodic Update,2024-02-28,9087889512,mode812@company.in,1808762,IDFB0604913,Kochi
+128587813,Bharat Industries LLP,Wealth,Business Entity,LLP,,Consumer Electronics,Yes,71.11,,,4.0,Fully KYC Compliant,2024-06-04,6387490649,bhar223@company.in,1869394,IDFB0604913,Kochi
+173662161,Jyoti Tiwari,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,457.13,826.0,,Fully KYC Compliant,2019-05-03,8606465375,jyoti20@gmail.com,1667013,IDFB0202163,Hyderabad
+130280058,Integrated Fabricators & Associates,Wealth,Business Entity,Partnership,,Media & Entertainment,Yes,34.63,,,3.0,Fully KYC Compliant,2019-10-14,6345966812,inte157@company.in,1494367,IDFB0521154,Jaipur
+197077158,Landmark Industries Pvt Ltd,Wealth,Business Entity,Private Limited,,Healthcare & Diagnostics,Yes,53.81,,,4.0,Fully KYC Compliant,2022-08-21,8763514788,land172@company.in,1607827,IDFB0958105,Pune
+178592914,Rupa Naidu,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,435.09,456.0,,Fully KYC Compliant,2022-01-10,9384426626,rupa26@gmail.com,591830,IDFB0657549,Chennai
+134362530,Swati Iyer,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,104.91,697.0,,Fully KYC Compliant,2018-08-23,6270860919,swati15@gmail.com,1694574,IDFB0428988,Pune
+118475240,Landmark Logistics (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Ceramics & Tiles,No,50.05,,,3.0,Fully KYC Compliant,2019-06-25,9515436063,land368@company.in,898142,IDFB0851438,Ahmedabad
+152305484,Sterling Healthcare,Wealth,Business Entity,Proprietorship,,Steel & Metal Fabrication,Yes,69.38,,,6.0,Fully KYC Compliant,2022-06-05,9500286420,ster328@company.in,681927,IDFB0620625,Jaipur
+176662235,Yogesh Biswas,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,284.67,865.0,,Fully KYC Compliant,2020-08-18,9935125447,yogesh98@gmail.com,413363,IDFB0398420,Ahmedabad
+119340567,United Exports & Sons,Wealth,Business Entity,Partnership,,Chemicals,Yes,130.68,,,4.0,Fully KYC Compliant,2020-03-27,8656887886,unit226@company.in,1382121,IDFB0170619,Kochi
+137235637,Beena Tiwari,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,469.71,801.0,,Fully KYC Compliant,2018-10-11,6485827788,beena26@gmail.com,1655633,IDFB0165271,Kochi
+148789233,Apex Logistics (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Trading - Wholesale,Yes,37.09,,,4.0,Fully KYC Compliant,2022-10-16,6283371137,apex848@company.in,1337835,IDFB0657549,Chennai
+179074511,Seema Dubey,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,386.29,769.0,,Fully KYC Compliant,2024-05-27,7853106468,seema26@gmail.com,560841,IDFB0112649,Lucknow
+163806371,Anita Mishra,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,474.47,694.0,,Fully KYC Compliant,2024-07-30,6553664546,anita33@gmail.com,1351334,IDFB0428988,Pune
+171495438,Arun Modi,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,183.99,838.0,,Fully KYC Compliant,2024-08-15,8248148866,arun93@gmail.com,383767,IDFB0504531,Ahmedabad
+130886845,Pooja Pandey,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,337.35,699.0,,Fully KYC Compliant,2022-10-19,6620870415,pooja94@gmail.com,372254,IDFB0851438,Ahmedabad
+150391077,Ravi Arora,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,445.75,659.0,,Fully KYC Compliant,2020-04-30,6915162137,ravi93@gmail.com,1775440,IDFB0223514,Bangalore
+128821657,Manju Desai,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,440.09,863.0,,Fully KYC Compliant,2023-03-18,7424319674,manju61@gmail.com,1085236,IDFB0698646,Bangalore
+151721756,Padma Sen,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,209.3,892.0,,Fully KYC Compliant,2019-09-17,9738171289,padma74@gmail.com,493758,IDFB0961850,Ahmedabad
+146243905,Horizon Healthcare (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Chemicals,Yes,97.82,,,10.0,Fully KYC Compliant,2023-01-11,7952967568,hori778@company.in,1739023,IDFB0548363,Chennai
+190269306,Rahul Sen,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,263.08,755.0,,Fully KYC Compliant,2023-01-04,6076492188,rahul77@gmail.com,328575,IDFB0961850,Ahmedabad
+166970255,Manju Chatterjee,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,491.94,807.0,,Fully KYC Compliant,2024-01-17,9567533150,manju45@gmail.com,1607827,IDFB0958105,Pune
+153675284,Priya Rao,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,296.23,464.0,,Fully KYC Compliant,2022-03-27,8515118264,priya16@gmail.com,1086296,IDFB0299868,Kochi
+168012197,Integrated Services (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Media & Entertainment,Yes,45.47,,,7.0,Fully KYC Compliant,2019-05-11,9178535454,inte293@company.in,1348712,IDFB0846702,Hyderabad
+140819455,Pallavi Reddy,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,416.95,620.0,,Fully KYC Compliant,2024-12-17,9592006280,pallavi18@gmail.com,720025,IDFB0521154,Jaipur
+147113086,Sunrise Manufacturing & Co,Wealth,Business Entity,Partnership,,Pharmaceuticals,Yes,82.44,,,4.0,Fully KYC Compliant,2022-12-12,6763039860,sunr837@company.in,1731398,IDFB0786782,Chandigarh
+141161097,Apex Distributors (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Electrical Equipment,Yes,96.8,,,4.0,Fully KYC Compliant,2023-01-18,9480156208,apex973@company.in,1067326,IDFB0917710,Kolkata
+188960159,Pioneer Traders Pvt Ltd,Wealth,Business Entity,Private Limited,,Steel & Metal Fabrication,Yes,131.42,,,7.0,Fully KYC Compliant,2024-05-20,8448553961,pion739@company.in,1264696,IDFB0274447,Jaipur
+100033657,Jyoti Gowda,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,174.84,756.0,,Fully KYC Compliant,2025-03-10,7191786584,jyoti75@gmail.com,1423707,IDFB0640531,Chandigarh
+155508788,Gopal Das,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,230.41,796.0,,Fully KYC Compliant,2018-11-22,9437011316,gopal95@gmail.com,1264696,IDFB0274447,Jaipur
+107272253,Sterling Constructions LLP,Wealth,Business Entity,LLP,,Media & Entertainment,Yes,94.13,,,1.0,Fully KYC Compliant,2024-10-09,7185922638,ster901@company.in,351305,IDFB0786782,Chandigarh
+105451494,Premier Exports,Wealth,Business Entity,Proprietorship,,Agriculture & Agro Processing,No,37.0,,,3.0,Fully KYC Compliant,2019-05-26,8716136986,prem795@company.in,1739023,IDFB0548363,Chennai
+185730099,Pioneer Agro (India) Pvt Ltd,Wealth,Business Entity,Private Limited,,Food Processing,Yes,114.09,,,3.0,Fully KYC Compliant,2019-09-01,9334511250,pion250@company.in,1818418,IDFB0398420,Ahmedabad
+121451914,Bharat Distributors & Co,Wealth,Business Entity,Partnership,,Plastics & Rubber,Yes,93.3,,,1.0,Pending Periodic Update,2020-10-08,7632699336,bhar277@company.in,394979,IDFB0344670,Lucknow
+191644901,Shree Infra,Wealth,Business Entity,Proprietorship,,Pharmaceuticals,Yes,95.34,,,2.0,Pending Periodic Update,2021-04-22,9201023929,shre611@company.in,1808469,IDFB0170619,Kochi
+177229472,Shilpa Tiwari,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,455.24,709.0,,Fully KYC Compliant,2019-06-26,7478878472,shilpa35@gmail.com,1477250,IDFB0765100,Kochi
+198882906,Radha Das,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,263.71,732.0,,Fully KYC Compliant,2020-08-28,9016736632,radha12@gmail.com,1460833,IDFB0571007,Jaipur
+133076337,Dinesh Walia,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,245.97,643.0,,Fully KYC Compliant,2022-01-26,7749715367,dinesh32@gmail.com,358543,IDFB0355953,Kolkata
+167801513,Pioneer Logistics & Sons,Wealth,Business Entity,Partnership,,Gems & Jewellery,Yes,56.52,,,9.0,Fully KYC Compliant,2021-10-06,8983108669,pion806@company.in,766991,IDFB0173731,Surat
+117340944,Mohan Iyer,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,122.48,739.0,,Fully KYC Compliant,2019-12-29,8413232739,mohan18@gmail.com,1888268,IDFB0757911,Delhi
+144724750,Spectrum Traders & Co,Wealth,Business Entity,Partnership,,Ceramics & Tiles,Yes,104.55,,,3.0,Fully KYC Compliant,2023-05-25,8278510074,spec665@company.in,1337835,IDFB0657549,Chennai
+183139687,Velocity Services Pvt Ltd,Wealth,Business Entity,Private Limited,,Paper & Packaging,Yes,123.96,,,5.0,Fully KYC Compliant,2019-08-04,7498520818,velo606@company.in,558438,IDFB0318054,Surat
+167961486,Velocity Manufacturing,Wealth,Business Entity,Proprietorship,,Food Processing,No,98.57,,,7.0,Fully KYC Compliant,2018-05-06,6490100186,velo142@company.in,1056915,IDFB0705136,Delhi
+128268233,Shilpa Dey,Wealth,Individual / HNI,,Self-Employed - Business Promoter/Director,,N/A,,176.79,725.0,,Fully KYC Compliant,2022-12-19,9416539662,shilpa62@gmail.com,1696624,IDFB0299868,Kochi
+3944066236,Landmark Enterprises,Business Banking,Business Entity,Proprietorship,,Chemicals,Yes,46.03,,,3.0,Fully KYC Compliant,2020-06-27,8603829809,land715@company.in,1378733,IDFB0126739,Surat
+3208061430,Bharat Textiles (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Hospitality,Yes,37.37,,,2.0,Fully KYC Compliant,2020-09-20,7682425108,bhar908@company.in,1022871,IDFB0548363,Chennai
+3951322686,Shree Technologies (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Trading - Wholesale,Yes,64.17,,,4.0,Fully KYC Compliant,2020-11-20,8803940876,shre811@company.in,1869394,IDFB0604913,Kochi
+3691029794,Progressive Logistics Pvt Ltd,Business Banking,Business Entity,Private Limited,,Hospitality,Yes,52.49,,,4.0,Fully KYC Compliant,2020-02-06,8134058480,prog841@company.in,1351882,IDFB0428988,Pune
+3776337771,Apex Distributors,Business Banking,Business Entity,Proprietorship,,Pharmaceuticals,Yes,76.25,,,7.0,Fully KYC Compliant,2019-07-29,7399913705,apex679@company.in,1970111,IDFB0687472,Bangalore
+3228006220,Dynamic Steel Works (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Textile & Garments,Yes,27.74,,,5.0,Fully KYC Compliant,2024-07-05,9012111499,dyna971@company.in,313589,IDFB0344670,Lucknow
+3084664711,Sterling Infra Pvt Ltd,Business Banking,Business Entity,Private Limited,,Food Processing,Yes,22.01,,,3.0,Fully KYC Compliant,2019-04-16,7023985407,ster433@company.in,956897,IDFB0398420,Ahmedabad
+3751008005,Advanced Pharma,Business Banking,Business Entity,Proprietorship,,Electrical Equipment,No,86.17,,,3.0,Fully KYC Compliant,2019-12-11,7168620769,adva945@company.in,720025,IDFB0521154,Jaipur
+3065122234,Bharat Fabricators Pvt Ltd,Business Banking,Business Entity,Private Limited,,Media & Entertainment,Yes,37.93,,,6.0,Fully KYC Compliant,2025-01-05,8112109238,bhar114@company.in,434187,IDFB0223514,Bangalore
+3993598070,Dynamic Logistics,Business Banking,Business Entity,Proprietorship,,Pharmaceuticals,Yes,85.74,,,5.0,KYC Docs Pending,2018-05-03,6318764268,dyna515@company.in,1443635,IDFB0620625,Jaipur
+3291839700,Sunrise Technologies,Business Banking,Business Entity,Proprietorship,,Textile & Garments,Yes,41.71,,,7.0,Fully KYC Compliant,2025-03-21,9612068642,sunr848@company.in,1348712,IDFB0846702,Hyderabad
+3262395744,Spectrum Industries,Business Banking,Business Entity,Proprietorship,,Paper & Packaging,Yes,80.67,,,8.0,Fully KYC Compliant,2018-12-11,9363223244,spec523@company.in,1218703,IDFB0685184,Pune
+3882899064,Greenfield Constructions,Business Banking,Business Entity,Proprietorship,,Electrical Equipment,Yes,48.52,,,3.0,Fully KYC Compliant,2022-12-02,9790095542,gree563@company.in,1952323,IDFB0185831,Kolkata
+3840353615,Apex Pharma Pvt Ltd,Business Banking,Business Entity,Private Limited,,Import-Export Trading,Yes,66.84,,,2.0,KYC Docs Pending,2023-10-06,6756547717,apex188@company.in,1544687,IDFB0711316,Delhi
+3158593855,Integrated Distributors Pvt Ltd,Business Banking,Business Entity,Private Limited,,Chemicals,Yes,61.2,,,3.0,Fully KYC Compliant,2020-10-14,7833283382,inte749@company.in,1448637,IDFB0706020,Ahmedabad
+3509878282,Sunrise Services & Associates,Business Banking,Business Entity,Partnership,,Food Processing,No,34.7,,,4.0,Pending Periodic Update,2020-03-27,8686958052,sunr285@company.in,1061742,IDFB0344670,Lucknow
+3480646527,Greenfield Services & Sons,Business Banking,Business Entity,Partnership,,IT & Software Services,Yes,65.43,,,7.0,Fully KYC Compliant,2022-02-14,8413294730,gree964@company.in,1002032,IDFB0185831,Kolkata
+3263290320,Modern Textiles (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Paper & Packaging,No,81.8,,,1.0,Fully KYC Compliant,2022-01-24,7882973833,mode684@company.in,1849429,IDFB0548363,Chennai
+3006835483,Shree Exports Pvt Ltd,Business Banking,Business Entity,Private Limited,,Logistics & Transport,Yes,72.02,,,2.0,Pending Periodic Update,2021-11-09,7169691674,shre455@company.in,1731398,IDFB0786782,Chandigarh
+3156271894,Advanced Manufacturing,Business Banking,Business Entity,Proprietorship,,Hospitality,Yes,72.94,,,1.0,KYC Docs Pending,2019-12-06,8965415044,adva997@company.in,1191357,IDFB0165271,Kochi
+3787465762,Sunrise Solutions & Sons,Business Banking,Business Entity,Partnership,,Import-Export Trading,Yes,73.59,,,5.0,Fully KYC Compliant,2021-02-15,8676988294,sunr348@company.in,1731398,IDFB0786782,Chandigarh
+3212767023,National Infra & Co,Business Banking,Business Entity,Partnership,,Steel & Metal Fabrication,Yes,71.12,,,2.0,Fully KYC Compliant,2021-10-14,7797952540,nati192@company.in,529895,IDFB0674351,Hyderabad
+3200914120,Horizon Textiles,Business Banking,Business Entity,Proprietorship,,Plastics & Rubber,Yes,51.2,,,3.0,Fully KYC Compliant,2021-10-12,6276849045,hori996@company.in,410148,IDFB0274447,Jaipur
+3732903427,Greenfield Steel Works,Business Banking,Business Entity,Proprietorship,,Engineering Goods,Yes,36.48,,,9.0,Fully KYC Compliant,2019-01-01,6530592831,gree612@company.in,334788,IDFB0519894,Kochi
+3692321907,Sunrise Agro LLP,Business Banking,Business Entity,LLP,,Healthcare & Diagnostics,Yes,23.32,,,2.0,Fully KYC Compliant,2024-08-08,9583532892,sunr618@company.in,1383480,IDFB0184495,Jaipur
+3866065753,Innovative Manufacturing & Associates,Business Banking,Business Entity,Partnership,,Plastics & Rubber,No,78.65,,,2.0,Fully KYC Compliant,2020-12-21,7064417063,inno825@company.in,1451632,IDFB0202163,Hyderabad
+3400173776,United Manufacturing LLP,Business Banking,Business Entity,LLP,,Hospitality,Yes,10.97,,,1.0,Fully KYC Compliant,2023-03-03,9032277400,unit944@company.in,910498,IDFB0202163,Hyderabad
+3522727664,Global Services (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Consumer Electronics,Yes,79.42,,,6.0,Fully KYC Compliant,2024-04-09,7700019376,glob714@company.in,455923,IDFB0711316,Delhi
+3554665435,Sunrise Solutions & Co,Business Banking,Business Entity,Partnership,,Electrical Equipment,Yes,87.83,,,1.0,Fully KYC Compliant,2020-10-05,8979359975,sunr908@company.in,360505,IDFB0185831,Kolkata
+3165147319,Advanced Constructions & Sons,Business Banking,Business Entity,Partnership,,Steel & Metal Fabrication,Yes,26.1,,,3.0,Pending Periodic Update,2023-07-25,9521385435,adva228@company.in,1245948,IDFB0832948,Kolkata
+3915552249,Pioneer Solutions (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Plastics & Rubber,Yes,71.07,,,8.0,Fully KYC Compliant,2021-04-15,6481072942,pion317@company.in,1443635,IDFB0620625,Jaipur
+3614395357,Horizon Traders LLP,Business Banking,Business Entity,LLP,,Electrical Equipment,Yes,58.42,,,9.0,Pending Periodic Update,2024-03-31,9385266863,hori635@company.in,766991,IDFB0173731,Surat
+3139150088,Innovative Industries,Business Banking,Business Entity,Proprietorship,,Consumer Electronics,Yes,42.43,,,7.0,Fully KYC Compliant,2018-02-20,8729383941,inno671@company.in,1655633,IDFB0165271,Kochi
+3961646458,Greenfield Distributors & Co,Business Banking,Business Entity,Partnership,,Hospitality,Yes,39.65,,,3.0,Pending Periodic Update,2021-04-17,6041187284,gree423@company.in,358543,IDFB0355953,Kolkata
+3575007037,United Traders,Business Banking,Business Entity,Proprietorship,,Textile & Garments,Yes,40.14,,,6.0,Pending Periodic Update,2024-12-15,9574729168,unit637@company.in,1109970,IDFB0765100,Kochi
+3085237803,Bharat Constructions Pvt Ltd,Business Banking,Business Entity,Private Limited,,Import-Export Trading,Yes,51.84,,,7.0,Fully KYC Compliant,2019-07-02,6032345100,bhar114@company.in,588497,IDFB0706020,Ahmedabad
+3295940430,Progressive Technologies (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Agriculture & Agro Processing,Yes,60.96,,,2.0,Fully KYC Compliant,2020-06-14,8281001183,prog241@company.in,372254,IDFB0851438,Ahmedabad
+3988631800,Landmark Distributors LLP,Business Banking,Business Entity,LLP,,Plastics & Rubber,No,58.91,,,3.0,Fully KYC Compliant,2020-02-16,9961986715,land282@company.in,1853723,IDFB0190122,Mumbai
+3139112647,Integrated Fabricators (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Electrical Equipment,Yes,49.53,,,4.0,Pending Periodic Update,2020-11-28,6169533378,inte258@company.in,1477250,IDFB0765100,Kochi
+3784538002,United Pharma,Business Banking,Business Entity,Proprietorship,,Education & Training,Yes,20.64,,,6.0,Fully KYC Compliant,2024-11-03,7554310405,unit949@company.in,1085236,IDFB0698646,Bangalore
+3838394629,Integrated Solutions LLP,Business Banking,Business Entity,LLP,,Engineering Goods,Yes,26.59,,,1.0,Fully KYC Compliant,2018-08-20,7341223925,inte660@company.in,343419,IDFB0223514,Bangalore
+3632936264,Greenfield Distributors (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Engineering Goods,Yes,73.49,,,2.0,KYC Docs Pending,2019-01-08,7641099335,gree963@company.in,1451632,IDFB0202163,Hyderabad
+3132662279,Advanced Traders LLP,Business Banking,Business Entity,LLP,,Steel & Metal Fabrication,Yes,28.63,,,3.0,KYC Docs Pending,2021-05-11,7558858718,adva531@company.in,382931,IDFB0706020,Ahmedabad
+3474613615,Bharat Infra Pvt Ltd,Business Banking,Business Entity,Private Limited,,Auto Ancillaries,Yes,77.73,,,3.0,Fully KYC Compliant,2024-03-03,8329202338,bhar426@company.in,558588,IDFB0139317,Mumbai
+3374288625,National Pharma,Business Banking,Business Entity,Proprietorship,,Consumer Electronics,Yes,77.83,,,1.0,Fully KYC Compliant,2023-10-08,7216315046,nati166@company.in,1434961,IDFB0778563,Ahmedabad
+3541532277,Innovative Manufacturing Ltd,Business Banking,Business Entity,Limited,,IT & Software Services,Yes,42.42,,,4.0,Fully KYC Compliant,2023-09-04,6208127631,inno856@company.in,1109970,IDFB0765100,Kochi
+3190594351,Dynamic Fabricators Pvt Ltd,Business Banking,Business Entity,Private Limited,,Consumer Electronics,Yes,35.88,,,2.0,Fully KYC Compliant,2024-07-04,8568822513,dyna990@company.in,1651814,IDFB0173731,Surat
+3271515939,Innovative Enterprises Pvt Ltd,Business Banking,Business Entity,Private Limited,,Pharmaceuticals,Yes,16.01,,,5.0,Pending Periodic Update,2018-08-14,7892828575,inno546@company.in,399648,IDFB0800675,Pune
+3430558033,Global Healthcare (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Logistics & Transport,No,66.9,,,7.0,Fully KYC Compliant,2018-05-26,8846084241,glob672@company.in,708550,IDFB0955770,Bangalore
+3768074162,Global Distributors LLP,Business Banking,Business Entity,LLP,,Gems & Jewellery,Yes,35.75,,,7.0,Fully KYC Compliant,2021-07-27,6138818636,glob455@company.in,481432,IDFB0567288,Ahmedabad
+3153268524,Velocity Industries & Associates,Business Banking,Business Entity,Partnership,,Media & Entertainment,Yes,11.61,,,10.0,Fully KYC Compliant,2018-01-10,6721060532,velo935@company.in,1503742,IDFB0428988,Pune
+3153286274,Spectrum Enterprises LLP,Business Banking,Business Entity,LLP,,Engineering Goods,Yes,69.28,,,8.0,KYC Docs Pending,2022-11-04,9614885306,spec695@company.in,411818,IDFB0914983,Chennai
+3634681445,Shree Technologies & Co,Business Banking,Business Entity,Partnership,,Pharmaceuticals,Yes,44.05,,,2.0,Fully KYC Compliant,2019-03-02,9978330967,shre687@company.in,1338351,IDFB0243577,Jaipur
+3482959211,Spectrum Manufacturing & Associates,Business Banking,Business Entity,Partnership,,Plastics & Rubber,Yes,73.78,,,5.0,Fully KYC Compliant,2018-08-25,8239756092,spec139@company.in,1067166,IDFB0355953,Kolkata
+3252981311,Global Steel Works,Business Banking,Business Entity,Proprietorship,,Logistics & Transport,Yes,47.18,,,5.0,Fully KYC Compliant,2022-05-03,7412968500,glob784@company.in,1031024,IDFB0961850,Ahmedabad
+3510496631,Progressive Agro,Business Banking,Business Entity,Proprietorship,,Consumer Electronics,No,25.26,,,1.0,Fully KYC Compliant,2020-07-11,9138042747,prog235@company.in,430629,IDFB0185831,Kolkata
+3810378059,National Fabricators & Sons,Business Banking,Business Entity,Partnership,,Import-Export Trading,No,54.74,,,2.0,Fully KYC Compliant,2024-10-18,7956430944,nati688@company.in,1480913,IDFB0846702,Hyderabad
+3489257009,Modern Services (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Media & Entertainment,No,46.33,,,3.0,Fully KYC Compliant,2018-08-01,7710742823,mode269@company.in,1383480,IDFB0184495,Jaipur
+3965220965,United Distributors,Business Banking,Business Entity,Proprietorship,,Import-Export Trading,Yes,67.38,,,3.0,Fully KYC Compliant,2018-12-17,9680427970,unit699@company.in,1061742,IDFB0344670,Lucknow
+3518728399,Advanced Industries & Associates,Business Banking,Business Entity,Partnership,,Textile & Garments,Yes,30.42,,,5.0,Fully KYC Compliant,2024-07-10,7864555266,adva990@company.in,1675026,IDFB0687472,Bangalore
+3741451275,Greenfield Healthcare,Business Banking,Business Entity,Proprietorship,,Media & Entertainment,Yes,45.29,,,2.0,Pending Periodic Update,2022-12-04,9538970923,gree541@company.in,360505,IDFB0185831,Kolkata
+3392294338,Bharat Traders Pvt Ltd,Business Banking,Business Entity,Private Limited,,Construction & Real Estate,Yes,89.41,,,6.0,Fully KYC Compliant,2024-10-19,7335933264,bhar340@company.in,1607005,IDFB0258647,Lucknow
+3637974204,Reliable Logistics Pvt Ltd,Business Banking,Business Entity,Private Limited,,Auto Ancillaries,No,73.63,,,1.0,Fully KYC Compliant,2019-02-20,7973405207,reli688@company.in,1031024,IDFB0961850,Ahmedabad
+3348007865,Reliable Pharma Pvt Ltd,Business Banking,Business Entity,Private Limited,,Textile & Garments,No,75.78,,,1.0,Fully KYC Compliant,2024-10-30,9724645519,reli729@company.in,1383480,IDFB0184495,Jaipur
+3378881644,Integrated Traders,Business Banking,Business Entity,Proprietorship,,Steel & Metal Fabrication,Yes,46.5,,,2.0,Fully KYC Compliant,2020-01-19,7848711457,inte113@company.in,1494367,IDFB0521154,Jaipur
+3313227456,Spectrum Services (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Auto Ancillaries,Yes,32.12,,,5.0,Fully KYC Compliant,2021-07-21,6738550180,spec295@company.in,969343,IDFB0687472,Bangalore
+3987855603,Horizon Constructions LLP,Business Banking,Business Entity,LLP,,Trading - Wholesale,No,56.48,,,3.0,Fully KYC Compliant,2020-03-07,9849487760,hori585@company.in,1348712,IDFB0846702,Hyderabad
+3969900267,Innovative Traders & Co,Business Banking,Business Entity,Partnership,,IT & Software Services,Yes,86.26,,,5.0,Fully KYC Compliant,2022-04-10,7943595967,inno249@company.in,461737,IDFB0620625,Jaipur
+3306569457,Apex Textiles LLP,Business Banking,Business Entity,LLP,,Gems & Jewellery,Yes,89.98,,,3.0,Fully KYC Compliant,2021-01-08,9520450054,apex586@company.in,1480913,IDFB0846702,Hyderabad
+3093243077,Spectrum Fabricators Pvt Ltd,Business Banking,Business Entity,Private Limited,,Electrical Equipment,Yes,63.57,,,2.0,Fully KYC Compliant,2022-05-02,9076924592,spec593@company.in,1607827,IDFB0958105,Pune
+3237146802,Horizon Enterprises & Co,Business Banking,Business Entity,Partnership,,Hospitality,Yes,24.54,,,1.0,Fully KYC Compliant,2022-02-15,6420174452,hori736@company.in,1808762,IDFB0604913,Kochi
+3625520008,United Industries Pvt Ltd,Business Banking,Business Entity,Private Limited,,Agriculture & Agro Processing,Yes,52.2,,,4.0,Pending Periodic Update,2019-10-06,8001243215,unit326@company.in,1597872,IDFB0548363,Chennai
+3381238814,Modern Traders,Business Banking,Business Entity,Proprietorship,,Electrical Equipment,Yes,86.65,,,7.0,Fully KYC Compliant,2021-04-30,7638433762,mode169@company.in,1597872,IDFB0548363,Chennai
+3885664035,Advanced Traders & Associates,Business Banking,Business Entity,Partnership,,Agriculture & Agro Processing,Yes,87.53,,,3.0,Fully KYC Compliant,2018-09-10,6277689394,adva129@company.in,1004447,IDFB0165271,Kochi
+3351025893,Pioneer Agro & Associates,Business Banking,Business Entity,Partnership,,Engineering Goods,Yes,28.38,,,4.0,Fully KYC Compliant,2020-11-02,6118436963,pion860@company.in,691038,IDFB0318054,Surat
+3787434456,Innovative Constructions,Business Banking,Business Entity,Proprietorship,,Pharmaceuticals,No,12.93,,,4.0,Fully KYC Compliant,2018-01-16,6934616503,inno815@company.in,1218703,IDFB0685184,Pune
+3645851220,Progressive Services LLP,Business Banking,Business Entity,LLP,,Engineering Goods,Yes,34.9,,,6.0,Fully KYC Compliant,2022-09-12,9384134652,prog967@company.in,1056915,IDFB0705136,Delhi
+3095985012,Global Textiles LLP,Business Banking,Business Entity,LLP,,Engineering Goods,Yes,30.48,,,4.0,Fully KYC Compliant,2019-06-15,9931939875,glob149@company.in,1109970,IDFB0765100,Kochi
+3747824029,Premier Manufacturing (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Consumer Electronics,Yes,34.25,,,6.0,Fully KYC Compliant,2019-05-23,8955541883,prem109@company.in,606494,IDFB0318054,Surat
+3408191451,Bharat Manufacturing (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Ceramics & Tiles,Yes,68.03,,,2.0,Fully KYC Compliant,2018-06-19,7871231166,bhar248@company.in,1544146,IDFB0685184,Pune
+3623706856,Premier Services Pvt Ltd,Business Banking,Business Entity,Private Limited,,Gems & Jewellery,Yes,58.07,,,6.0,Fully KYC Compliant,2020-04-10,9119006606,prem133@company.in,708550,IDFB0955770,Bangalore
+3980176803,United Enterprises Pvt Ltd,Business Banking,Business Entity,Private Limited,,Education & Training,Yes,88.57,,,3.0,Fully KYC Compliant,2018-10-30,6886336773,unit557@company.in,1351334,IDFB0428988,Pune
+3209968985,Advanced Services & Sons,Business Banking,Business Entity,Partnership,,Ceramics & Tiles,No,76.34,,,7.0,Fully KYC Compliant,2023-03-03,9169427095,adva975@company.in,1526124,IDFB0927425,Pune
+3412085622,Integrated Healthcare Pvt Ltd,Business Banking,Business Entity,Private Limited,,IT & Software Services,No,49.74,,,6.0,Pending Periodic Update,2020-05-06,8431683220,inte164@company.in,1348712,IDFB0846702,Hyderabad
+3679512810,Greenfield Healthcare,Business Banking,Business Entity,Proprietorship,,Trading - Wholesale,Yes,69.66,,,8.0,Fully KYC Compliant,2018-08-30,6404301891,gree751@company.in,1477250,IDFB0765100,Kochi
+3876126038,Dynamic Infra,Business Banking,Business Entity,Proprietorship,,Education & Training,Yes,52.89,,,7.0,Fully KYC Compliant,2018-05-28,8941831566,dyna304@company.in,1694574,IDFB0428988,Pune
+3351125141,Integrated Technologies,Business Banking,Business Entity,Proprietorship,,Healthcare & Diagnostics,Yes,60.78,,,4.0,Pending Periodic Update,2023-01-28,6696129163,inte886@company.in,1808469,IDFB0170619,Kochi
+3168484382,Sterling Textiles LLP,Business Banking,Business Entity,LLP,,Trading - Wholesale,Yes,28.59,,,4.0,Fully KYC Compliant,2018-09-10,7505001085,ster567@company.in,1434961,IDFB0778563,Ahmedabad
+3104097666,Greenfield Solutions,Business Banking,Business Entity,Proprietorship,,Import-Export Trading,Yes,48.52,,,3.0,Pending Periodic Update,2024-01-24,7179874227,gree672@company.in,1696624,IDFB0299868,Kochi
+3950909054,Apex Agro (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Media & Entertainment,Yes,57.84,,,3.0,Fully KYC Compliant,2023-10-01,6959146393,apex446@company.in,678450,IDFB0685184,Pune
+3833909338,Shree Steel Works & Co,Business Banking,Business Entity,Partnership,,Auto Ancillaries,Yes,30.05,,,8.0,Fully KYC Compliant,2021-05-29,7520070254,shre457@company.in,1351882,IDFB0428988,Pune
+3500637178,Horizon Exports (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Engineering Goods,Yes,59.89,,,8.0,Fully KYC Compliant,2023-06-16,9713198640,hori609@company.in,1077042,IDFB0112649,Lucknow
+3261472688,Spectrum Distributors LLP,Business Banking,Business Entity,LLP,,Logistics & Transport,Yes,17.23,,,3.0,Fully KYC Compliant,2023-11-07,7413302657,spec657@company.in,919258,IDFB0685184,Pune
+3976938234,Innovative Agro,Business Banking,Business Entity,Proprietorship,,Agriculture & Agro Processing,No,54.96,,,5.0,Fully KYC Compliant,2019-05-29,8467159046,inno523@company.in,1218703,IDFB0685184,Pune
+3962986188,Progressive Distributors,Business Banking,Business Entity,Proprietorship,,Food Processing,Yes,83.34,,,4.0,Pending Periodic Update,2018-08-02,8255784416,prog255@company.in,458758,IDFB0164867,Delhi
+3447792287,Dynamic Fabricators & Sons,Business Banking,Business Entity,Partnership,,Education & Training,No,85.65,,,8.0,Fully KYC Compliant,2019-04-06,9269666065,dyna218@company.in,1451632,IDFB0202163,Hyderabad
+3814837358,Dynamic Infra & Associates,Business Banking,Business Entity,Partnership,,Food Processing,Yes,59.67,,,9.0,Fully KYC Compliant,2022-10-13,6785080387,dyna564@company.in,352537,IDFB0519894,Kochi
+3348953906,Advanced Solutions & Sons,Business Banking,Business Entity,Partnership,,Engineering Goods,Yes,17.28,,,4.0,Pending Periodic Update,2021-06-12,9281080342,adva611@company.in,313589,IDFB0344670,Lucknow
+3585429779,Progressive Healthcare LLP,Business Banking,Business Entity,LLP,,Healthcare & Diagnostics,Yes,56.06,,,3.0,KYC Docs Pending,2021-02-09,9856978258,prog966@company.in,1300329,IDFB0620625,Jaipur
+3675399652,Sterling Traders,Business Banking,Business Entity,Proprietorship,,Logistics & Transport,Yes,41.73,,,1.0,Fully KYC Compliant,2025-03-14,7430258463,ster898@company.in,354615,IDFB0223514,Bangalore
+3178294821,Shree Fabricators (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Logistics & Transport,Yes,44.89,,,8.0,Fully KYC Compliant,2018-11-16,7563963508,shre440@company.in,558588,IDFB0139317,Mumbai
+3681538433,Innovative Industries & Sons,Business Banking,Business Entity,Partnership,,Media & Entertainment,No,34.91,,,7.0,Fully KYC Compliant,2018-09-13,9686219613,inno271@company.in,495640,IDFB0318904,Kochi
+3687287634,Advanced Traders (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Healthcare & Diagnostics,Yes,44.62,,,3.0,Fully KYC Compliant,2019-07-14,9336887059,adva625@company.in,401322,IDFB0747592,Chandigarh
+3172460802,Greenfield Technologies,Business Banking,Business Entity,Proprietorship,,Trading - Wholesale,Yes,71.54,,,3.0,Fully KYC Compliant,2022-12-20,8450958356,gree842@company.in,529895,IDFB0674351,Hyderabad
+3583789657,Greenfield Distributors LLP,Business Banking,Business Entity,LLP,,Food Processing,Yes,67.55,,,3.0,Fully KYC Compliant,2018-03-08,6176961010,gree534@company.in,334788,IDFB0519894,Kochi
+3799478435,United Solutions (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Education & Training,Yes,27.07,,,2.0,Fully KYC Compliant,2021-04-30,6371036428,unit422@company.in,1988006,IDFB0318904,Kochi
+3554972503,Greenfield Enterprises Limited,Business Banking,Business Entity,Limited,,Healthcare & Diagnostics,No,58.95,,,2.0,Fully KYC Compliant,2021-02-19,9593133207,gree802@company.in,591830,IDFB0657549,Chennai
+3115016781,Progressive Industries (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Construction & Real Estate,Yes,21.31,,,3.0,Fully KYC Compliant,2018-03-29,6214735858,prog845@company.in,1853723,IDFB0190122,Mumbai
+3271364874,Progressive Healthcare Pvt Ltd,Business Banking,Business Entity,Private Limited,,Agriculture & Agro Processing,Yes,24.39,,,3.0,Fully KYC Compliant,2025-02-26,6049964159,prog236@company.in,313589,IDFB0344670,Lucknow
+3238116455,Integrated Enterprises & Associates,Business Banking,Business Entity,Partnership,,Pharmaceuticals,Yes,48.64,,,4.0,KYC Docs Pending,2019-08-28,6368390028,inte771@company.in,1056915,IDFB0705136,Delhi
+3248507933,Apex Textiles & Co,Business Banking,Business Entity,Partnership,,Healthcare & Diagnostics,Yes,41.67,,,3.0,Fully KYC Compliant,2018-09-01,8328361858,apex864@company.in,481432,IDFB0567288,Ahmedabad
+3419329143,Global Logistics,Business Banking,Business Entity,Proprietorship,,Chemicals,Yes,80.56,,,4.0,Fully KYC Compliant,2024-12-06,6458932851,glob774@company.in,826972,IDFB0274447,Jaipur
+3346254047,Global Solutions Pvt Ltd,Business Banking,Business Entity,Private Limited,,IT & Software Services,Yes,41.08,,,1.0,Pending Periodic Update,2023-07-29,8322006202,glob197@company.in,1654244,IDFB0519894,Kochi
+3537186095,Integrated Agro,Business Banking,Business Entity,Proprietorship,,Education & Training,Yes,51.54,,,7.0,Fully KYC Compliant,2019-06-14,7127203628,inte303@company.in,1866366,IDFB0958105,Pune
+3841902227,Velocity Infra (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Agriculture & Agro Processing,Yes,45.17,,,5.0,Fully KYC Compliant,2021-03-26,8009860716,velo833@company.in,1830453,IDFB0548363,Chennai
+3977782584,Pioneer Traders Pvt Ltd,Business Banking,Business Entity,Private Limited,,Auto Ancillaries,Yes,75.98,,,4.0,Fully KYC Compliant,2023-02-03,9624131452,pion336@company.in,1554806,IDFB0164867,Delhi
+3345385310,National Solutions & Co,Business Banking,Business Entity,Partnership,,Consumer Electronics,Yes,55.52,,,2.0,Fully KYC Compliant,2023-05-14,8912764034,nati390@company.in,382931,IDFB0706020,Ahmedabad
+3354056381,Integrated Solutions Pvt Ltd,Business Banking,Business Entity,Private Limited,,Consumer Electronics,Yes,66.77,,,7.0,Fully KYC Compliant,2022-08-21,9353583391,inte868@company.in,1162863,IDFB0391335,Jaipur
+3620943765,Integrated Agro (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Import-Export Trading,Yes,54.6,,,6.0,Fully KYC Compliant,2023-12-19,8100189431,inte432@company.in,352537,IDFB0519894,Kochi
+3893498313,Velocity Pharma (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Construction & Real Estate,Yes,61.45,,,3.0,Fully KYC Compliant,2021-01-20,6223522225,velo659@company.in,1128403,IDFB0325127,Mumbai
+3948165001,National Distributors,Business Banking,Business Entity,Proprietorship,,Pharmaceuticals,Yes,74.52,,,3.0,Fully KYC Compliant,2023-01-10,9655160956,nati501@company.in,1128403,IDFB0325127,Mumbai
+3346759426,Reliable Manufacturing,Business Banking,Business Entity,Proprietorship,,Food Processing,No,59.22,,,4.0,Fully KYC Compliant,2024-05-04,6303663345,reli605@company.in,826972,IDFB0274447,Jaipur
+3616335597,Apex Infra (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Pharmaceuticals,Yes,26.15,,,6.0,Fully KYC Compliant,2025-02-13,8695678691,apex825@company.in,910498,IDFB0202163,Hyderabad
+3774674432,Sunrise Industries Pvt Ltd,Business Banking,Business Entity,Private Limited,,Ceramics & Tiles,Yes,64.56,,,9.0,Fully KYC Compliant,2023-08-25,6870405950,sunr260@company.in,481432,IDFB0567288,Ahmedabad
+3502715311,Velocity Pharma (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Agriculture & Agro Processing,Yes,62.28,,,2.0,Fully KYC Compliant,2018-01-16,8619944336,velo251@company.in,861437,IDFB0548363,Chennai
+3520173341,Innovative Technologies & Associates,Business Banking,Business Entity,Partnership,,Consumer Electronics,Yes,20.83,,,2.0,Fully KYC Compliant,2023-06-20,8702739532,inno161@company.in,410148,IDFB0274447,Jaipur
+3477373906,Horizon Distributors (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Trading - Wholesale,No,30.85,,,2.0,Pending Periodic Update,2019-06-08,9766144600,hori185@company.in,354615,IDFB0223514,Bangalore
+3830728520,Modern Pharma,Business Banking,Business Entity,Proprietorship,,Import-Export Trading,Yes,24.65,,,2.0,Fully KYC Compliant,2019-09-10,6080851274,mode683@company.in,838618,IDFB0901710,Pune
+3945462478,Modern Industries & Sons,Business Banking,Business Entity,Partnership,,Pharmaceuticals,Yes,44.39,,,3.0,Fully KYC Compliant,2018-05-14,8358893689,mode645@company.in,691038,IDFB0318054,Surat
+3212105499,Advanced Exports (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Engineering Goods,Yes,57.68,,,6.0,Fully KYC Compliant,2022-12-15,8069896024,adva573@company.in,1067166,IDFB0355953,Kolkata
+3990823780,Integrated Logistics (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Media & Entertainment,Yes,61.46,,,2.0,Fully KYC Compliant,2022-04-15,8402601534,inte502@company.in,1651814,IDFB0173731,Surat
+3196673609,Sunrise Healthcare LLP,Business Banking,Business Entity,LLP,,Plastics & Rubber,Yes,61.53,,,4.0,Pending Periodic Update,2020-12-04,6661736745,sunr858@company.in,521939,IDFB0160816,Mumbai
+3960688850,Integrated Agro Pvt Ltd,Business Banking,Business Entity,Private Limited,,Import-Export Trading,Yes,23.03,,,8.0,Fully KYC Compliant,2021-07-12,7897321922,inte103@company.in,1348712,IDFB0846702,Hyderabad
+3466008767,Landmark Traders Pvt Ltd,Business Banking,Business Entity,Private Limited,,Education & Training,Yes,54.49,,,3.0,Fully KYC Compliant,2019-03-19,8607304759,land985@company.in,1526124,IDFB0927425,Pune
+3165232335,Progressive Pharma Pvt Ltd,Business Banking,Business Entity,Private Limited,,Healthcare & Diagnostics,No,18.37,,,10.0,Fully KYC Compliant,2018-01-30,9410227123,prog596@company.in,334788,IDFB0519894,Kochi
+3042066093,Reliable Textiles,Business Banking,Business Entity,Proprietorship,,Construction & Real Estate,No,23.05,,,4.0,Fully KYC Compliant,2020-08-21,6952465814,reli637@company.in,861437,IDFB0548363,Chennai
+3832588605,Horizon Healthcare,Business Banking,Business Entity,Proprietorship,,Paper & Packaging,No,42.93,,,9.0,Fully KYC Compliant,2024-10-31,8581629304,hori999@company.in,1909289,IDFB0778563,Ahmedabad
+3729443142,Bharat Textiles & Sons,Business Banking,Business Entity,Partnership,,Gems & Jewellery,Yes,38.87,,,1.0,Fully KYC Compliant,2021-12-26,7160384028,bhar665@company.in,474943,IDFB0685184,Pune
+3881471095,Sunrise Pharma (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Construction & Real Estate,Yes,74.23,,,2.0,Fully KYC Compliant,2021-06-25,8858684151,sunr779@company.in,598036,IDFB0814328,Ahmedabad
+3498617781,Innovative Textiles Ltd,Business Banking,Business Entity,Limited,,Plastics & Rubber,No,57.04,,,3.0,Fully KYC Compliant,2020-03-12,9013977403,inno936@company.in,1613013,IDFB0170619,Kochi
+3763372463,Global Steel Works LLP,Business Banking,Business Entity,LLP,,Food Processing,Yes,52.72,,,4.0,Fully KYC Compliant,2024-09-23,6649416463,glob326@company.in,1876800,IDFB0608520,Lucknow
+3111641620,Velocity Enterprises & Co,Business Banking,Business Entity,Partnership,,Textile & Garments,Yes,56.77,,,6.0,Fully KYC Compliant,2021-10-20,7978931791,velo536@company.in,364830,IDFB0914983,Chennai
+3322158268,Advanced Agro & Sons,Business Banking,Business Entity,Partnership,,Agriculture & Agro Processing,No,88.49,,,4.0,KYC Docs Pending,2019-10-02,8085036254,adva214@company.in,1337835,IDFB0657549,Chennai
+3567899823,Dynamic Traders,Business Banking,Business Entity,Proprietorship,,Hospitality,Yes,49.02,,,2.0,Fully KYC Compliant,2021-04-27,9827635054,dyna597@company.in,1391954,IDFB0355953,Kolkata
+3538639504,Integrated Exports Pvt Ltd,Business Banking,Business Entity,Private Limited,,Food Processing,Yes,30.13,,,2.0,Fully KYC Compliant,2020-08-25,9186953239,inte373@company.in,1361690,IDFB0757911,Delhi
+3386041130,Integrated Industries,Business Banking,Business Entity,Proprietorship,,Auto Ancillaries,Yes,55.98,,,4.0,Fully KYC Compliant,2018-05-09,7451538613,inte950@company.in,1361690,IDFB0757911,Delhi
+3828004187,Premier Industries Pvt Ltd,Business Banking,Business Entity,Private Limited,,Gems & Jewellery,Yes,76.59,,,3.0,Fully KYC Compliant,2018-06-02,9839251515,prem548@company.in,1061742,IDFB0344670,Lucknow
+3849263579,Reliable Exports Pvt Ltd,Business Banking,Business Entity,Private Limited,,Engineering Goods,Yes,21.52,,,4.0,Fully KYC Compliant,2019-10-14,9263670813,reli850@company.in,1808469,IDFB0170619,Kochi
+3631067881,Modern Solutions Pvt Ltd,Business Banking,Business Entity,Private Limited,,Engineering Goods,Yes,27.92,,,3.0,Fully KYC Compliant,2021-10-28,9234523550,mode293@company.in,558438,IDFB0318054,Surat
+3057976952,Progressive Solutions,Business Banking,Business Entity,Proprietorship,,Consumer Electronics,Yes,37.71,,,4.0,KYC Docs Pending,2018-09-09,9322226557,prog222@company.in,1888268,IDFB0757911,Delhi
+3308534611,Landmark Constructions LLP,Business Banking,Business Entity,LLP,,Media & Entertainment,Yes,23.53,,,5.0,Fully KYC Compliant,2022-03-05,8243776707,land574@company.in,1245948,IDFB0832948,Kolkata
+3033936871,Shree Constructions & Co,Business Banking,Business Entity,Partnership,,Logistics & Transport,Yes,50.43,,,1.0,Fully KYC Compliant,2022-11-26,8289094361,shre749@company.in,708550,IDFB0955770,Bangalore
+3524063670,Pioneer Traders (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,IT & Software Services,Yes,66.22,,,1.0,Pending Periodic Update,2021-06-29,8632550077,pion253@company.in,910498,IDFB0202163,Hyderabad
+3748953871,Premier Technologies,Business Banking,Business Entity,Proprietorship,,Engineering Goods,Yes,49.48,,,6.0,Fully KYC Compliant,2020-05-22,6021789890,prem968@company.in,560841,IDFB0112649,Lucknow
+3627389569,Shree Distributors & Sons,Business Banking,Business Entity,Partnership,,Ceramics & Tiles,Yes,27.23,,,1.0,Fully KYC Compliant,2024-07-31,8364161482,shre982@company.in,383767,IDFB0504531,Ahmedabad
+3449113478,National Constructions & Sons,Business Banking,Business Entity,Partnership,,Education & Training,Yes,24.54,,,4.0,Fully KYC Compliant,2019-07-09,8838520456,nati525@company.in,594869,IDFB0961850,Ahmedabad
+3596826895,National Technologies (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Engineering Goods,Yes,44.72,,,2.0,Fully KYC Compliant,2020-05-31,8974139041,nati974@company.in,1988006,IDFB0318904,Kochi
+3035904795,United Distributors (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Plastics & Rubber,Yes,76.62,,,2.0,Fully KYC Compliant,2023-07-10,9491483381,unit429@company.in,352537,IDFB0519894,Kochi
+3899866479,Reliable Technologies & Associates,Business Banking,Business Entity,Partnership,,Pharmaceuticals,Yes,56.41,,,7.0,Fully KYC Compliant,2022-01-21,7318728434,reli317@company.in,1128403,IDFB0325127,Mumbai
+3632345277,Greenfield Constructions Pvt Ltd,Business Banking,Business Entity,Private Limited,,Import-Export Trading,Yes,39.02,,,3.0,KYC Docs Pending,2021-12-18,9967327623,gree182@company.in,1485829,IDFB0685184,Pune
+3125307461,National Distributors,Business Banking,Business Entity,Proprietorship,,Engineering Goods,Yes,19.5,,,7.0,Fully KYC Compliant,2020-01-27,8567995334,nati706@company.in,306358,IDFB0164867,Delhi
+3724449760,Premier Fabricators Pvt Ltd,Business Banking,Business Entity,Private Limited,,Logistics & Transport,Yes,84.09,,,2.0,Fully KYC Compliant,2018-09-15,8876492640,prem552@company.in,493758,IDFB0961850,Ahmedabad
+3525653568,Sunrise Agro & Associates,Business Banking,Business Entity,Partnership,,Consumer Electronics,Yes,62.07,,,2.0,KYC Docs Pending,2020-09-20,7035177328,sunr227@company.in,766991,IDFB0173731,Surat
+3046643127,Progressive Pharma & Sons,Business Banking,Business Entity,Partnership,,IT & Software Services,Yes,12.86,,,3.0,Fully KYC Compliant,2020-03-22,7826198577,prog511@company.in,792149,IDFB0165271,Kochi
+3604371548,Integrated Exports LLP,Business Banking,Business Entity,LLP,,Electrical Equipment,Yes,33.06,,,5.0,Fully KYC Compliant,2020-01-20,9725881104,inte608@company.in,766991,IDFB0173731,Surat
+3052240295,Integrated Healthcare & Sons,Business Banking,Business Entity,Partnership,,Consumer Electronics,No,16.24,,,1.0,Fully KYC Compliant,2023-07-27,9602549816,inte334@company.in,1597872,IDFB0548363,Chennai
+3687350628,Modern Healthcare & Sons,Business Banking,Business Entity,Partnership,,Logistics & Transport,Yes,47.07,,,2.0,Fully KYC Compliant,2019-12-14,6677105410,mode941@company.in,826972,IDFB0274447,Jaipur
+3914338172,Integrated Fabricators Ltd,Business Banking,Business Entity,Limited,,Logistics & Transport,Yes,38.15,,,4.0,Fully KYC Compliant,2020-09-16,8910225183,inte269@company.in,461737,IDFB0620625,Jaipur
+3988548729,Global Exports Pvt Ltd,Business Banking,Business Entity,Private Limited,,IT & Software Services,No,27.9,,,5.0,Pending Periodic Update,2019-11-30,7336395376,glob860@company.in,1485829,IDFB0685184,Pune
+3800146058,Dynamic Agro LLP,Business Banking,Business Entity,LLP,,IT & Software Services,Yes,81.08,,,2.0,Pending Periodic Update,2018-02-14,7561749174,dyna506@company.in,1361690,IDFB0757911,Delhi
+3257270495,Innovative Pharma,Business Banking,Business Entity,Proprietorship,,Gems & Jewellery,Yes,49.95,,,2.0,Fully KYC Compliant,2018-11-07,6269856039,inno153@company.in,1378733,IDFB0126739,Surat
+3743073485,Modern Solutions (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Education & Training,No,85.81,,,9.0,Fully KYC Compliant,2021-02-19,8474433039,mode385@company.in,1086296,IDFB0299868,Kochi
+3258517507,Premier Distributors Ltd,Business Banking,Business Entity,Limited,,Auto Ancillaries,Yes,27.8,,,3.0,Fully KYC Compliant,2021-11-28,7720889603,prem144@company.in,1866366,IDFB0958105,Pune
+3017247887,Sterling Services Pvt Ltd,Business Banking,Business Entity,Private Limited,,Import-Export Trading,Yes,51.98,,,4.0,Pending Periodic Update,2021-10-28,9575369142,ster249@company.in,382931,IDFB0706020,Ahmedabad
+3704817633,Horizon Steel Works,Business Banking,Business Entity,Proprietorship,,Agriculture & Agro Processing,Yes,79.73,,,2.0,Fully KYC Compliant,2025-02-16,6867607480,hori810@company.in,826972,IDFB0274447,Jaipur
+3585819527,National Fabricators Pvt Ltd,Business Banking,Business Entity,Private Limited,,Engineering Goods,Yes,63.09,,,9.0,Fully KYC Compliant,2025-02-08,6396407208,nati891@company.in,313589,IDFB0344670,Lucknow
+3283785217,Horizon Agro Pvt Ltd,Business Banking,Business Entity,Private Limited,,Construction & Real Estate,Yes,44.81,,,3.0,Pending Periodic Update,2025-03-02,8963188505,hori599@company.in,1564832,IDFB0604913,Kochi
+3343237435,Advanced Distributors & Associates,Business Banking,Business Entity,Partnership,,Ceramics & Tiles,No,18.16,,,5.0,Fully KYC Compliant,2020-07-17,7239115540,adva654@company.in,1655633,IDFB0165271,Kochi
+3387085170,Apex Manufacturing,Business Banking,Business Entity,Proprietorship,,Ceramics & Tiles,Yes,73.07,,,2.0,Fully KYC Compliant,2021-08-07,7364453876,apex735@company.in,1067166,IDFB0355953,Kolkata
+3389529301,Global Manufacturing,Business Banking,Business Entity,Proprietorship,,Engineering Goods,Yes,24.69,,,5.0,Fully KYC Compliant,2018-10-20,9809542980,glob248@company.in,1675026,IDFB0687472,Bangalore
+3260152695,Premier Solutions Pvt Ltd,Business Banking,Business Entity,Private Limited,,Ceramics & Tiles,Yes,85.49,,,2.0,Fully KYC Compliant,2021-01-01,8347856432,prem987@company.in,1909289,IDFB0778563,Ahmedabad
+3866507893,National Manufacturing & Co,Business Banking,Business Entity,Partnership,,Construction & Real Estate,Yes,12.99,,,5.0,Pending Periodic Update,2020-04-15,7762821836,nati879@company.in,1654244,IDFB0519894,Kochi
+3763303930,Integrated Pharma Pvt Ltd,Business Banking,Business Entity,Private Limited,,Chemicals,Yes,10.86,,,4.0,Fully KYC Compliant,2023-05-28,9528134221,inte991@company.in,316253,IDFB0164867,Delhi
+3614503731,Horizon Services Pvt Ltd,Business Banking,Business Entity,Private Limited,,IT & Software Services,Yes,53.53,,,4.0,Fully KYC Compliant,2021-03-01,7122309040,hori831@company.in,1090864,IDFB0184495,Jaipur
+3594600728,Spectrum Infra & Co,Business Banking,Business Entity,Partnership,,Construction & Real Estate,Yes,26.88,,,4.0,KYC Docs Pending,2021-12-20,8063541876,spec386@company.in,1451632,IDFB0202163,Hyderabad
+3903939166,Global Infra Pvt Ltd,Business Banking,Business Entity,Private Limited,,Food Processing,Yes,76.99,,,4.0,Fully KYC Compliant,2020-08-18,8423395405,glob933@company.in,708550,IDFB0955770,Bangalore
+3662104854,Advanced Technologies,Business Banking,Business Entity,Proprietorship,,Pharmaceuticals,Yes,27.46,,,3.0,Fully KYC Compliant,2025-02-14,9054744436,adva514@company.in,656474,IDFB0800675,Pune
+3340838296,Greenfield Services LLP,Business Banking,Business Entity,LLP,,Steel & Metal Fabrication,Yes,42.9,,,1.0,Fully KYC Compliant,2022-01-13,6067836849,gree279@company.in,354615,IDFB0223514,Bangalore
+3655365067,Progressive Logistics & Sons,Business Banking,Business Entity,Partnership,,Auto Ancillaries,Yes,25.83,,,5.0,Fully KYC Compliant,2021-04-26,6385599877,prog461@company.in,398011,IDFB0391335,Jaipur
+3117224394,Dynamic Exports & Associates,Business Banking,Business Entity,Partnership,,Agriculture & Agro Processing,Yes,60.7,,,2.0,Fully KYC Compliant,2020-12-18,6865061047,dyna283@company.in,1351334,IDFB0428988,Pune
+3695467230,Pioneer Healthcare LLP,Business Banking,Business Entity,LLP,,IT & Software Services,Yes,55.46,,,6.0,Fully KYC Compliant,2021-08-22,7907069808,pion129@company.in,1077042,IDFB0112649,Lucknow
+3253717809,Sterling Constructions & Associates,Business Banking,Business Entity,Partnership,,Ceramics & Tiles,Yes,72.18,,,6.0,Fully KYC Compliant,2024-10-19,8114624280,ster435@company.in,558588,IDFB0139317,Mumbai
+3467578065,Premier Solutions,Business Banking,Business Entity,Proprietorship,,Healthcare & Diagnostics,Yes,82.27,,,2.0,Fully KYC Compliant,2025-03-08,8170888423,prem359@company.in,678450,IDFB0685184,Pune
+3181154558,Sterling Fabricators & Co,Business Banking,Business Entity,Partnership,,Food Processing,Yes,51.33,,,4.0,Fully KYC Compliant,2022-02-16,7803137977,ster224@company.in,1597872,IDFB0548363,Chennai
+3829896890,Spectrum Services,Business Banking,Business Entity,Proprietorship,,Pharmaceuticals,Yes,60.95,,,7.0,KYC Docs Pending,2018-05-10,8848982493,spec962@company.in,638517,IDFB0318904,Kochi
+3899066292,Sterling Manufacturing & Sons,Business Banking,Business Entity,Partnership,,Hospitality,Yes,15.88,,,7.0,Fully KYC Compliant,2021-11-02,8618346779,ster718@company.in,1667013,IDFB0202163,Hyderabad
+3847735820,Reliable Fabricators & Associates,Business Banking,Business Entity,Partnership,,Hospitality,No,66.04,,,5.0,Fully KYC Compliant,2018-01-25,9990816823,reli248@company.in,521939,IDFB0160816,Mumbai
+3911968964,Advanced Constructions (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Textile & Garments,Yes,56.33,,,4.0,KYC Docs Pending,2025-01-16,8434686282,adva608@company.in,1391954,IDFB0355953,Kolkata
+3765045132,Sterling Solutions Pvt Ltd,Business Banking,Business Entity,Private Limited,,Logistics & Transport,No,34.19,,,2.0,Fully KYC Compliant,2022-10-14,7487958935,ster216@company.in,1902734,IDFB0318054,Surat
+3612241244,Integrated Traders & Sons,Business Banking,Business Entity,Partnership,,Plastics & Rubber,Yes,88.25,,,4.0,Fully KYC Compliant,2018-12-26,8483256876,inte123@company.in,354615,IDFB0223514,Bangalore
+3494228798,Spectrum Agro (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Education & Training,Yes,19.3,,,1.0,Fully KYC Compliant,2018-10-08,9838833874,spec932@company.in,1607827,IDFB0958105,Pune
+3619231875,Shree Enterprises Ltd,Business Banking,Business Entity,Limited,,Chemicals,Yes,38.48,,,2.0,Pending Periodic Update,2024-07-13,6970437695,shre258@company.in,1564832,IDFB0604913,Kochi
+3087926299,Velocity Technologies (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Hospitality,Yes,87.94,,,3.0,Fully KYC Compliant,2022-10-15,8374801453,velo143@company.in,1337835,IDFB0657549,Chennai
+3656292081,Sterling Exports Pvt Ltd,Business Banking,Business Entity,Private Limited,,IT & Software Services,Yes,24.47,,,2.0,Pending Periodic Update,2021-06-14,6671489327,ster603@company.in,657644,IDFB0914983,Chennai
+3090646529,Progressive Agro (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Healthcare & Diagnostics,Yes,20.75,,,4.0,Pending Periodic Update,2023-07-05,7122926443,prog763@company.in,1348712,IDFB0846702,Hyderabad
+3885010139,Spectrum Steel Works LLP,Business Banking,Business Entity,LLP,,Chemicals,Yes,17.0,,,3.0,Fully KYC Compliant,2022-10-06,7728731129,spec983@company.in,1442566,IDFB0165271,Kochi
+3949605317,Bharat Technologies Pvt Ltd,Business Banking,Business Entity,Private Limited,,Trading - Wholesale,Yes,51.45,,,7.0,KYC Docs Pending,2022-03-07,7214764953,bhar356@company.in,1988006,IDFB0318904,Kochi
+3842219022,Advanced Solutions & Co,Business Banking,Business Entity,Partnership,,Import-Export Trading,Yes,79.85,,,4.0,Pending Periodic Update,2021-06-08,7161121313,adva309@company.in,556712,IDFB0126739,Surat
+3774861250,National Agro,Business Banking,Business Entity,Proprietorship,,Healthcare & Diagnostics,Yes,16.29,,,3.0,Fully KYC Compliant,2022-07-10,7634721275,nati541@company.in,529895,IDFB0674351,Hyderabad
+3355122710,Integrated Technologies (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Logistics & Transport,Yes,21.5,,,9.0,Fully KYC Compliant,2021-02-23,9477829915,inte973@company.in,1728057,IDFB0223514,Bangalore
+3784869223,Pioneer Services & Associates,Business Banking,Business Entity,Partnership,,Construction & Real Estate,Yes,89.29,,,1.0,Fully KYC Compliant,2018-11-18,6683854025,pion442@company.in,720025,IDFB0521154,Jaipur
+3128246440,Dynamic Exports LLP,Business Banking,Business Entity,LLP,,Healthcare & Diagnostics,Yes,70.76,,,3.0,Fully KYC Compliant,2024-07-28,6823236831,dyna878@company.in,606494,IDFB0318054,Surat
+3741225575,Integrated Logistics (India) Pvt Ltd,Business Banking,Business Entity,Private Limited,,Healthcare & Diagnostics,Yes,52.56,,,4.0,Fully KYC Compliant,2021-05-09,7460547958,inte151@company.in,1218703,IDFB0685184,Pune
+3712925075,Integrated Agro Pvt Ltd,Business Banking,Business Entity,Private Limited,,Import-Export Trading,Yes,43.1,,,6.0,Fully KYC Compliant,2018-03-26,7254921333,inte777@company.in,1403328,IDFB0958105,Pune
+3360731227,Spectrum Infra Pvt Ltd,Business Banking,Business Entity,Private Limited,,Textile & Garments,Yes,21.51,,,5.0,KYC Docs Pending,2018-03-06,8330861208,spec454@company.in,1434961,IDFB0778563,Ahmedabad
+3182274451,Spectrum Traders & Sons,Business Banking,Business Entity,Partnership,,Healthcare & Diagnostics,Yes,15.08,,,3.0,Fully KYC Compliant,2019-10-01,7800801127,spec730@company.in,430629,IDFB0185831,Kolkata
+3401832480,Spectrum Enterprises,Business Banking,Business Entity,Proprietorship,,Plastics & Rubber,Yes,86.21,,,3.0,Fully KYC Compliant,2024-12-10,6211506558,spec737@company.in,351305,IDFB0786782,Chandigarh
+3210626623,Innovative Pharma,Business Banking,Business Entity,Proprietorship,,Ceramics & Tiles,Yes,32.59,,,5.0,Fully KYC Compliant,2018-09-28,7188899167,inno708@company.in,1597872,IDFB0548363,Chennai
+3078186312,Progressive Pharma Pvt Ltd,Business Banking,Business Entity,Private Limited,,Steel & Metal Fabrication,No,81.13,,,2.0,Pending Periodic Update,2022-10-16,8271458362,prog141@company.in,533721,IDFB0743898,Surat
+3734302885,Progressive Fabricators Pvt Ltd,Business Banking,Business Entity,Private Limited,,Auto Ancillaries,Yes,35.73,,,8.0,Fully KYC Compliant,2020-01-29,6079581273,prog172@company.in,1830453,IDFB0548363,Chennai
+4350408876,Modern Logistics,MSME,Business Entity,Proprietorship,,Paper & Packaging,Yes,13.33,,,2.0,Fully KYC Compliant,2019-08-06,9397742731,mode506@company.in,638517,IDFB0318904,Kochi
+4125748264,Spectrum Healthcare,MSME,Business Entity,Proprietorship,,Paper & Packaging,Yes,9.7,,,6.0,Fully KYC Compliant,2018-10-16,8716801235,spec995@company.in,1869394,IDFB0604913,Kochi
+4629419535,Innovative Constructions LLP,MSME,Business Entity,LLP,,Hospitality,Yes,12.21,,,1.0,Pending Periodic Update,2024-01-24,8190014289,inno909@company.in,382931,IDFB0706020,Ahmedabad
+4905349098,United Pharma (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Food Processing,Yes,10.75,,,3.0,Fully KYC Compliant,2023-08-18,6363874143,unit183@company.in,657644,IDFB0914983,Chennai
+4210514481,Reliable Technologies Pvt Ltd,MSME,Business Entity,Private Limited,,Consumer Electronics,Yes,10.64,,,7.0,Fully KYC Compliant,2025-01-22,7702624855,reli705@company.in,1851594,IDFB0846702,Hyderabad
+4817787751,Landmark Distributors Pvt Ltd,MSME,Business Entity,Private Limited,,Steel & Metal Fabrication,Yes,13.44,,,4.0,Pending Periodic Update,2021-07-28,6647505162,land689@company.in,461737,IDFB0620625,Jaipur
+4414419644,Sunrise Healthcare & Sons,MSME,Business Entity,Partnership,,Auto Ancillaries,Yes,10.11,,,2.0,Fully KYC Compliant,2024-10-17,6005985592,sunr487@company.in,1613013,IDFB0170619,Kochi
+4730949952,Landmark Industries,MSME,Business Entity,Proprietorship,,Electrical Equipment,Yes,12.62,,,3.0,Fully KYC Compliant,2020-02-28,9022471993,land578@company.in,1267458,IDFB0698646,Bangalore
+4316292898,Velocity Solutions LLP,MSME,Business Entity,LLP,,Gems & Jewellery,Yes,6.48,,,3.0,Pending Periodic Update,2025-01-20,6657893640,velo894@company.in,660935,IDFB0391335,Jaipur
+4517713575,Sterling Distributors & Sons,MSME,Business Entity,Partnership,,IT & Software Services,Yes,3.5,,,4.0,Pending Periodic Update,2024-05-29,9706360480,ster255@company.in,1133237,IDFB0343224,Lucknow
+4676209008,Bharat Textiles LLP,MSME,Business Entity,LLP,,IT & Software Services,Yes,14.42,,,3.0,Fully KYC Compliant,2025-01-06,6903773593,bhar979@company.in,1391954,IDFB0355953,Kolkata
+4450564787,Velocity Technologies,MSME,Business Entity,Proprietorship,,Education & Training,No,3.7,,,3.0,Fully KYC Compliant,2023-05-14,7083064997,velo596@company.in,1597872,IDFB0548363,Chennai
+4046940052,Spectrum Technologies LLP,MSME,Business Entity,LLP,,Chemicals,Yes,2.32,,,3.0,Pending Periodic Update,2022-08-25,8727918099,spec712@company.in,1597872,IDFB0548363,Chennai
+4658013854,Spectrum Agro & Sons,MSME,Business Entity,Partnership,,Media & Entertainment,Yes,3.58,,,5.0,Fully KYC Compliant,2024-07-21,8213811941,spec427@company.in,1607836,IDFB0800675,Pune
+4532869411,Spectrum Solutions,MSME,Business Entity,Proprietorship,,Gems & Jewellery,Yes,11.79,,,4.0,Fully KYC Compliant,2024-10-28,8280245213,spec976@company.in,1382121,IDFB0170619,Kochi
+4113623515,Global Distributors LLP,MSME,Business Entity,LLP,,Pharmaceuticals,Yes,14.13,,,4.0,Fully KYC Compliant,2018-07-29,7962599224,glob187@company.in,792149,IDFB0165271,Kochi
+4167604675,Spectrum Exports & Associates,MSME,Business Entity,Partnership,,Hospitality,Yes,13.27,,,3.0,Fully KYC Compliant,2024-10-31,8585221443,spec835@company.in,1351334,IDFB0428988,Pune
+4197646804,Landmark Solutions LLP,MSME,Business Entity,LLP,,Chemicals,Yes,5.73,,,4.0,Pending Periodic Update,2019-03-09,8854319446,land139@company.in,458758,IDFB0164867,Delhi
+4621907151,United Logistics,MSME,Business Entity,Proprietorship,,Gems & Jewellery,Yes,11.4,,,2.0,Fully KYC Compliant,2023-07-04,6348743468,unit956@company.in,1290344,IDFB0800675,Pune
+4017393013,Landmark Solutions (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Education & Training,Yes,6.0,,,1.0,Fully KYC Compliant,2022-10-02,6731755972,land484@company.in,802236,IDFB0223514,Bangalore
+4144593617,Premier Enterprises,MSME,Business Entity,Proprietorship,,Consumer Electronics,Yes,12.68,,,3.0,Fully KYC Compliant,2018-02-05,7449660931,prem109@company.in,910498,IDFB0202163,Hyderabad
+4684358062,Sterling Logistics LLP,MSME,Business Entity,LLP,,Pharmaceuticals,Yes,11.23,,,5.0,Fully KYC Compliant,2021-03-20,8358756698,ster887@company.in,1477984,IDFB0747592,Chandigarh
+4008396932,Innovative Solutions,MSME,Business Entity,Proprietorship,,Paper & Packaging,No,6.91,,,2.0,Fully KYC Compliant,2023-07-28,6651764461,inno577@company.in,1485829,IDFB0685184,Pune
+4300359044,Advanced Enterprises,MSME,Business Entity,Proprietorship,,Chemicals,Yes,9.27,,,5.0,Fully KYC Compliant,2018-09-29,7439839905,adva628@company.in,1002032,IDFB0185831,Kolkata
+4758409529,Innovative Constructions,MSME,Business Entity,Proprietorship,,Media & Entertainment,Yes,13.25,,,4.0,Fully KYC Compliant,2020-12-23,8969295199,inno815@company.in,1654244,IDFB0519894,Kochi
+4373639715,Horizon Constructions Pvt Ltd,MSME,Business Entity,Private Limited,,Hospitality,Yes,11.47,,,4.0,Fully KYC Compliant,2023-12-08,7588828838,hori225@company.in,1562597,IDFB0258647,Lucknow
+4808668821,Greenfield Services & Associates,MSME,Business Entity,Partnership,,Electrical Equipment,Yes,12.5,,,3.0,Fully KYC Compliant,2023-11-23,7572051652,gree116@company.in,1302869,IDFB0790504,Lucknow
+4344452601,Dynamic Industries,MSME,Business Entity,Proprietorship,,Gems & Jewellery,Yes,11.29,,,3.0,Fully KYC Compliant,2019-02-01,6650687097,dyna372@company.in,1011884,IDFB0185831,Kolkata
+4234614038,United Logistics & Sons,MSME,Business Entity,Partnership,,Import-Export Trading,Yes,7.62,,,6.0,Fully KYC Compliant,2020-07-19,6212372983,unit138@company.in,1090864,IDFB0184495,Jaipur
+4762099599,United Steel Works,MSME,Business Entity,Proprietorship,,Food Processing,Yes,8.43,,,1.0,Fully KYC Compliant,2019-09-25,8423396966,unit594@company.in,1382121,IDFB0170619,Kochi
+4179403158,Innovative Solutions LLP,MSME,Business Entity,LLP,,Logistics & Transport,Yes,3.25,,,1.0,KYC Docs Pending,2023-08-08,6319779680,inno255@company.in,708550,IDFB0955770,Bangalore
+4942988708,Horizon Steel Works,MSME,Business Entity,Proprietorship,,Food Processing,Yes,2.8,,,6.0,KYC Docs Pending,2022-08-01,7464717304,hori621@company.in,443393,IDFB0700861,Pune
+4468702799,Bharat Traders,MSME,Business Entity,Proprietorship,,Chemicals,Yes,14.71,,,1.0,Pending Periodic Update,2022-02-27,7789007715,bhar650@company.in,484720,IDFB0790504,Lucknow
+4306722084,Bharat Textiles,MSME,Business Entity,Proprietorship,,Auto Ancillaries,Yes,2.58,,,1.0,Fully KYC Compliant,2019-04-26,6840436736,bhar817@company.in,355823,IDFB0757911,Delhi
+4311451505,Dynamic Agro (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Steel & Metal Fabrication,Yes,5.42,,,2.0,Fully KYC Compliant,2024-01-17,8202502103,dyna951@company.in,1613013,IDFB0170619,Kochi
+4274107310,Progressive Technologies & Associates,MSME,Business Entity,Partnership,,Plastics & Rubber,Yes,6.2,,,3.0,KYC Docs Pending,2023-09-19,6465628330,prog726@company.in,1735593,IDFB0243577,Jaipur
+4520920280,Sunrise Steel Works Pvt Ltd,MSME,Business Entity,Private Limited,,Gems & Jewellery,Yes,4.59,,,3.0,Fully KYC Compliant,2022-06-14,6279307032,sunr577@company.in,1853723,IDFB0190122,Mumbai
+4204447625,National Infra,MSME,Business Entity,Proprietorship,,Import-Export Trading,Yes,9.43,,,6.0,Fully KYC Compliant,2018-07-18,8918681950,nati377@company.in,910498,IDFB0202163,Hyderabad
+4710980971,Apex Enterprises & Associates,MSME,Business Entity,Partnership,,Consumer Electronics,Yes,8.62,,,2.0,Fully KYC Compliant,2022-12-22,9234622937,apex212@company.in,1451632,IDFB0202163,Hyderabad
+4359390173,Bharat Enterprises LLP,MSME,Business Entity,LLP,,Pharmaceuticals,Yes,4.62,,,4.0,KYC Docs Pending,2018-11-02,8179715889,bhar838@company.in,1902734,IDFB0318054,Surat
+4181120232,Pioneer Services & Associates,MSME,Business Entity,Partnership,,Logistics & Transport,Yes,11.23,,,10.0,Fully KYC Compliant,2023-07-08,7837455528,pion539@company.in,398011,IDFB0391335,Jaipur
+4072778233,Bharat Healthcare & Associates,MSME,Business Entity,Partnership,,Healthcare & Diagnostics,Yes,13.94,,,2.0,Fully KYC Compliant,2024-01-17,7509442013,bhar553@company.in,861437,IDFB0548363,Chennai
+4862048850,National Infra,MSME,Business Entity,Proprietorship,,Gems & Jewellery,Yes,14.07,,,8.0,Fully KYC Compliant,2020-01-13,9187720866,nati815@company.in,1667013,IDFB0202163,Hyderabad
+4848647020,Sterling Exports & Co,MSME,Business Entity,Partnership,,Steel & Metal Fabrication,Yes,10.13,,,2.0,Pending Periodic Update,2021-05-29,7157329340,ster845@company.in,1423707,IDFB0640531,Chandigarh
+4903667629,Advanced Manufacturing,MSME,Business Entity,Proprietorship,,Electrical Equipment,Yes,13.6,,,4.0,Fully KYC Compliant,2023-01-09,9893447996,adva526@company.in,1960030,IDFB0698646,Bangalore
+4362599635,Horizon Agro & Sons,MSME,Business Entity,Partnership,,Construction & Real Estate,Yes,8.05,,,4.0,Fully KYC Compliant,2023-02-14,6677886432,hori917@company.in,1655633,IDFB0165271,Kochi
+4639711354,Greenfield Traders,MSME,Business Entity,Proprietorship,,Healthcare & Diagnostics,Yes,2.35,,,4.0,Pending Periodic Update,2024-02-17,6650390001,gree589@company.in,1477250,IDFB0765100,Kochi
+4706922977,Dynamic Textiles,MSME,Business Entity,Proprietorship,,Hospitality,Yes,5.53,,,3.0,Fully KYC Compliant,2019-03-05,9091449587,dyna401@company.in,529869,IDFB0325127,Mumbai
+4732932869,Global Infra & Associates,MSME,Business Entity,Partnership,,Media & Entertainment,Yes,7.56,,,2.0,Fully KYC Compliant,2023-01-18,9461745153,glob613@company.in,1107311,IDFB0325127,Mumbai
+4425066911,Greenfield Solutions,MSME,Business Entity,Proprietorship,,Trading - Wholesale,No,13.91,,,9.0,Pending Periodic Update,2023-07-20,6053169322,gree237@company.in,1876800,IDFB0608520,Lucknow
+4894969726,Sterling Infra,MSME,Business Entity,Proprietorship,,Construction & Real Estate,Yes,6.11,,,2.0,Fully KYC Compliant,2018-05-28,7851456613,ster359@company.in,1434961,IDFB0778563,Ahmedabad
+4594326959,Modern Steel Works LLP,MSME,Business Entity,LLP,,Auto Ancillaries,Yes,6.13,,,3.0,Fully KYC Compliant,2022-04-24,9545757601,mode966@company.in,1049053,IDFB0318904,Kochi
+4060720315,Pioneer Agro,MSME,Business Entity,Proprietorship,,Trading - Wholesale,Yes,5.32,,,7.0,Fully KYC Compliant,2020-01-30,7364444765,pion775@company.in,826972,IDFB0274447,Jaipur
+4187870645,Greenfield Solutions LLP,MSME,Business Entity,LLP,,Auto Ancillaries,Yes,8.33,,,2.0,Pending Periodic Update,2023-02-05,6088715016,gree247@company.in,1735593,IDFB0243577,Jaipur
+4006578118,Horizon Services,MSME,Business Entity,Proprietorship,,Engineering Goods,Yes,9.33,,,3.0,Fully KYC Compliant,2022-09-19,9337896513,hori575@company.in,1477984,IDFB0747592,Chandigarh
+4605919292,Horizon Exports,MSME,Business Entity,Proprietorship,,Chemicals,Yes,4.37,,,1.0,Fully KYC Compliant,2018-04-17,8673501841,hori955@company.in,343419,IDFB0223514,Bangalore
+4158708263,Bharat Infra & Associates,MSME,Business Entity,Partnership,,Import-Export Trading,Yes,11.99,,,3.0,Pending Periodic Update,2022-04-21,6650816490,bhar371@company.in,1739023,IDFB0548363,Chennai
+4642384126,Sunrise Fabricators,MSME,Business Entity,Proprietorship,,Education & Training,Yes,7.37,,,9.0,Fully KYC Compliant,2022-10-05,9952927990,sunr845@company.in,1437543,IDFB0927425,Pune
+4222442652,National Exports,MSME,Business Entity,Proprietorship,,Chemicals,Yes,10.29,,,7.0,KYC Docs Pending,2023-06-11,8064759970,nati870@company.in,1544146,IDFB0685184,Pune
+4132612989,Spectrum Industries,MSME,Business Entity,Proprietorship,,Food Processing,Yes,11.48,,,3.0,Fully KYC Compliant,2021-03-11,6849499399,spec851@company.in,1876800,IDFB0608520,Lucknow
+4772893235,Progressive Manufacturing Pvt Ltd,MSME,Business Entity,Private Limited,,Import-Export Trading,Yes,7.19,,,6.0,Fully KYC Compliant,2024-09-23,8826873057,prog723@company.in,1373751,IDFB0846702,Hyderabad
+4023193630,Shree Industries & Co,MSME,Business Entity,Partnership,,Steel & Metal Fabrication,Yes,10.88,,,5.0,Fully KYC Compliant,2020-08-02,9696283288,shre960@company.in,588497,IDFB0706020,Ahmedabad
+4415592686,Advanced Textiles LLP,MSME,Business Entity,LLP,,Healthcare & Diagnostics,Yes,3.93,,,4.0,Fully KYC Compliant,2024-05-29,6483854442,adva765@company.in,1391954,IDFB0355953,Kolkata
+4756009935,National Steel Works,MSME,Business Entity,Proprietorship,,Media & Entertainment,No,12.15,,,3.0,Fully KYC Compliant,2020-06-28,7705170636,nati731@company.in,558588,IDFB0139317,Mumbai
+4683175803,Pioneer Agro LLP,MSME,Business Entity,LLP,,Electrical Equipment,No,4.71,,,4.0,Pending Periodic Update,2023-08-01,7266649960,pion986@company.in,1061742,IDFB0344670,Lucknow
+4919865650,Sunrise Logistics & Sons,MSME,Business Entity,Partnership,,Plastics & Rubber,No,8.64,,,6.0,Fully KYC Compliant,2022-11-13,7178050896,sunr948@company.in,334788,IDFB0519894,Kochi
+4101715214,Spectrum Fabricators,MSME,Business Entity,Proprietorship,,Plastics & Rubber,Yes,12.15,,,4.0,Fully KYC Compliant,2020-05-05,9884193830,spec289@company.in,1351882,IDFB0428988,Pune
+4771749399,Reliable Pharma (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Education & Training,Yes,12.77,,,2.0,Pending Periodic Update,2020-11-01,6078105563,reli945@company.in,461737,IDFB0620625,Jaipur
+4689862128,Spectrum Textiles,MSME,Business Entity,Proprietorship,,Trading - Wholesale,Yes,3.38,,,5.0,Fully KYC Compliant,2019-05-04,6764753267,spec642@company.in,910498,IDFB0202163,Hyderabad
+4778682837,Innovative Healthcare Pvt Ltd,MSME,Business Entity,Private Limited,,Textile & Garments,Yes,12.35,,,3.0,Fully KYC Compliant,2019-11-13,9169508110,inno527@company.in,652140,IDFB0851438,Ahmedabad
+4054244142,Progressive Logistics & Associates,MSME,Business Entity,Partnership,,Hospitality,Yes,10.82,,,3.0,Fully KYC Compliant,2022-09-12,9890860450,prog159@company.in,1909289,IDFB0778563,Ahmedabad
+4487396340,Sunrise Solutions Pvt Ltd,MSME,Business Entity,Private Limited,,Engineering Goods,Yes,4.49,,,5.0,Fully KYC Compliant,2018-06-16,6212115790,sunr980@company.in,956897,IDFB0398420,Ahmedabad
+4476698043,Landmark Logistics,MSME,Business Entity,Proprietorship,,Steel & Metal Fabrication,Yes,3.04,,,7.0,Fully KYC Compliant,2024-11-22,7891777559,land583@company.in,360505,IDFB0185831,Kolkata
+4599593619,Horizon Healthcare,MSME,Business Entity,Proprietorship,,IT & Software Services,No,6.03,,,2.0,Fully KYC Compliant,2018-09-26,6543300919,hori850@company.in,1049053,IDFB0318904,Kochi
+4317136382,Reliable Manufacturing & Co,MSME,Business Entity,Partnership,,Electrical Equipment,Yes,9.66,,,4.0,Fully KYC Compliant,2023-08-24,8620082726,reli413@company.in,1300329,IDFB0620625,Jaipur
+4233978147,United Pharma LLP,MSME,Business Entity,LLP,,Engineering Goods,Yes,7.46,,,6.0,Fully KYC Compliant,2022-03-31,7183948840,unit488@company.in,1830516,IDFB0325127,Mumbai
+4866788803,Shree Pharma & Co,MSME,Business Entity,Partnership,,Consumer Electronics,Yes,4.82,,,3.0,KYC Docs Pending,2019-04-24,6424524740,shre761@company.in,507529,IDFB0914983,Chennai
+4049831371,Premier Technologies,MSME,Business Entity,Proprietorship,,Chemicals,Yes,4.5,,,6.0,Fully KYC Compliant,2023-12-17,6456174771,prem850@company.in,1348712,IDFB0846702,Hyderabad
+4819738348,Global Enterprises LLP,MSME,Business Entity,LLP,,Consumer Electronics,Yes,13.76,,,4.0,Fully KYC Compliant,2025-01-13,8637741369,glob119@company.in,657644,IDFB0914983,Chennai
+4837225085,Integrated Textiles,MSME,Business Entity,Proprietorship,,Agriculture & Agro Processing,No,13.02,,,5.0,Pending Periodic Update,2021-05-11,8783932552,inte442@company.in,1866366,IDFB0958105,Pune
+4863429083,Advanced Industries,MSME,Business Entity,Proprietorship,,Agriculture & Agro Processing,Yes,6.74,,,1.0,Fully KYC Compliant,2018-01-22,8351411069,adva820@company.in,1675026,IDFB0687472,Bangalore
+4565241991,Spectrum Solutions & Sons,MSME,Business Entity,Partnership,,Logistics & Transport,Yes,3.52,,,6.0,Fully KYC Compliant,2021-11-08,6200848928,spec965@company.in,720025,IDFB0521154,Jaipur
+4110965026,Shree Solutions,MSME,Business Entity,Proprietorship,,Media & Entertainment,Yes,7.65,,,5.0,Fully KYC Compliant,2021-07-31,7359791187,shre964@company.in,529869,IDFB0325127,Mumbai
+4889445214,Modern Pharma,MSME,Business Entity,Proprietorship,,Paper & Packaging,Yes,7.05,,,10.0,Fully KYC Compliant,2022-09-04,7404310156,mode753@company.in,1952323,IDFB0185831,Kolkata
+4898943826,Pioneer Constructions LLP,MSME,Business Entity,LLP,,Import-Export Trading,Yes,3.36,,,4.0,Fully KYC Compliant,2020-08-05,9338058001,pion474@company.in,736663,IDFB0164867,Delhi
+4094873957,Integrated Infra,MSME,Business Entity,Proprietorship,,IT & Software Services,Yes,3.25,,,3.0,Pending Periodic Update,2020-10-19,9322103031,inte689@company.in,1264696,IDFB0274447,Jaipur
+4639096384,Progressive Steel Works & Sons,MSME,Business Entity,Partnership,,Electrical Equipment,Yes,11.15,,,6.0,Fully KYC Compliant,2020-01-03,9006836056,prog755@company.in,558438,IDFB0318054,Surat
+4240751452,Shree Services & Co,MSME,Business Entity,Partnership,,Pharmaceuticals,Yes,8.3,,,4.0,KYC Docs Pending,2020-01-01,7607887173,shre827@company.in,560841,IDFB0112649,Lucknow
+4007985747,Reliable Industries LLP,MSME,Business Entity,LLP,,Auto Ancillaries,Yes,11.51,,,4.0,Fully KYC Compliant,2020-10-19,6658387238,reli140@company.in,591830,IDFB0657549,Chennai
+4703122038,Horizon Exports,MSME,Business Entity,Proprietorship,,Education & Training,Yes,10.83,,,5.0,Pending Periodic Update,2020-05-18,8842049193,hori781@company.in,1361690,IDFB0757911,Delhi
+4646553446,Bharat Infra LLP,MSME,Business Entity,LLP,,Agriculture & Agro Processing,Yes,7.76,,,4.0,Fully KYC Compliant,2020-02-19,8683136796,bhar484@company.in,638517,IDFB0318904,Kochi
+4637872218,Progressive Distributors LLP,MSME,Business Entity,LLP,,Electrical Equipment,Yes,7.95,,,2.0,Fully KYC Compliant,2020-11-02,6083844661,prog136@company.in,1771162,IDFB0165271,Kochi
+4709387097,Integrated Services,MSME,Business Entity,Proprietorship,,Logistics & Transport,Yes,2.09,,,6.0,Fully KYC Compliant,2020-10-28,6686687927,inte339@company.in,1502507,IDFB0141111,Pune
+4004728623,National Traders (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Ceramics & Tiles,Yes,3.03,,,4.0,Fully KYC Compliant,2023-03-20,7229690856,nati960@company.in,1647296,IDFB0620625,Jaipur
+4616757757,Integrated Agro,MSME,Business Entity,Proprietorship,,Steel & Metal Fabrication,Yes,13.85,,,1.0,Fully KYC Compliant,2022-04-23,8543465923,inte217@company.in,861437,IDFB0548363,Chennai
+4097088051,Advanced Exports & Sons,MSME,Business Entity,Partnership,,Media & Entertainment,Yes,11.65,,,2.0,Fully KYC Compliant,2024-10-22,8025535560,adva988@company.in,1403328,IDFB0958105,Pune
+4365607508,Spectrum Steel Works & Associates,MSME,Business Entity,Partnership,,Healthcare & Diagnostics,Yes,4.53,,,3.0,Pending Periodic Update,2018-09-24,9358158305,spec891@company.in,343419,IDFB0223514,Bangalore
+4114954004,Dynamic Fabricators,MSME,Business Entity,Proprietorship,,Plastics & Rubber,Yes,12.33,,,4.0,Fully KYC Compliant,2024-06-05,6635603281,dyna123@company.in,1544687,IDFB0711316,Delhi
+4296740875,Global Services,MSME,Business Entity,Proprietorship,,Electrical Equipment,Yes,4.42,,,4.0,Fully KYC Compliant,2024-11-19,9514686151,glob258@company.in,681927,IDFB0620625,Jaipur
+4020117960,Shree Industries LLP,MSME,Business Entity,LLP,,Hospitality,Yes,13.8,,,7.0,Fully KYC Compliant,2019-01-12,7050795681,shre830@company.in,1503742,IDFB0428988,Pune
+4292031205,Modern Enterprises & Associates,MSME,Business Entity,Partnership,,Steel & Metal Fabrication,No,12.32,,,4.0,Pending Periodic Update,2023-04-28,9265297911,mode413@company.in,413363,IDFB0398420,Ahmedabad
+4982724803,Spectrum Distributors & Associates,MSME,Business Entity,Partnership,,Electrical Equipment,No,2.7,,,4.0,Fully KYC Compliant,2020-04-28,7020019842,spec801@company.in,1382121,IDFB0170619,Kochi
+4681649732,Innovative Manufacturing,MSME,Business Entity,Proprietorship,,Engineering Goods,Yes,7.53,,,2.0,Pending Periodic Update,2021-08-16,9278347926,inno165@company.in,577488,IDFB0958105,Pune
+4640873220,Dynamic Traders,MSME,Business Entity,Proprietorship,,Plastics & Rubber,Yes,10.94,,,1.0,Pending Periodic Update,2021-11-28,6888434123,dyna173@company.in,898142,IDFB0851438,Ahmedabad
+4066073692,National Agro,MSME,Business Entity,Proprietorship,,Pharmaceuticals,Yes,12.64,,,5.0,Fully KYC Compliant,2018-04-20,7222060859,nati776@company.in,1361690,IDFB0757911,Delhi
+4988827627,Progressive Pharma (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Pharmaceuticals,No,9.18,,,5.0,Fully KYC Compliant,2023-04-27,7799217835,prog341@company.in,1554806,IDFB0164867,Delhi
+4834793289,National Enterprises (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Plastics & Rubber,Yes,10.44,,,3.0,Fully KYC Compliant,2023-12-27,9577700394,nati448@company.in,526149,IDFB0846702,Hyderabad
+4892159985,Sunrise Fabricators,MSME,Business Entity,Proprietorship,,Logistics & Transport,Yes,3.09,,,7.0,Fully KYC Compliant,2018-04-19,8304112478,sunr699@company.in,350600,IDFB0824035,Chandigarh
+4555427926,Bharat Agro,MSME,Business Entity,Proprietorship,,Gems & Jewellery,Yes,11.4,,,5.0,Fully KYC Compliant,2021-10-12,7330649620,bhar392@company.in,1056915,IDFB0705136,Delhi
+4290061545,Global Manufacturing LLP,MSME,Business Entity,LLP,,Logistics & Transport,Yes,8.08,,,5.0,Fully KYC Compliant,2019-03-21,7194846837,glob855@company.in,1335205,IDFB0423466,Bangalore
+4521635173,United Healthcare LLP,MSME,Business Entity,LLP,,Trading - Wholesale,Yes,7.92,,,7.0,Fully KYC Compliant,2024-09-07,9318882802,unit208@company.in,910498,IDFB0202163,Hyderabad
+4068451854,Modern Technologies,MSME,Business Entity,Proprietorship,,IT & Software Services,Yes,3.19,,,4.0,Fully KYC Compliant,2024-03-23,6640742166,mode988@company.in,656474,IDFB0800675,Pune
+4602346964,Global Enterprises LLP,MSME,Business Entity,LLP,,Education & Training,Yes,13.95,,,7.0,Fully KYC Compliant,2018-12-23,7607544264,glob578@company.in,1086296,IDFB0299868,Kochi
+4585944800,Innovative Traders & Sons,MSME,Business Entity,Partnership,,Pharmaceuticals,Yes,5.6,,,10.0,Fully KYC Compliant,2021-10-06,8136573310,inno427@company.in,1090864,IDFB0184495,Jaipur
+4697125866,Sunrise Distributors & Sons,MSME,Business Entity,Partnership,,Hospitality,Yes,12.15,,,4.0,Fully KYC Compliant,2019-01-18,8243679834,sunr433@company.in,1851594,IDFB0846702,Hyderabad
+4906041404,Reliable Textiles & Sons,MSME,Business Entity,Partnership,,Trading - Wholesale,Yes,5.99,,,1.0,KYC Docs Pending,2019-11-16,9817571824,reli159@company.in,826972,IDFB0274447,Jaipur
+4991920408,Landmark Manufacturing & Co,MSME,Business Entity,Partnership,,Electrical Equipment,Yes,2.84,,,5.0,Pending Periodic Update,2022-01-23,6608474989,land812@company.in,343419,IDFB0223514,Bangalore
+4356904275,Velocity Manufacturing,MSME,Business Entity,Proprietorship,,Engineering Goods,Yes,5.02,,,10.0,Fully KYC Compliant,2023-06-24,8066762609,velo618@company.in,969343,IDFB0687472,Bangalore
+4237233360,Velocity Constructions Pvt Ltd,MSME,Business Entity,Private Limited,,Engineering Goods,No,3.06,,,9.0,Fully KYC Compliant,2022-08-16,9585515659,velo441@company.in,910498,IDFB0202163,Hyderabad
+4100229749,Innovative Textiles LLP,MSME,Business Entity,LLP,,Paper & Packaging,Yes,4.09,,,3.0,Fully KYC Compliant,2020-10-07,6688589705,inno735@company.in,1382121,IDFB0170619,Kochi
+4276090846,United Industries,MSME,Business Entity,Proprietorship,,Consumer Electronics,No,12.0,,,4.0,Fully KYC Compliant,2019-06-18,8568679765,unit951@company.in,1267458,IDFB0698646,Bangalore
+4964271400,Spectrum Exports Pvt Ltd,MSME,Business Entity,Private Limited,,Logistics & Transport,Yes,10.52,,,2.0,Fully KYC Compliant,2019-05-03,7235384986,spec715@company.in,1878969,IDFB0548363,Chennai
+4134006962,Sunrise Traders,MSME,Business Entity,Proprietorship,,Construction & Real Estate,Yes,5.12,,,5.0,Fully KYC Compliant,2020-11-29,9082837989,sunr250@company.in,969343,IDFB0687472,Bangalore
+4057881069,Advanced Traders,MSME,Business Entity,Proprietorship,,Chemicals,No,8.2,,,3.0,Fully KYC Compliant,2019-06-27,9250312788,adva292@company.in,1031024,IDFB0961850,Ahmedabad
+4077061699,Reliable Traders & Associates,MSME,Business Entity,Partnership,,Electrical Equipment,Yes,11.12,,,6.0,Fully KYC Compliant,2021-07-15,7177356271,reli783@company.in,1544687,IDFB0711316,Delhi
+4280070873,Landmark Technologies,MSME,Business Entity,Proprietorship,,Consumer Electronics,Yes,5.65,,,3.0,Fully KYC Compliant,2018-06-02,8586753752,land785@company.in,1378733,IDFB0126739,Surat
+4177271793,Pioneer Services LLP,MSME,Business Entity,LLP,,Gems & Jewellery,Yes,12.49,,,6.0,Fully KYC Compliant,2022-02-11,9885151645,pion244@company.in,1696624,IDFB0299868,Kochi
+4788171995,Sunrise Steel Works & Co,MSME,Business Entity,Partnership,,Electrical Equipment,Yes,9.89,,,3.0,Fully KYC Compliant,2019-07-13,7599190040,sunr118@company.in,1049053,IDFB0318904,Kochi
+4757244696,Spectrum Pharma LLP,MSME,Business Entity,LLP,,Trading - Wholesale,Yes,10.27,,,5.0,Fully KYC Compliant,2020-04-13,8736334034,spec269@company.in,919258,IDFB0685184,Pune
+4662714371,Advanced Logistics,MSME,Business Entity,Proprietorship,,Import-Export Trading,Yes,14.32,,,4.0,Pending Periodic Update,2018-12-20,7093080321,adva610@company.in,1004447,IDFB0165271,Kochi
+4856713333,Progressive Solutions (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Media & Entertainment,Yes,3.63,,,2.0,Pending Periodic Update,2021-08-25,6692694339,prog889@company.in,1503742,IDFB0428988,Pune
+4773903353,Integrated Enterprises,MSME,Business Entity,Proprietorship,,Agriculture & Agro Processing,Yes,9.12,,,8.0,Fully KYC Compliant,2024-09-07,6709577647,inte380@company.in,1067326,IDFB0917710,Kolkata
+4426008740,Global Solutions,MSME,Business Entity,Proprietorship,,Agriculture & Agro Processing,No,13.53,,,7.0,Fully KYC Compliant,2019-06-07,8646547763,glob564@company.in,364830,IDFB0914983,Chennai
+4451925816,Innovative Fabricators & Co,MSME,Business Entity,Partnership,,Import-Export Trading,Yes,11.4,,,4.0,Pending Periodic Update,2023-12-04,8322055464,inno780@company.in,1049053,IDFB0318904,Kochi
+4404263376,Global Exports,MSME,Business Entity,Proprietorship,,Education & Training,No,10.16,,,5.0,Fully KYC Compliant,2019-07-19,9205851298,glob660@company.in,354615,IDFB0223514,Bangalore
+4443176413,Velocity Manufacturing,MSME,Business Entity,Proprietorship,,Ceramics & Tiles,Yes,14.73,,,7.0,Fully KYC Compliant,2024-04-24,7793043947,velo254@company.in,413363,IDFB0398420,Ahmedabad
+4572213406,Premier Textiles,MSME,Business Entity,Proprietorship,,Textile & Garments,Yes,10.06,,,2.0,Pending Periodic Update,2022-07-01,9766014086,prem461@company.in,1988006,IDFB0318904,Kochi
+4537658241,Reliable Distributors,MSME,Business Entity,Proprietorship,,Food Processing,Yes,7.59,,,4.0,Fully KYC Compliant,2021-04-15,6517514274,reli912@company.in,1383480,IDFB0184495,Jaipur
+4443536287,Modern Technologies,MSME,Business Entity,Proprietorship,,Food Processing,Yes,3.53,,,4.0,KYC Docs Pending,2019-09-14,9268470106,mode174@company.in,1077042,IDFB0112649,Lucknow
+4750339658,Greenfield Logistics LLP,MSME,Business Entity,LLP,,Paper & Packaging,Yes,9.82,,,8.0,Fully KYC Compliant,2019-04-23,8281174648,gree784@company.in,1485829,IDFB0685184,Pune
+4821873853,Shree Enterprises,MSME,Business Entity,Proprietorship,,Hospitality,Yes,10.93,,,3.0,Pending Periodic Update,2019-10-29,8436973792,shre752@company.in,1655633,IDFB0165271,Kochi
+4516653607,Dynamic Infra,MSME,Business Entity,Proprietorship,,Healthcare & Diagnostics,Yes,14.94,,,2.0,Fully KYC Compliant,2022-06-29,6384474963,dyna116@company.in,694192,IDFB0181390,Pune
+4670866620,Global Technologies,MSME,Business Entity,Proprietorship,,Food Processing,Yes,13.13,,,3.0,Fully KYC Compliant,2025-01-31,6117089061,glob251@company.in,1056928,IDFB0223514,Bangalore
+4724271535,Spectrum Agro & Co,MSME,Business Entity,Partnership,,Electrical Equipment,Yes,3.81,,,7.0,Fully KYC Compliant,2024-02-12,7995785609,spec413@company.in,1011884,IDFB0185831,Kolkata
+4350744737,Pioneer Steel Works LLP,MSME,Business Entity,LLP,,Auto Ancillaries,Yes,3.59,,,5.0,Fully KYC Compliant,2022-03-18,7996241625,pion284@company.in,526149,IDFB0846702,Hyderabad
+4952385705,Sterling Fabricators,MSME,Business Entity,Proprietorship,,Plastics & Rubber,No,8.33,,,2.0,Pending Periodic Update,2019-01-18,7308113049,ster292@company.in,736663,IDFB0164867,Delhi
+4859752298,Global Infra,MSME,Business Entity,Proprietorship,,Education & Training,No,10.03,,,3.0,Fully KYC Compliant,2021-11-20,7581050157,glob934@company.in,1338351,IDFB0243577,Jaipur
+4928348000,Sunrise Healthcare LLP,MSME,Business Entity,LLP,,Logistics & Transport,Yes,13.9,,,6.0,Fully KYC Compliant,2023-05-11,6915788054,sunr986@company.in,1056928,IDFB0223514,Bangalore
+4481277719,Sunrise Fabricators (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Auto Ancillaries,Yes,11.16,,,2.0,KYC Docs Pending,2021-03-01,6897593522,sunr229@company.in,1302869,IDFB0790504,Lucknow
+4440543038,Innovative Fabricators (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Steel & Metal Fabrication,Yes,12.62,,,5.0,Fully KYC Compliant,2018-10-23,9879330087,inno673@company.in,545739,IDFB0398420,Ahmedabad
+4532840827,Spectrum Technologies & Sons,MSME,Business Entity,Partnership,,Pharmaceuticals,Yes,6.47,,,1.0,KYC Docs Pending,2024-04-21,6234052202,spec488@company.in,529895,IDFB0674351,Hyderabad
+4805370851,Integrated Logistics Pvt Ltd,MSME,Business Entity,Private Limited,,Hospitality,Yes,2.98,,,4.0,KYC Docs Pending,2021-04-05,9755974060,inte778@company.in,1423707,IDFB0640531,Chandigarh
+4473028063,Horizon Enterprises LLP,MSME,Business Entity,LLP,,Textile & Garments,Yes,3.25,,,3.0,Fully KYC Compliant,2022-04-27,6181071301,hori798@company.in,1011884,IDFB0185831,Kolkata
+4902218187,Global Traders,MSME,Business Entity,Proprietorship,,Consumer Electronics,Yes,9.78,,,5.0,Fully KYC Compliant,2018-05-01,7800674713,glob907@company.in,662470,IDFB0141111,Pune
+4097253986,Greenfield Traders,MSME,Business Entity,Proprietorship,,Plastics & Rubber,Yes,2.02,,,4.0,Fully KYC Compliant,2020-01-26,7021392970,gree999@company.in,1654244,IDFB0519894,Kochi
+4742704860,Dynamic Services,MSME,Business Entity,Proprietorship,,Gems & Jewellery,Yes,3.75,,,5.0,Fully KYC Compliant,2020-02-02,7920533910,dyna148@company.in,1086296,IDFB0299868,Kochi
+4511881293,Dynamic Distributors (India) Pvt Ltd,MSME,Business Entity,Private Limited,,Construction & Real Estate,No,11.82,,,4.0,Fully KYC Compliant,2022-04-24,9378446900,dyna487@company.in,429222,IDFB0685184,Pune
+4146753591,Pioneer Solutions & Associates,MSME,Business Entity,Partnership,,Hospitality,Yes,11.93,,,2.0,Fully KYC Compliant,2023-10-07,9485626345,pion315@company.in,1004447,IDFB0165271,Kochi
+4958196708,Landmark Textiles,MSME,Business Entity,Proprietorship,,Engineering Goods,Yes,6.5,,,3.0,Fully KYC Compliant,2023-07-11,8785645727,land424@company.in,1503742,IDFB0428988,Pune
+4476299598,Horizon Solutions Pvt Ltd,MSME,Business Entity,Private Limited,,Paper & Packaging,Yes,14.33,,,1.0,Pending Periodic Update,2018-05-18,7427562591,hori822@company.in,1351334,IDFB0428988,Pune
+5436513476,Dynamic Infra Ltd,SME,Business Entity,Limited,,Gems & Jewellery,Yes,390.38,,,5.0,Fully KYC Compliant,2021-09-15,8126105095,dyna239@company.in,1869394,IDFB0604913,Kochi
+5538742448,Modern Services (India) Pvt Ltd,SME,Business Entity,Private Limited,,Auto Ancillaries,Yes,286.28,,,1.0,KYC Docs Pending,2022-02-13,8816631154,mode677@company.in,352537,IDFB0519894,Kochi
+5431643715,United Steel Works & Co,SME,Business Entity,Partnership,,Engineering Goods,Yes,144.34,,,6.0,Fully KYC Compliant,2020-01-09,7285427018,unit875@company.in,736663,IDFB0164867,Delhi
+5425319735,Dynamic Infra LLP,SME,Business Entity,LLP,,Paper & Packaging,Yes,83.06,,,2.0,Fully KYC Compliant,2024-12-06,6026546686,dyna602@company.in,898142,IDFB0851438,Ahmedabad
+5286340451,Integrated Infra LLP,SME,Business Entity,LLP,,Education & Training,Yes,304.75,,,1.0,Fully KYC Compliant,2024-06-25,7018289340,inte260@company.in,1782562,IDFB0657549,Chennai
+5343975655,Sterling Infra Pvt Ltd,SME,Business Entity,Private Limited,,Consumer Electronics,Yes,198.19,,,7.0,Fully KYC Compliant,2020-05-31,8980629859,ster297@company.in,399648,IDFB0800675,Pune
+5551488506,Modern Manufacturing Pvt Ltd,SME,Business Entity,Private Limited,,Hospitality,Yes,348.8,,,3.0,Fully KYC Compliant,2020-05-31,6382209326,mode268@company.in,1607827,IDFB0958105,Pune
+5237548830,Spectrum Traders Ltd,SME,Business Entity,Limited,,Engineering Goods,Yes,372.27,,,3.0,Pending Periodic Update,2025-02-01,6199801458,spec338@company.in,355823,IDFB0757911,Delhi
+5178372810,Global Logistics Ltd,SME,Business Entity,Limited,,Ceramics & Tiles,Yes,349.67,,,6.0,Pending Periodic Update,2024-05-04,9833483570,glob157@company.in,1775440,IDFB0223514,Bangalore
+5759842967,Premier Infra Ltd,SME,Business Entity,Limited,,Electrical Equipment,Yes,282.81,,,2.0,Fully KYC Compliant,2022-09-17,6941023536,prem864@company.in,660935,IDFB0391335,Jaipur
+5188868131,Dynamic Distributors (India) Pvt Ltd,SME,Business Entity,Private Limited,,Electrical Equipment,Yes,276.36,,,3.0,Pending Periodic Update,2020-11-02,7819992909,dyna951@company.in,1607827,IDFB0958105,Pune
+5180546906,Advanced Distributors (India) Pvt Ltd,SME,Business Entity,Private Limited,,Electrical Equipment,Yes,321.81,,,7.0,Fully KYC Compliant,2022-07-17,8308878921,adva779@company.in,1673385,IDFB0428988,Pune
+5365476659,Spectrum Logistics (India) Pvt Ltd,SME,Business Entity,Private Limited,,Textile & Garments,Yes,225.9,,,3.0,Pending Periodic Update,2024-07-30,7225065410,spec615@company.in,1970111,IDFB0687472,Bangalore
+5543486071,Premier Traders Limited,SME,Business Entity,Limited,,Media & Entertainment,Yes,379.51,,,1.0,Fully KYC Compliant,2020-08-23,8825861517,prem454@company.in,1876800,IDFB0608520,Lucknow
+5442578049,Landmark Textiles (India) Pvt Ltd,SME,Business Entity,Private Limited,,Ceramics & Tiles,Yes,146.46,,,7.0,Fully KYC Compliant,2023-12-03,9590806628,land122@company.in,313589,IDFB0344670,Lucknow
+5748175077,Premier Services LLP,SME,Business Entity,LLP,,Steel & Metal Fabrication,Yes,363.81,,,7.0,Fully KYC Compliant,2018-09-07,9618860045,prem959@company.in,1049053,IDFB0318904,Kochi
+5373283747,National Agro (India) Pvt Ltd,SME,Business Entity,Private Limited,,Gems & Jewellery,Yes,299.37,,,4.0,Fully KYC Compliant,2023-05-25,6408876752,nati830@company.in,1107311,IDFB0325127,Mumbai
+5731985688,Reliable Manufacturing Ltd,SME,Business Entity,Limited,,Steel & Metal Fabrication,Yes,190.9,,,9.0,Fully KYC Compliant,2021-11-16,8822294710,reli573@company.in,1373751,IDFB0846702,Hyderabad
+5234403037,Spectrum Enterprises LLP,SME,Business Entity,LLP,,Hospitality,Yes,363.51,,,2.0,Fully KYC Compliant,2022-02-19,9103643370,spec784@company.in,1373751,IDFB0846702,Hyderabad
+5867766007,Reliable Enterprises Pvt Ltd,SME,Business Entity,Private Limited,,Steel & Metal Fabrication,Yes,276.92,,,1.0,Fully KYC Compliant,2020-02-21,8569501707,reli927@company.in,401322,IDFB0747592,Chandigarh
+5869034186,Landmark Steel Works (India) Pvt Ltd,SME,Business Entity,Private Limited,,Steel & Metal Fabrication,Yes,292.51,,,4.0,Fully KYC Compliant,2019-06-27,7927047234,land596@company.in,364830,IDFB0914983,Chennai
+5596408690,Horizon Technologies (India) Pvt Ltd,SME,Business Entity,Private Limited,,Paper & Packaging,Yes,108.36,,,4.0,Fully KYC Compliant,2018-07-09,8038694033,hori603@company.in,1162863,IDFB0391335,Jaipur
+5664553193,Sunrise Exports LLP,SME,Business Entity,LLP,,Construction & Real Estate,Yes,208.02,,,7.0,Pending Periodic Update,2018-03-01,8459461866,sunr578@company.in,434187,IDFB0223514,Bangalore
+5499404223,National Solutions Ltd,SME,Business Entity,Limited,,Paper & Packaging,Yes,238.57,,,3.0,Fully KYC Compliant,2020-04-15,8648321547,nati710@company.in,545739,IDFB0398420,Ahmedabad
+5803573506,Velocity Industries Limited,SME,Business Entity,Limited,,Agriculture & Agro Processing,Yes,129.45,,,2.0,Fully KYC Compliant,2022-02-21,6860571233,velo549@company.in,1502507,IDFB0141111,Pune
+5921650909,Sunrise Logistics Pvt Ltd,SME,Business Entity,Private Limited,,Media & Entertainment,Yes,202.31,,,4.0,Fully KYC Compliant,2019-06-05,9287781498,sunr167@company.in,1245948,IDFB0832948,Kolkata
+5768856047,Dynamic Technologies Pvt Ltd,SME,Business Entity,Private Limited,,Education & Training,Yes,173.98,,,6.0,Fully KYC Compliant,2021-01-20,8676004337,dyna851@company.in,316253,IDFB0164867,Delhi
+5168962422,Dynamic Logistics (India) Pvt Ltd,SME,Business Entity,Private Limited,,Auto Ancillaries,Yes,195.52,,,4.0,Fully KYC Compliant,2022-02-04,9750086277,dyna410@company.in,533721,IDFB0743898,Surat
+5120937867,Integrated Fabricators Ltd,SME,Business Entity,Limited,,Education & Training,Yes,330.26,,,7.0,Fully KYC Compliant,2023-07-03,7545470999,inte229@company.in,1300329,IDFB0620625,Jaipur
+5483940214,Sterling Healthcare (India) Pvt Ltd,SME,Business Entity,Private Limited,,Pharmaceuticals,Yes,260.44,,,7.0,Fully KYC Compliant,2021-04-27,6096502038,ster211@company.in,1443635,IDFB0620625,Jaipur
+5420271894,Greenfield Services (India) Pvt Ltd,SME,Business Entity,Private Limited,,Gems & Jewellery,No,105.14,,,4.0,Fully KYC Compliant,2019-08-15,8995051073,gree333@company.in,1067166,IDFB0355953,Kolkata
+5118736380,Spectrum Fabricators Ltd,SME,Business Entity,Limited,,Consumer Electronics,Yes,159.75,,,2.0,Fully KYC Compliant,2019-05-13,8100156907,spec650@company.in,1338351,IDFB0243577,Jaipur
+5971184963,Landmark Distributors Pvt Ltd,SME,Business Entity,Private Limited,,Construction & Real Estate,Yes,193.44,,,4.0,Fully KYC Compliant,2018-12-30,7064071799,land623@company.in,1728057,IDFB0223514,Bangalore
+5384243913,Integrated Services Pvt Ltd,SME,Business Entity,Private Limited,,Hospitality,Yes,272.28,,,5.0,Fully KYC Compliant,2018-02-01,7834583568,inte471@company.in,343419,IDFB0223514,Bangalore
+5788582140,Dynamic Agro Pvt Ltd,SME,Business Entity,Private Limited,,Auto Ancillaries,Yes,146.54,,,4.0,Fully KYC Compliant,2020-03-28,6649230004,dyna729@company.in,1442566,IDFB0165271,Kochi
+5571924521,United Services (India) Pvt Ltd,SME,Business Entity,Private Limited,,Logistics & Transport,No,359.52,,,4.0,Pending Periodic Update,2021-12-18,6829309857,unit470@company.in,1869394,IDFB0604913,Kochi
+5439203292,National Traders Pvt Ltd,SME,Business Entity,Private Limited,,Agriculture & Agro Processing,No,280.16,,,2.0,Fully KYC Compliant,2023-08-01,9610105773,nati215@company.in,1561039,IDFB0391335,Jaipur
+5231944223,Greenfield Technologies Ltd,SME,Business Entity,Limited,,Hospitality,No,238.27,,,5.0,Fully KYC Compliant,2021-04-04,7191704823,gree179@company.in,383767,IDFB0504531,Ahmedabad
+5375547682,Horizon Logistics (India) Pvt Ltd,SME,Business Entity,Private Limited,,Paper & Packaging,Yes,340.43,,,3.0,Pending Periodic Update,2022-09-09,9940188151,hori278@company.in,558707,IDFB0181390,Pune
+5517234465,Premier Logistics LLP,SME,Business Entity,LLP,,Hospitality,Yes,224.8,,,4.0,Fully KYC Compliant,2018-01-03,6893092960,prem349@company.in,1109970,IDFB0765100,Kochi
+5689898956,Velocity Technologies LLP,SME,Business Entity,LLP,,Gems & Jewellery,Yes,90.89,,,4.0,Fully KYC Compliant,2020-05-12,9805020966,velo544@company.in,434187,IDFB0223514,Bangalore
+5916563528,United Logistics Limited,SME,Business Entity,Limited,,IT & Software Services,Yes,317.52,,,4.0,Fully KYC Compliant,2020-03-20,8636070987,unit619@company.in,736663,IDFB0164867,Delhi
+5768691195,Progressive Pharma Pvt Ltd,SME,Business Entity,Private Limited,,Healthcare & Diagnostics,Yes,156.88,,,1.0,Fully KYC Compliant,2022-06-22,8807018167,prog111@company.in,1245948,IDFB0832948,Kolkata
+5719191208,Progressive Fabricators & Associates,SME,Business Entity,Partnership,,Chemicals,Yes,120.93,,,4.0,Fully KYC Compliant,2024-03-16,8192696921,prog461@company.in,1597872,IDFB0548363,Chennai
+5706015702,Modern Distributors Ltd,SME,Business Entity,Limited,,Paper & Packaging,Yes,357.12,,,5.0,Pending Periodic Update,2020-08-25,6900814352,mode975@company.in,1451632,IDFB0202163,Hyderabad
+5948467197,Horizon Logistics Pvt Ltd,SME,Business Entity,Private Limited,,Plastics & Rubber,Yes,262.45,,,2.0,Fully KYC Compliant,2024-04-06,7701965973,hori786@company.in,481432,IDFB0567288,Ahmedabad
+5233072042,Shree Agro (India) Pvt Ltd,SME,Business Entity,Private Limited,,Import-Export Trading,Yes,330.48,,,3.0,Fully KYC Compliant,2023-09-16,8515604457,shre823@company.in,1049234,IDFB0914983,Chennai
+5532855864,Spectrum Textiles (India) Pvt Ltd,SME,Business Entity,Private Limited,,Agriculture & Agro Processing,Yes,296.92,,,1.0,Fully KYC Compliant,2024-02-22,8256225188,spec925@company.in,1731398,IDFB0786782,Chandigarh
+5657877487,Integrated Logistics Limited,SME,Business Entity,Limited,,Hospitality,Yes,265.12,,,2.0,Fully KYC Compliant,2018-08-15,6912248580,inte697@company.in,401322,IDFB0747592,Chandigarh
+5097574138,Global Exports Pvt Ltd,SME,Business Entity,Private Limited,,Media & Entertainment,Yes,135.63,,,1.0,Fully KYC Compliant,2024-06-17,8570232415,glob824@company.in,1696624,IDFB0299868,Kochi
+5613499114,Horizon Enterprises Limited,SME,Business Entity,Limited,,Engineering Goods,No,391.98,,,4.0,Fully KYC Compliant,2022-06-29,7038395919,hori263@company.in,1830453,IDFB0548363,Chennai
+5319556371,Spectrum Steel Works LLP,SME,Business Entity,LLP,,Pharmaceuticals,Yes,205.46,,,1.0,KYC Docs Pending,2022-11-27,6045502796,spec825@company.in,1562597,IDFB0258647,Lucknow
+5621570250,Apex Steel Works Pvt Ltd,SME,Business Entity,Private Limited,,Hospitality,Yes,334.74,,,2.0,Pending Periodic Update,2018-09-22,9863743730,apex281@company.in,1607827,IDFB0958105,Pune
+5016891225,Greenfield Agro Limited,SME,Business Entity,Limited,,Trading - Wholesale,Yes,130.71,,,3.0,Fully KYC Compliant,2024-07-17,8207851337,gree782@company.in,399648,IDFB0800675,Pune
+5717917047,Advanced Distributors (India) Pvt Ltd,SME,Business Entity,Private Limited,,IT & Software Services,Yes,129.38,,,7.0,Fully KYC Compliant,2021-05-16,8562297448,adva223@company.in,1437543,IDFB0927425,Pune
+5420003671,Greenfield Textiles Pvt Ltd,SME,Business Entity,Private Limited,,Healthcare & Diagnostics,Yes,329.07,,,5.0,Fully KYC Compliant,2023-03-29,9614269836,gree301@company.in,969343,IDFB0687472,Bangalore
+5612966401,United Pharma LLP,SME,Business Entity,LLP,,Food Processing,Yes,371.47,,,7.0,KYC Docs Pending,2023-07-13,7288166743,unit963@company.in,691038,IDFB0318054,Surat
+5486477556,Innovative Constructions & Associates,SME,Business Entity,Partnership,,Chemicals,Yes,341.29,,,3.0,Fully KYC Compliant,2019-11-03,8512602301,inno211@company.in,383767,IDFB0504531,Ahmedabad
+5352344586,National Traders & Associates,SME,Business Entity,Partnership,,Agriculture & Agro Processing,No,182.8,,,4.0,Pending Periodic Update,2025-03-27,8082737729,nati138@company.in,382931,IDFB0706020,Ahmedabad
+5350347107,Shree Infra Pvt Ltd,SME,Business Entity,Private Limited,,Chemicals,Yes,149.01,,,4.0,Fully KYC Compliant,2023-01-22,7605257570,shre513@company.in,410148,IDFB0274447,Jaipur
+5784557251,Landmark Constructions Pvt Ltd,SME,Business Entity,Private Limited,,Ceramics & Tiles,Yes,257.0,,,4.0,Fully KYC Compliant,2023-09-14,6180146045,land506@company.in,1869394,IDFB0604913,Kochi
+5168836893,Global Textiles (India) Pvt Ltd,SME,Business Entity,Private Limited,,Electrical Equipment,Yes,141.92,,,1.0,Fully KYC Compliant,2018-10-06,9707479288,glob351@company.in,1409764,IDFB0846702,Hyderabad
+5552652514,Progressive Solutions (India) Pvt Ltd,SME,Business Entity,Private Limited,,Steel & Metal Fabrication,Yes,124.59,,,4.0,Fully KYC Compliant,2023-05-20,9710271966,prog293@company.in,398011,IDFB0391335,Jaipur
+5083011794,Premier Fabricators LLP,SME,Business Entity,LLP,,Hospitality,Yes,293.61,,,4.0,KYC Docs Pending,2025-03-06,9592751948,prem512@company.in,558707,IDFB0181390,Pune
+5097038802,Dynamic Industries Limited,SME,Business Entity,Limited,,Logistics & Transport,Yes,344.2,,,4.0,KYC Docs Pending,2023-04-07,9122318993,dyna636@company.in,652140,IDFB0851438,Ahmedabad
+5279451638,Horizon Distributors Pvt Ltd,SME,Business Entity,Private Limited,,Gems & Jewellery,Yes,152.07,,,1.0,Fully KYC Compliant,2019-06-15,6976209324,hori883@company.in,1878969,IDFB0548363,Chennai
+5239023500,National Industries Ltd,SME,Business Entity,Limited,,Healthcare & Diagnostics,Yes,378.02,,,1.0,Pending Periodic Update,2023-01-03,7222940887,nati404@company.in,1373751,IDFB0846702,Hyderabad
+5957271389,Sunrise Traders LLP,SME,Business Entity,LLP,,Paper & Packaging,Yes,318.04,,,2.0,KYC Docs Pending,2025-01-31,9065734002,sunr709@company.in,1245948,IDFB0832948,Kolkata
+5751761173,National Healthcare (India) Pvt Ltd,SME,Business Entity,Private Limited,,Education & Training,Yes,161.2,,,7.0,Fully KYC Compliant,2020-03-18,9106227077,nati492@company.in,1108091,IDFB0800675,Pune
+5474828538,Reliable Services LLP,SME,Business Entity,LLP,,Plastics & Rubber,Yes,235.19,,,1.0,Pending Periodic Update,2023-12-26,6977738654,reli345@company.in,1264696,IDFB0274447,Jaipur

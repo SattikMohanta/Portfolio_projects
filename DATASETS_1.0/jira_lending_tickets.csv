@@ -1,0 +1,1053 @@
+ticket_id,loan_id,cust_id,segment,product_name,current_stage,status,sanction_committee_level,assigned_team,created_date,last_updated_date,tat_days,rm_emp_id
+loan_app_000001,63564484535.0,18063556,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2020-05-22,2020-12-27,219,1313866
+loan_app_000002,66595090553.0,16144396,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2019-06-18,2022-12-12,1273,1162863
+loan_app_000003,67707386199.0,12445091,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2021-09-30,2024-10-13,1109,1067326
+loan_app_000004,64948944578.0,19198406,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-08-11,2022-06-20,1044,1133237
+loan_app_000005,68924888469.0,15586095,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2024-02-27,2024-06-15,109,1728057
+loan_app_000006,60108130828.0,10301879,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2023-05-24,2023-09-09,108,355823
+loan_app_000007,69415992131.0,11473214,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2022-08-14,2024-05-08,633,1437543
+loan_app_000008,68306506392.0,17272388,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,collections,2019-10-27,2021-09-26,700,484720
+loan_app_000009,65418524619.0,16963277,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2019-03-26,2020-09-13,537,1086296
+loan_app_000010,65472666068.0,17523024,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2019-06-19,2020-09-14,453,1264696
+loan_app_000011,67708058402.0,16960745,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-11-24,2024-01-22,1154,1808762
+loan_app_000012,69548234589.0,11013946,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2018-10-30,2019-08-13,287,1085236
+loan_app_000013,67419267732.0,18386242,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2021-02-18,2024-02-20,1097,1775440
+loan_app_000014,64778511536.0,13871849,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2018-11-27,2024-04-09,1960,1878969
+loan_app_000015,65281475353.0,11131429,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2021-10-08,2021-12-18,71,558707
+loan_app_000016,65140969956.0,10079629,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-11-15,2021-12-18,764,1313866
+loan_app_000017,69604625968.0,14106895,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-07-03,2023-06-03,1431,1866366
+loan_app_000018,60462310083.0,15355678,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2019-04-15,2021-05-20,766,306358
+loan_app_000019,61546339149.0,19346109,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2023-03-04,2024-03-14,376,343419
+loan_app_000020,62158601712.0,12379367,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-11-16,2021-07-28,254,1153629
+loan_app_000021,65972636111.0,13471334,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2021-05-01,2022-12-03,581,507529
+loan_app_000022,61896002234.0,18336031,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2021-05-07,2025-01-23,1357,1782562
+loan_app_000023,65179545687.0,13558597,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2018-12-15,2021-11-09,1060,484720
+loan_app_000024,61665889418.0,16576044,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-07-23,2020-11-26,492,1335205
+loan_app_000025,64429566120.0,17766667,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-03-13,2019-07-30,139,300752
+loan_app_000026,66850583431.0,18887645,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-07-01,2020-08-06,36,358543
+loan_app_000027,69413784525.0,13409219,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-01-11,2021-09-01,599,526149
+loan_app_000028,68646644929.0,14105822,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2022-12-11,2024-02-25,441,399648
+loan_app_000029,67787466109.0,18161164,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2018-10-14,2019-06-01,230,300752
+loan_app_000030,61745317130.0,15436214,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2018-12-30,2022-06-14,1262,1442566
+loan_app_000031,68296378273.0,13625041,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-01-19,2019-09-18,242,1409764
+loan_app_000032,62513498883.0,10463166,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-06-22,2022-11-25,886,1373751
+loan_app_000033,61478483765.0,16667210,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-04-25,2023-12-12,1692,1782562
+loan_app_000034,65163406254.0,19412971,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2019-01-04,2020-11-29,695,307938
+loan_app_000035,68161911860.0,16445014,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2020-04-07,2020-05-17,40,556712
+loan_app_000036,60810329846.0,12353459,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2021-08-16,2023-10-10,785,884005
+loan_app_000037,67237373673.0,12674953,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2020-02-17,2024-03-28,1501,720025
+loan_app_000038,64777529743.0,14462348,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2021-11-12,2022-05-08,177,533721
+loan_app_000039,69280567735.0,18344124,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2020-08-20,2020-10-25,66,1067166
+loan_app_000040,62490856687.0,19403029,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2021-09-08,2023-11-30,813,1544146
+loan_app_000041,61792274660.0,18018032,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-07-22,2019-08-29,38,681927
+loan_app_000042,63907465746.0,12950086,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2018-10-22,2019-01-24,94,1808762
+loan_app_000043,66639047804.0,19141339,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2020-07-27,2020-10-04,69,1107311
+loan_app_000044,69964261602.0,19041029,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2022-03-01,2023-06-23,479,1351334
+loan_app_000045,62508445447.0,11509757,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2018-11-17,2021-10-21,1069,426272
+loan_app_000046,68050997341.0,18779892,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2021-03-16,2024-03-24,1104,884005
+loan_app_000047,60178591937.0,14032887,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-03-07,2020-05-01,421,1300329
+loan_app_000048,66924490938.0,12989880,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2019-12-26,2020-03-01,66,1960030
+loan_app_000049,60942117032.0,17892974,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-08-01,2021-01-14,166,352537
+loan_app_000050,64149601391.0,12157223,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2023-05-19,2023-12-06,201,560841
+loan_app_000051,64953089802.0,15518628,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-02-04,2020-03-08,33,1739023
+loan_app_000052,68379483103.0,14016961,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2018-11-26,2019-03-28,122,1696624
+loan_app_000053,62537131752.0,12383677,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,collections,2024-09-03,2025-02-26,176,495640
+loan_app_000054,62928439113.0,17167612,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-05-01,2020-11-09,192,588497
+loan_app_000055,64543637460.0,18395509,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-09-13,2025-01-20,1956,606494
+loan_app_000056,69704841215.0,13874889,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,collections,2019-02-17,2019-08-22,186,1335205
+loan_app_000057,63824653893.0,12210651,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2020-01-10,2020-12-23,348,1022871
+loan_app_000058,61570099130.0,15178702,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2019-03-12,2019-07-16,126,1383480
+loan_app_000059,67383505438.0,18805360,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2020-10-26,2022-12-28,793,1851594
+loan_app_000060,61751647745.0,14593815,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2019-04-23,2019-07-31,99,1056928
+loan_app_000061,67239155929.0,12594373,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2021-02-01,2021-07-26,175,1090864
+loan_app_000062,67526677563.0,13893729,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2018-12-22,2021-01-18,758,1373751
+loan_app_000063,64282740987.0,17915869,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2018-11-18,2019-01-13,56,1988006
+loan_app_000064,61009604754.0,15488333,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2022-07-11,2024-11-29,872,1477250
+loan_app_000065,67881135390.0,10784534,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-03-09,2019-10-27,232,430629
+loan_app_000066,68309709925.0,16237203,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2018-10-30,2019-04-14,166,1434961
+loan_app_000067,65453476740.0,18991683,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2022-06-30,2024-01-28,577,1970111
+loan_app_000068,65549112431.0,17560544,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2020-02-10,2021-01-14,339,969343
+loan_app_000069,66110217670.0,17569194,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2020-09-26,2022-04-29,580,1502507
+loan_app_000070,69332828715.0,10253338,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-08-29,2020-03-30,214,766991
+loan_app_000071,61546208846.0,17215166,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-04-28,2020-10-21,176,656474
+loan_app_000072,65535414564.0,13083697,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2018-11-01,2021-08-31,1034,481432
+loan_app_000073,65134973695.0,15835178,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2019-01-12,2020-03-16,429,1735593
+loan_app_000074,64700877689.0,10281174,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-12-17,2021-07-10,205,1485829
+loan_app_000075,60178143530.0,13765266,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-11-19,2021-04-15,513,1056915
+loan_app_000076,62274048707.0,17833571,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2019-06-05,2023-02-17,1353,1675026
+loan_app_000077,63930615313.0,19275032,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2022-05-16,2022-08-25,101,558588
+loan_app_000078,68098950445.0,15316920,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-06-12,2023-04-01,1023,310656
+loan_app_000079,67509018502.0,14705847,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2021-01-12,2021-12-22,344,1290344
+loan_app_000080,61348027394.0,19382850,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-12-08,2021-06-06,180,1655633
+loan_app_000081,66653722574.0,14382168,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,collections,2020-05-12,2020-08-14,94,1448637
+loan_app_000082,61803681402.0,11999662,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2018-12-07,2020-08-18,620,1383480
+loan_app_000083,63011163592.0,18851776,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-04-22,2021-10-03,529,1869394
+loan_app_000084,64892080152.0,15160601,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-03-23,2023-04-03,1106,1403328
+loan_app_000085,67219378192.0,18312781,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2018-11-08,2019-02-05,89,1267458
+loan_app_000086,69880238256.0,16386597,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2018-12-30,2019-03-16,76,529895
+loan_app_000087,62615937732.0,17474894,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2020-06-28,2023-02-01,948,1335205
+loan_app_000088,63870168880.0,11917605,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2020-03-16,2025-01-28,1779,350600
+loan_app_000089,65724430147.0,19406275,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2021-09-02,2022-09-22,385,1869394
+loan_app_000090,69890824209.0,19417701,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2019-08-24,2024-08-18,1821,1480913
+loan_app_000091,67464208825.0,14979308,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2020-11-11,2021-08-28,290,307938
+loan_app_000092,62386304901.0,11718977,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2019-08-20,2020-01-07,140,372254
+loan_app_000093,63086915859.0,10758058,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-08-04,2020-03-10,219,1988006
+loan_app_000094,63647310371.0,15900158,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2018-12-18,2019-05-22,155,1673385
+loan_app_000095,65973774110.0,16687364,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2019-04-09,2020-05-09,396,1830516
+loan_app_000096,68092820226.0,14657861,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2020-05-13,2021-11-12,548,594869
+loan_app_000097,69005883736.0,11708031,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-08-09,2021-03-27,596,1409764
+loan_app_000098,67493529344.0,15962308,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2018-11-09,2022-09-07,1398,382931
+loan_app_000099,64673333925.0,17028528,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-04-03,2022-01-23,1026,1502507
+loan_app_000100,67799171776.0,17879430,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-06-28,2021-10-24,483,1485829
+loan_app_000101,66797294451.0,19636748,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2021-05-15,2021-10-24,162,1477984
+loan_app_000102,66501738688.0,11549950,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2019-02-16,2023-06-03,1568,1597872
+loan_app_000103,61677662620.0,13445405,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-01-31,2020-12-30,699,328575
+loan_app_000104,61750021428.0,11629198,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2020-04-09,2021-05-31,417,1731398
+loan_app_000105,68614654648.0,10002506,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2022-04-10,2023-07-22,468,1485829
+loan_app_000106,64957882650.0,13094449,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2019-12-30,2020-07-15,198,429222
+loan_app_000107,67859999315.0,19705159,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2021-01-18,2021-03-03,44,1361690
+loan_app_000108,67877788003.0,12295712,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2021-09-12,2021-12-26,105,526149
+loan_app_000109,67506831890.0,11507735,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2020-03-06,2023-01-27,1057,1536393
+loan_app_000110,63663208378.0,10133602,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2019-06-02,2019-09-16,106,306358
+loan_app_000111,65769299559.0,19693803,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2018-11-14,2019-01-03,50,434187
+loan_app_000112,67298632877.0,18755127,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2022-03-08,2024-06-05,820,350600
+loan_app_000113,67593495069.0,16870552,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-08-02,2020-07-16,349,360505
+loan_app_000114,63046210131.0,16645339,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2023-08-20,2023-11-09,81,826972
+loan_app_000115,64912999821.0,18987207,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,collections,2019-07-07,2023-10-10,1556,1694574
+loan_app_000116,67672042300.0,13161196,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2019-01-14,2025-01-10,2188,1162863
+loan_app_000117,62545653623.0,15562349,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,collections,2023-09-07,2024-01-11,126,1218703
+loan_app_000118,64391420777.0,17113587,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2023-03-09,2025-02-13,707,1361690
+loan_app_000119,66855281966.0,10620382,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,collections,2022-06-03,2023-03-29,299,529869
+loan_app_000120,62385662257.0,10511548,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-08-21,2024-09-13,1850,1373751
+loan_app_000121,63737301608.0,19521194,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2020-05-03,2021-09-20,505,1460833
+loan_app_000122,63371994720.0,10913017,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2021-09-19,2022-11-12,419,493758
+loan_app_000123,65976251264.0,17386438,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-01-12,2020-03-09,422,1480913
+loan_app_000124,63381001654.0,16449957,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2018-10-22,2019-03-12,141,1108091
+loan_app_000125,61178133280.0,17531306,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2018-10-30,2019-01-16,78,1460833
+loan_app_000126,66864943365.0,17094775,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2019-05-06,2019-08-18,104,1077042
+loan_app_000127,60115402187.0,13997886,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-01-28,2020-10-15,626,919258
+loan_app_000128,63188132390.0,19902677,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2022-06-21,2024-10-09,841,1245948
+loan_app_000129,62367624248.0,15251509,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2021-04-30,2023-01-30,640,398011
+loan_app_000130,69365970013.0,16773273,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2018-10-08,2020-07-26,657,1597872
+loan_app_000131,62450612559.0,10453520,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2019-09-21,2020-07-05,288,1597872
+loan_app_000132,66525961971.0,12755561,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-05-07,2022-10-27,1269,1067166
+loan_app_000133,66830385595.0,15035222,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2020-09-29,2023-10-14,1110,533721
+loan_app_000134,69873981740.0,12351217,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2019-09-14,2021-08-02,688,766991
+loan_app_000135,63415533058.0,18029294,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-04-06,2019-05-14,38,558588
+loan_app_000136,60125516425.0,14580400,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2018-12-29,2023-06-28,1642,1077042
+loan_app_000137,66155252801.0,10800179,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2021-11-30,2024-03-02,823,1383480
+loan_app_000138,61867255334.0,10251665,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2018-10-04,2019-02-07,126,1739023
+loan_app_000139,64933048921.0,13293397,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2020-10-23,2023-02-10,840,1502507
+loan_app_000140,66176493905.0,13729255,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2019-02-26,2022-03-17,1115,1607836
+loan_app_000141,67697536302.0,12930981,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-06-09,2022-04-14,1040,833145
+loan_app_000142,68686590407.0,18497571,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2021-11-07,2022-05-26,200,660935
+loan_app_000143,63192462019.0,14242391,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-06-25,2023-08-16,1513,1383480
+loan_app_000144,62503469158.0,11219383,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2024-07-02,2024-08-13,42,1888268
+loan_app_000145,69548899015.0,16249336,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2020-03-23,2022-09-07,898,1853723
+loan_app_000146,67463149751.0,19302279,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-04-15,2019-08-03,110,1673385
+loan_app_000147,67562443347.0,19931039,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2018-10-21,2019-01-31,102,1675026
+loan_app_000148,62922989719.0,19796376,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2018-11-01,2024-02-14,1931,1739023
+loan_app_000149,60620101565.0,19765942,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2021-09-27,2023-06-23,634,1675026
+loan_app_000150,67326234746.0,12926786,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2020-05-19,2024-07-05,1508,1313866
+loan_app_000151,64193732511.0,17860669,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-02-01,2021-07-17,532,1562597
+loan_app_000152,67336845514.0,17307188,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-02-06,2021-02-10,370,507529
+loan_app_000153,60306206460.0,16063236,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-11-17,2020-01-06,50,1361690
+loan_app_000154,64168202044.0,12643498,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2023-06-13,2023-12-31,201,591830
+loan_app_000155,62625105391.0,16318283,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-03-09,2020-08-16,160,1808469
+loan_app_000156,65264063163.0,10697443,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2018-12-31,2022-08-03,1311,558588
+loan_app_000157,67961820092.0,12068450,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2019-06-16,2022-06-15,1095,1128403
+loan_app_000158,65211594978.0,19820425,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-08-30,2023-05-03,1342,736663
+loan_app_000159,68951207001.0,19890432,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2018-12-21,2019-03-26,95,1313866
+loan_app_000160,67958080976.0,12088792,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-09-19,2021-02-15,515,458758
+loan_app_000161,65269182580.0,16909088,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-11-05,2020-08-20,289,399648
+loan_app_000162,63396867752.0,10317534,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2018-11-25,2019-02-22,89,598036
+loan_app_000163,61357483716.0,17827144,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2018-11-06,2019-03-02,116,1391954
+loan_app_000164,69504993236.0,18019699,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-08-22,2020-12-26,492,1351882
+loan_app_000165,67805030641.0,16543922,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-06-09,2020-03-14,279,910498
+loan_app_000166,63385642079.0,18940771,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2021-09-11,2024-08-25,1079,1153629
+loan_app_000167,63437314796.0,15347397,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2020-12-10,2022-10-05,664,558438
+loan_app_000168,66382271244.0,18519281,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,collections,2023-12-14,2024-01-27,44,398011
+loan_app_000169,66317950159.0,12890758,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,collections,2021-12-16,2025-01-10,1121,588497
+loan_app_000170,65919492533.0,12801431,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,collections,2022-11-04,2023-09-05,305,1607005
+loan_app_000171,64798125501.0,18103133,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-06-28,2019-10-20,114,351305
+loan_app_000172,61136698497.0,15340409,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2020-08-13,2024-03-06,1301,545739
+loan_app_000173,60735358706.0,16796140,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-06-19,2022-01-07,933,413363
+loan_app_000174,66259337968.0,17957288,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2018-11-24,2024-01-10,1873,708550
+loan_app_000175,69754077883.0,16985646,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2018-10-23,2021-06-15,966,1391954
+loan_app_000176,69508667637.0,16440177,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-03-04,2022-05-21,1174,594869
+loan_app_000177,67840586816.0,13325255,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2020-05-18,2021-07-25,433,956897
+loan_app_000178,67827716430.0,12386837,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2021-11-16,2022-03-23,127,1361690
+loan_app_000179,60854719163.0,13574921,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-11-02,2020-09-26,329,826972
+loan_app_000180,61957100106.0,12188276,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,customer_onboarding,2020-02-16,2025-01-28,1808,861437
+loan_app_000181,61610041397.0,12638728,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-02-11,2020-04-04,418,481432
+loan_app_000182,61255838824.0,14544751,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-09-09,2021-06-20,650,1056928
+loan_app_000183,65003156445.0,16972470,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-05-13,2021-02-16,645,826972
+loan_app_000184,68425187367.0,15820879,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2022-11-27,2023-04-09,133,1218703
+loan_app_000185,61662912162.0,11257487,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2019-01-16,2021-09-04,962,1673385
+loan_app_000186,66111429355.0,14380081,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2018-10-03,2022-12-12,1531,1460833
+loan_app_000187,64555040913.0,14022995,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-10-10,2021-03-15,522,1133237
+loan_app_000188,67259627600.0,17334324,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2019-05-28,2021-02-15,629,1361690
+loan_app_000189,64098330483.0,14803534,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,collections,2020-10-14,2022-03-17,519,1782562
+loan_app_000190,66402271684.0,11237401,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2021-01-05,2022-09-16,619,588497
+loan_app_000191,66736296749.0,14113306,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2020-08-13,2021-06-17,308,838618
+loan_app_000192,69759434894.0,17476338,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,collections,2018-10-25,2019-03-22,148,919258
+loan_app_000193,61144668856.0,17591477,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,collections,2023-02-03,2023-04-12,68,1409764
+loan_app_000194,65663573953.0,13017553,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_underwriting,2019-09-05,2020-05-12,250,1885348
+loan_app_000195,66949543572.0,16810142,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2019-02-01,2019-11-15,287,1885348
+loan_app_000196,67339958156.0,16604108,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2020-04-29,2021-05-10,376,1056928
+loan_app_000197,69624349929.0,19455272,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2018-10-03,2020-02-08,493,838618
+loan_app_000198,69235820240.0,12498492,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2020-10-10,2023-03-25,896,1300329
+loan_app_000199,65222157304.0,13740689,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-02-08,2019-09-01,205,1818418
+loan_app_000200,61777582942.0,12274908,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2019-05-04,2019-07-29,86,1739023
+loan_app_000201,69524544182.0,18018784,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-07-21,2024-05-07,1386,588497
+loan_app_000202,69815933908.0,18592057,Retail,Education Loan,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2019-07-15,2020-11-12,486,560841
+loan_app_000203,66167078628.0,12320589,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-12-17,2020-10-07,295,1808469
+loan_app_000204,63619727032.0,14493704,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2021-08-02,2023-08-07,735,529869
+loan_app_000205,65267573375.0,10810745,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2020-03-24,2025-02-26,1800,1667013
+loan_app_000206,66945570708.0,18686716,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,Branch Credit Committee,legal_and_valuation,2018-11-15,2019-04-19,155,461737
+loan_app_000207,64482262500.0,11294142,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2020-09-02,2021-02-24,175,802236
+loan_app_000208,65587596208.0,11047756,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,collections,2018-11-06,2021-12-01,1121,720025
+loan_app_000209,69057919695.0,17794103,Retail,Home Loan (HL),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2018-11-19,2021-01-29,802,1090864
+loan_app_000210,60650069188.0,12027187,Retail,Loan Against Property (LAP),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2020-12-12,2024-08-28,1355,1526124
+loan_app_000211,62111473437.0,125658522,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2021-04-06,2022-06-13,433,1903984
+loan_app_000212,69993663050.0,184638966,Wealth,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2018-12-07,2021-01-14,769,1191357
+loan_app_000213,64354802173.0,153675284,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2019-07-01,2021-08-26,787,1086296
+loan_app_000214,64657550630.0,177229472,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2020-05-30,2023-02-13,989,1477250
+loan_app_000215,66701404300.0,150211170,Wealth,Buyer's Credit,tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-02-19,2021-05-20,821,1731398
+loan_app_000216,61714174680.0,123622082,Wealth,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-11-24,2020-02-19,87,413363
+loan_app_000217,61017645050.0,133076337,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,collections,2020-11-05,2022-06-18,590,358543
+loan_app_000218,66627552573.0,130886845,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2021-01-03,2023-10-03,1003,372254
+loan_app_000219,67410106411.0,107272253,Wealth,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-08-23,2024-02-28,1650,351305
+loan_app_000220,61836723101.0,153720530,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2019-11-02,2020-09-01,304,1109970
+loan_app_000221,68483335533.0,184008129,Wealth,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2019-08-13,2023-04-20,1346,461737
+loan_app_000222,62607064964.0,193456117,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2022-04-14,2023-09-14,518,1960030
+loan_app_000223,68537792337.0,174800852,Wealth,Standby Letter of Credit (SBLC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2018-10-28,2022-02-21,1212,1335205
+loan_app_000224,66752040325.0,123826539,Wealth,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-01-15,2023-12-31,1811,1290344
+loan_app_000225,65634684439.0,185730099,Wealth,Buyer's Credit,tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2020-11-01,2023-06-21,962,1818418
+loan_app_000226,68034275946.0,121521722,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2020-07-31,2024-04-24,1363,1004447
+loan_app_000227,60873111202.0,120212005,Wealth,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2023-04-20,2024-02-17,303,1437543
+loan_app_000228,68174665185.0,137235637,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2023-01-20,2024-01-27,372,1655633
+loan_app_000229,69100666518.0,145782536,Wealth,Standby Letter of Credit (SBLC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2020-12-28,2023-06-22,906,1739023
+loan_app_000230,65274715560.0,148024788,Wealth,Standby Letter of Credit (SBLC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2020-01-29,2020-07-05,158,1655633
+loan_app_000231,68381069360.0,179607250,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2019-01-24,2020-07-29,552,1988006
+loan_app_000232,61826446466.0,126287107,Wealth,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2024-02-16,2024-12-12,300,521939
+loan_app_000233,69130604889.0,101375163,Wealth,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-08-05,2020-11-12,465,591830
+loan_app_000234,64331024637.0,155508788,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2020-08-08,2022-12-09,853,1264696
+loan_app_000235,69292530921.0,140741851,Wealth,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2021-09-03,2022-07-18,318,1300329
+loan_app_000236,60244140445.0,183139687,Wealth,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,collections,2021-01-31,2021-12-07,310,558438
+loan_app_000237,60733197558.0,149368185,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2018-12-22,2021-11-29,1073,1876800
+loan_app_000238,65831335319.0,170817806,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2018-12-25,2021-05-20,877,355823
+loan_app_000239,61324587384.0,151721756,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2020-12-25,2022-08-14,597,493758
+loan_app_000240,65793837149.0,144724750,Wealth,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2020-05-23,2023-08-03,1167,1337835
+loan_app_000241,62208887864.0,119340567,Wealth,Standby Letter of Credit (SBLC),tranche_or_full_limit_setup,Disbursed,L4,collections,2020-05-27,2022-07-11,775,1382121
+loan_app_000242,66985591228.0,155781059,Wealth,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2020-04-18,2020-12-04,230,429222
+loan_app_000243,65530569311.0,116623066,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2021-08-02,2024-05-07,1009,1153629
+loan_app_000244,67004532812.0,130280058,Wealth,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2019-10-18,2022-10-03,1081,1494367
+loan_app_000245,62640226223.0,142488587,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L3,collections,2020-01-06,2021-10-23,656,660935
+loan_app_000246,65557254666.0,114093142,Wealth,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-02-15,2020-07-03,504,360505
+loan_app_000247,65218964435.0,173528159,Wealth,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,collections,2022-04-16,2023-04-27,376,1022871
+loan_app_000248,67988105742.0,193433134,Wealth,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2020-04-10,2024-01-27,1387,956897
+loan_app_000249,67769513043.0,119840459,Wealth,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,collections,2019-11-29,2024-07-16,1691,1442566
+loan_app_000250,69196813516.0,171495438,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2022-10-23,2024-07-27,643,383767
+loan_app_000251,60146131705.0,118475240,Wealth,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-06-15,2021-06-02,718,898142
+loan_app_000252,62386228993.0,128268233,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2020-04-24,2021-06-29,431,1696624
+loan_app_000253,61258261265.0,128821657,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2021-01-30,2022-08-07,554,1085236
+loan_app_000254,67086823732.0,197077158,Wealth,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2021-04-12,2023-08-01,841,1607827
+loan_app_000255,65969918592.0,104160696,Wealth,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2019-09-13,2021-06-08,634,413363
+loan_app_000256,66137850277.0,159681863,Wealth,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2020-02-06,2022-09-15,952,399648
+loan_app_000257,62770445597.0,190269306,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L3,collections,2020-07-31,2021-07-29,363,328575
+loan_app_000258,65403830215.0,117340944,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2022-11-23,2024-09-18,665,1888268
+loan_app_000259,64512135339.0,139028411,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2021-01-14,2021-10-27,286,1049053
+loan_app_000260,60083957164.0,140819455,Wealth,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2021-05-05,2021-08-18,105,720025
+loan_app_000261,65302121166.0,127919248,Wealth,Buyer's Credit,tranche_or_full_limit_setup,Disbursed,L4,collections,2018-10-07,2024-01-06,1917,521939
+loan_app_000262,65428816091.0,169466837,Wealth,Buyer's Credit,tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2021-07-10,2024-08-01,1118,884005
+loan_app_000263,65695179158.0,171619377,Wealth,Buyer's Credit,tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2022-12-17,2023-03-20,93,1002032
+loan_app_000264,61791997275.0,147113086,Wealth,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2019-02-23,2020-11-02,618,1731398
+loan_app_000265,61657041884.0,149992223,Wealth,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2018-12-23,2020-11-21,699,884005
+loan_app_000266,65455817909.0,17099207,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2020-03-08,2020-04-28,51,426272
+loan_app_000267,69868468696.0,12965837,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_retail,2022-02-05,2022-04-10,64,558438
+loan_app_000268,61835466989.0,16972470,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,collections,2021-06-09,2021-10-15,128,826972
+loan_app_000269,60411479754.0,14493704,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-08-20,2023-09-14,1120,529869
+loan_app_000270,63342088966.0,16744307,Retail,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,collections,2019-06-28,2021-08-18,782,1564832
+loan_app_000271,66628572992.0,11632778,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-09-16,2020-07-23,311,1597872
+loan_app_000272,65243085569.0,15881186,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2019-01-19,2021-10-28,1013,360505
+loan_app_000273,66298268307.0,13732129,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2022-03-12,2023-09-18,555,1562597
+loan_app_000274,63715155262.0,15258697,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2021-12-28,2022-07-23,207,461737
+loan_app_000275,67397677082.0,13293397,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2020-12-29,2023-11-08,1044,1502507
+loan_app_000276,67539181985.0,12320589,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2020-12-05,2022-01-10,401,1808469
+loan_app_000277,64402126077.0,16616182,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2020-05-16,2023-06-29,1139,594869
+loan_app_000278,64069541181.0,14916980,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-06-25,2023-06-21,1457,545739
+loan_app_000279,67449144466.0,13558597,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2020-03-30,2020-06-01,63,484720
+loan_app_000280,64109309157.0,14556962,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-12-19,2023-02-24,1163,1373751
+loan_app_000281,65802363986.0,13871849,Retail,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2022-02-13,2023-03-15,395,1878969
+loan_app_000282,60451881665.0,18991683,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2021-12-23,2022-04-07,105,1970111
+loan_app_000283,67827655044.0,18737229,Retail,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2022-03-01,2023-09-15,563,1477984
+loan_app_000284,69198600927.0,14540463,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2020-08-01,2024-06-08,1407,802236
+loan_app_000285,65341259449.0,19765942,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2019-06-24,2020-04-29,310,1675026
+loan_app_000286,63159219299.0,10810745,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2019-07-17,2020-06-10,329,1667013
+loan_app_000287,67820137690.0,19111163,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-02-07,2020-09-18,589,1853723
+loan_app_000288,67146969998.0,13165409,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-10-09,2021-01-30,479,351305
+loan_app_000289,61781192337.0,16687364,Retail,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2020-08-22,2022-11-08,808,1830516
+loan_app_000290,66026355926.0,17334324,Retail,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-02-17,2024-09-19,2041,1361690
+loan_app_000291,69400800332.0,16960745,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2022-10-11,2024-04-25,562,1808762
+loan_app_000292,65999942478.0,18755127,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2019-06-16,2022-01-06,935,350600
+loan_app_000293,64373206767.0,15518628,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2018-11-14,2024-10-07,2154,1739023
+loan_app_000294,68541056892.0,18018784,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-09-02,2020-04-07,218,588497
+loan_app_000295,69344257520.0,12585179,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2019-10-25,2021-09-21,697,1849429
+loan_app_000296,67903405011.0,18497571,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,collections,2021-03-04,2023-04-15,772,660935
+loan_app_000297,63089116338.0,12722260,Retail,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,customer_onboarding,2021-02-15,2023-07-18,883,413363
+loan_app_000298,67080028779.0,16576044,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2020-12-15,2023-08-26,984,1335205
+loan_app_000299,67770814710.0,12363346,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-08-02,2023-05-19,1386,1875769
+loan_app_000300,67877915632.0,18788988,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_underwriting,2020-11-27,2021-08-17,263,1885348
+loan_app_000301,63815849970.0,13313922,Retail,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,collections,2019-05-06,2020-06-16,407,1869394
+loan_app_000302,63190601675.0,18876935,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,trade_finance_ops,2019-11-14,2020-01-31,78,1607005
+loan_app_000303,64594541319.0,13408290,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2021-03-11,2021-08-04,146,1651814
+loan_app_000304,68844958551.0,10900761,Retail,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,Branch Credit Committee,credit_ops_bb_sme,2022-06-28,2023-10-05,464,1337835
+loan_app_000305,68033160483.0,19931039,Retail,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,collections,2020-06-13,2021-04-06,297,1675026
+loan_app_000306,69270073566.0,3990823780,Business Banking,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2020-02-16,2020-07-15,150,1651814
+loan_app_000307,65906106349.0,3378881644,Business Banking,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2021-08-16,2023-09-29,774,1494367
+loan_app_000308,60744189993.0,3627389569,Business Banking,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2020-02-04,2023-04-18,1169,383767
+loan_app_000309,68059588637.0,3351125141,Business Banking,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2019-05-04,2024-03-21,1783,1808469
+loan_app_000310,62446379205.0,3237146802,Business Banking,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2021-11-06,2022-01-20,75,1808762
+loan_app_000311,66646093969.0,3042066093,Business Banking,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2023-05-28,2024-10-15,506,861437
+loan_app_000312,67339253175.0,3575007037,Business Banking,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2020-04-04,2021-04-10,371,1109970
+loan_app_000313,66318205147.0,3447792287,Business Banking,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2019-06-27,2020-04-05,283,1451632
+loan_app_000314,65400572259.0,3866065753,Business Banking,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2019-10-22,2020-12-22,427,1451632
+loan_app_000315,63100240556.0,3632345277,Business Banking,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2021-03-05,2025-02-09,1437,1485829
+loan_app_000316,67675356641.0,3139112647,Business Banking,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2021-12-22,2022-12-25,368,1477250
+loan_app_000317,62694277274.0,3117224394,Business Banking,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2020-08-10,2023-07-03,1057,1351334
+loan_app_000318,62190689016.0,3604371548,Business Banking,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2019-08-03,2020-03-30,240,766991
+loan_app_000319,63781628108.0,3271364874,Business Banking,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,collections,2019-12-29,2021-05-04,492,313589
+loan_app_000320,66461768335.0,3799478435,Business Banking,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2020-09-04,2023-10-20,1141,1988006
+loan_app_000321,63298159681.0,3419329143,Business Banking,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2022-04-09,2023-04-03,359,826972
+loan_app_000322,60817229962.0,3498617781,Business Banking,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,collections,2019-07-04,2020-04-02,273,1613013
+loan_app_000323,69438689180.0,3271515939,Business Banking,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2021-06-15,2025-02-20,1346,399648
+loan_app_000324,66759540575.0,3838394629,Business Banking,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-04-14,2020-09-22,527,343419
+loan_app_000325,60424469766.0,3885010139,Business Banking,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L3,collections,2021-01-30,2021-06-17,138,1442566
+loan_app_000326,65680184692.0,3945462478,Business Banking,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-01-11,2024-05-24,1960,691038
+loan_app_000327,64997754444.0,3017247887,Business Banking,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2019-11-19,2020-05-27,190,382931
+loan_app_000328,60721173720.0,5118736380,SME,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2023-11-25,2024-04-19,146,1338351
+loan_app_000329,69226434456.0,5180546906,SME,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2022-01-18,2022-04-21,93,1673385
+loan_app_000330,66427209281.0,5016891225,SME,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2020-09-22,2021-08-28,340,399648
+loan_app_000331,63380491371.0,5168962422,SME,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-11-21,2020-04-07,138,533721
+loan_app_000332,66648079001.0,5365476659,SME,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2021-06-14,2024-05-19,1070,1970111
+loan_app_000333,69612821124.0,5551488506,SME,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2023-05-31,2023-06-28,28,1607827
+loan_app_000334,67718304765.0,5231944223,SME,Bank Guarantee - FD Backed (FDBG),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2020-02-24,2020-07-18,145,383767
+loan_app_000335,61282688585.0,5178372810,SME,Credit Card Against FD (FDCC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2021-09-16,2022-04-30,226,1775440
+loan_app_000336,69296611219.0,5751761173,SME,SBLC - FD Backed,tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2019-05-15,2020-09-10,484,1108091
+loan_app_000337,67116158710.0,5286340451,SME,Overdraft Against FD (FDOD),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2023-12-26,2024-03-13,78,1782562
+loan_app_000338,62067141453.0,4066073692,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-05-24,2019-12-21,211,1361690
+loan_app_000339,63053298420.0,4007985747,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-08-14,2019-10-10,57,591830
+loan_app_000340,64507706031.0,4181120232,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2020-04-27,2020-12-15,232,398011
+loan_app_000341,62155311147.0,4110965026,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2020-04-21,2021-08-25,491,529869
+loan_app_000342,67061935793.0,4020117960,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2021-01-19,2023-07-23,915,1503742
+loan_app_000343,68862642207.0,4837225085,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-10-05,2020-04-23,201,1866366
+loan_app_000344,63090335387.0,4049831371,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2021-05-30,2023-02-12,623,1348712
+loan_app_000345,64868636406.0,4280070873,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2021-03-12,2021-09-14,186,1378733
+loan_app_000346,62548743871.0,4101715214,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2023-01-12,2023-07-08,177,1351882
+loan_app_000347,60567636338.0,4906041404,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2020-02-07,2022-04-17,800,826972
+loan_app_000348,63920628613.0,4758409529,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2021-02-18,2024-11-12,1363,1654244
+loan_app_000349,66020235503.0,4511881293,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2018-11-18,2022-02-25,1195,429222
+loan_app_000350,60162234935.0,4658013854,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2023-05-02,2023-06-02,31,1607836
+loan_app_000351,65068980523.0,4481277719,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2020-03-22,2021-01-18,302,1302869
+loan_app_000352,67821758394.0,4757244696,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-05-20,2021-12-25,950,919258
+loan_app_000353,68160958522.0,4819738348,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2022-12-25,2024-10-04,649,657644
+loan_app_000354,62757850304.0,4362599635,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2021-09-24,2023-05-31,614,1655633
+loan_app_000355,60798412674.0,4450564787,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-10-17,2020-06-14,241,1597872
+loan_app_000356,68787508611.0,4476299598,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2023-03-24,2024-09-14,540,1351334
+loan_app_000357,64586857354.0,4234614038,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-07-08,2021-07-19,742,1090864
+loan_app_000358,64359397084.0,4054244142,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-03-26,2023-12-12,1356,1909289
+loan_app_000359,65450088834.0,4097253986,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2020-04-07,2022-04-29,752,1654244
+loan_app_000360,64479356636.0,4594326959,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2021-03-03,2022-04-27,420,1049053
+loan_app_000361,63267702442.0,4468702799,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-01-16,2019-06-06,141,484720
+loan_app_000362,60581517613.0,4068451854,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-07-04,2022-08-11,1134,656474
+loan_app_000363,65337421061.0,4856713333,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2018-12-30,2019-11-11,316,1503742
+loan_app_000364,65122470464.0,4898943826,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-05-07,2020-09-17,499,736663
+loan_app_000365,61956190927.0,4863429083,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-08-20,2020-07-03,318,1675026
+loan_app_000366,61614520636.0,4204447625,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2021-03-11,2021-06-22,103,910498
+loan_app_000367,66029414517.0,4919865650,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2021-07-17,2021-08-29,43,334788
+loan_app_000368,63356622982.0,4296740875,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2020-01-23,2024-04-14,1543,681927
+loan_app_000369,65768994765.0,4772893235,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2020-04-07,2024-12-04,1702,1373751
+loan_app_000370,66295495583.0,4639711354,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2018-10-19,2021-04-16,910,1477250
+loan_app_000371,60049319489.0,4425066911,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2023-06-02,2024-11-23,540,1876800
+loan_app_000372,63449158567.0,4276090846,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2020-06-04,2024-06-27,1484,1267458
+loan_app_000373,63805715636.0,4404263376,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-11-19,2019-12-26,37,354615
+loan_app_000374,68752762792.0,4532840827,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-04-01,2024-07-18,1935,529895
+loan_app_000375,61466178497.0,4697125866,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-03-21,2022-12-20,1004,1851594
+loan_app_000376,68923798713.0,4952385705,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2020-12-15,2024-02-05,1147,736663
+loan_app_000377,65564331921.0,4008396932,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2020-01-12,2023-05-20,1224,1485829
+loan_app_000378,68785213894.0,4350744737,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-06-12,2024-01-02,1299,526149
+loan_app_000379,65669532154.0,4808668821,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2018-10-18,2019-08-24,310,1302869
+loan_app_000380,64807843380.0,4097088051,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-09-19,2020-10-30,407,1403328
+loan_app_000381,60181855892.0,4060720315,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2018-11-03,2024-06-18,2054,826972
+loan_app_000382,60717612693.0,4072778233,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2020-12-07,2021-11-18,346,861437
+loan_app_000383,62895605383.0,4520920280,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2020-04-28,2020-09-11,136,1853723
+loan_app_000384,60043397395.0,4817787751,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2022-01-18,2024-07-19,913,461737
+loan_app_000385,62335743745.0,4646553446,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2018-12-30,2019-08-22,235,638517
+loan_app_000386,67991696891.0,4440543038,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2018-10-07,2022-05-20,1321,545739
+loan_app_000387,65417300366.0,4197646804,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-10-02,2021-06-23,630,458758
+loan_app_000388,62026265236.0,4585944800,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2021-07-05,2024-04-13,1013,1090864
+loan_app_000389,63002439689.0,4982724803,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-08-23,2020-02-17,178,1382121
+loan_app_000390,60957507763.0,4134006962,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-01-10,2020-02-06,392,969343
+loan_app_000391,67885191904.0,4773903353,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-01-23,2019-11-04,285,1067326
+loan_app_000392,61789339036.0,4516653607,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2021-01-08,2022-12-09,700,694192
+loan_app_000393,69436992251.0,4094873957,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2020-07-22,2021-03-19,240,1264696
+loan_app_000394,68454089278.0,4451925816,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-03-12,2019-10-11,213,1049053
+loan_app_000395,61954653729.0,4928348000,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2021-02-23,2022-04-19,420,1056928
+loan_app_000396,66218750083.0,4316292898,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2018-11-04,2019-06-21,229,660935
+loan_app_000397,66741119560.0,4756009935,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-11-23,2022-07-30,614,558588
+loan_app_000398,62417937701.0,4317136382,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2021-09-28,2022-10-12,379,1300329
+loan_app_000399,65201626120.0,4415592686,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2021-04-13,2021-11-15,216,1391954
+loan_app_000400,69831130488.0,4616757757,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2021-04-15,2022-04-19,369,861437
+loan_app_000401,62080824287.0,4762099599,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2022-10-04,2023-07-07,276,1382121
+loan_app_000402,60503218339.0,4905349098,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2020-02-13,2022-11-29,1020,657644
+loan_app_000403,67050182377.0,4359390173,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-11-24,2023-10-28,1434,1902734
+loan_app_000404,61657452284.0,4146753591,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2021-05-07,2024-02-04,1003,1004447
+loan_app_000405,60804968257.0,4443536287,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2020-07-12,2021-03-13,244,1077042
+loan_app_000406,66265261575.0,4006578118,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2020-09-14,2024-11-25,1533,1477984
+loan_app_000407,60609763270.0,4848647020,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2021-01-11,2021-05-02,111,1423707
+loan_app_000408,67732207960.0,4555427926,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2018-11-18,2023-03-20,1583,1056915
+loan_app_000409,68138730353.0,4732932869,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-10-27,2020-10-15,354,1107311
+loan_app_000410,61966642484.0,4892159985,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2022-12-20,2024-10-16,666,350600
+loan_app_000411,60225776660.0,4132612989,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2022-06-14,2023-05-21,341,1876800
+loan_app_000412,68751169981.0,4113623515,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-05-04,2025-01-07,1709,792149
+loan_app_000413,61213087155.0,4187870645,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2021-07-20,2022-02-18,213,1735593
+loan_app_000414,68739122580.0,4144593617,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-12-22,2021-08-10,597,910498
+loan_app_000415,69829287181.0,4532869411,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-12-26,2025-02-02,1865,1382121
+loan_app_000416,66129594590.0,4639096384,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-05-04,2022-02-03,1006,558438
+loan_app_000417,64293744472.0,4866788803,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-05-31,2019-08-17,78,507529
+loan_app_000418,60179662424.0,4517713575,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2020-01-20,2021-04-07,443,1133237
+loan_app_000419,65741771798.0,4046940052,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-07-03,2020-03-01,242,1597872
+loan_app_000420,63919258965.0,4177271793,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2018-11-09,2024-02-15,1924,1696624
+loan_app_000421,63681020587.0,4706922977,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-09-24,2019-10-21,27,529869
+loan_app_000422,65890442897.0,4222442652,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2018-11-14,2021-02-22,831,1544146
+loan_app_000423,63134153917.0,4724271535,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2018-11-20,2021-03-19,850,1011884
+loan_app_000424,66262832041.0,4356904275,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-10-10,2020-02-18,131,969343
+loan_app_000425,60100987235.0,4290061545,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2022-07-23,2024-06-13,691,1335205
+loan_app_000426,68215680656.0,4621907151,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-09-17,2021-08-25,708,1290344
+loan_app_000427,64163353663.0,4894969726,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-11-12,2022-11-23,741,1434961
+loan_app_000428,68980293936.0,4662714371,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2020-02-10,2020-07-17,158,1004447
+loan_app_000429,67264022441.0,4629419535,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-09-11,2025-02-03,1606,382931
+loan_app_000430,69949127157.0,4077061699,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2020-12-03,2025-02-16,1536,1544687
+loan_app_000431,63341403885.0,4565241991,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-01-25,2024-02-27,1859,720025
+loan_app_000432,64127755945.0,4057881069,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-06-29,2019-12-01,155,1031024
+loan_app_000433,68416314667.0,4599593619,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2020-03-22,2021-03-06,349,1049053
+loan_app_000434,67473354750.0,4642384126,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2018-10-30,2022-03-14,1231,1437543
+loan_app_000435,61772233926.0,4179403158,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2021-05-07,2021-11-03,180,708550
+loan_app_000436,60004229035.0,4306722084,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2022-05-01,2022-07-21,81,355823
+loan_app_000437,63094568367.0,4681649732,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-09-10,2020-05-03,236,577488
+loan_app_000438,68669859402.0,4426008740,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2019-07-27,2021-09-15,781,364830
+loan_app_000439,65441983456.0,4344452601,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-05-01,2021-03-23,326,1011884
+loan_app_000440,62504065364.0,4821873853,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2018-12-18,2019-11-28,345,1655633
+loan_app_000441,61710352268.0,4834793289,MSME,CGTMSE Collateral-Free Loan,mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-11-19,2020-05-08,171,526149
+loan_app_000442,63802250642.0,3498617781,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2018-11-11,2021-03-12,852,1613013
+loan_app_000443,64578722290.0,3313227456,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,collections,2021-06-04,2021-10-06,124,969343
+loan_app_000444,67571118032.0,3447792287,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2021-10-20,2022-07-19,272,1451632
+loan_app_000445,65773430811.0,3200914120,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-01-26,2022-10-03,1346,410148
+loan_app_000446,67236024490.0,3200914120,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2020-01-12,2020-09-29,261,410148
+loan_app_000447,64994032926.0,3348007865,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-03-11,2020-04-13,399,1383480
+loan_app_000448,69055085641.0,3348007865,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2019-04-07,2023-12-26,1724,1383480
+loan_app_000449,66407766420.0,3190594351,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-01-03,2022-05-30,1243,1651814
+loan_app_000450,65342700061.0,3348953906,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2019-03-05,2019-11-17,257,313589
+loan_app_000451,68594519259.0,3262395744,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,collections,2021-11-20,2024-09-18,1033,1218703
+loan_app_000452,63101468352.0,3951322686,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2020-04-20,2023-02-14,1030,1869394
+loan_app_000453,63762331079.0,3951322686,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,collections,2019-07-18,2025-01-23,2016,1869394
+loan_app_000454,62565117147.0,3209968985,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2018-10-31,2020-12-15,776,1526124
+loan_app_000455,66844025333.0,3692321907,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,collections,2019-05-14,2019-06-20,37,1383480
+loan_app_000456,64502613502.0,3692321907,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2021-01-05,2022-12-28,722,1383480
+loan_app_000457,66542421209.0,3687287634,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,customer_onboarding,2020-04-23,2021-08-19,483,401322
+loan_app_000458,68302335568.0,3814837358,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2023-01-25,2023-04-07,72,352537
+loan_app_000459,65504569883.0,3814837358,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,credit_underwriting,2020-10-18,2022-02-07,477,352537
+loan_app_000460,68561175030.0,3351025893,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L3,collections,2018-10-12,2019-01-19,99,691038
+loan_app_000461,64563996064.0,3977782584,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2021-10-02,2023-09-21,719,1554806
+loan_app_000462,69889370517.0,3977782584,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2021-05-02,2022-07-25,449,1554806
+loan_app_000463,65726413030.0,3052240295,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2020-05-21,2022-05-06,715,1597872
+loan_app_000464,65876398208.0,3125307461,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2020-02-01,2023-05-30,1214,306358
+loan_app_000465,60302508960.0,3017247887,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,legal_and_valuation,2018-12-09,2024-03-15,1923,382931
+loan_app_000466,63372803863.0,3876126038,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2020-02-14,2022-09-18,947,1694574
+loan_app_000467,65811331189.0,3238116455,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,legal_and_valuation,2018-10-02,2022-04-08,1284,1056915
+loan_app_000468,65332600345.0,3960688850,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-01-03,2020-11-16,683,1348712
+loan_app_000469,67384895275.0,3960688850,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2023-09-27,2024-03-09,164,1348712
+loan_app_000470,69048618779.0,3656292081,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2022-08-21,2024-06-28,677,657644
+loan_app_000471,66031595164.0,3656292081,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2018-11-26,2019-01-22,57,657644
+loan_app_000472,66452281727.0,3623706856,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2020-07-14,2021-01-19,189,708550
+loan_app_000473,66730354584.0,3911968964,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L3,collections,2020-02-19,2023-03-25,1130,1391954
+loan_app_000474,62228923295.0,3354056381,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2020-08-11,2021-02-08,181,1162863
+loan_app_000475,60467658680.0,3627389569,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-09-07,2020-06-02,269,383767
+loan_app_000476,68733910324.0,3087926299,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2021-09-20,2023-12-01,802,1337835
+loan_app_000477,69986102138.0,3604371548,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2023-05-18,2023-07-20,63,766991
+loan_app_000478,61368275453.0,3675399652,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2018-11-01,2019-07-31,272,354615
+loan_app_000479,68256004270.0,3104097666,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2018-11-16,2019-03-12,116,1696624
+loan_app_000480,68366806978.0,3104097666,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-10-07,2020-01-15,100,1696624
+loan_app_000481,66721279794.0,3210626623,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2020-07-09,2021-05-25,320,1597872
+loan_app_000482,63318622037.0,3210626623,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,credit_underwriting,2019-05-01,2020-10-09,527,1597872
+loan_app_000483,61234949915.0,3583789657,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2024-10-07,2025-01-01,86,334788
+loan_app_000484,67079859411.0,3741451275,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,collections,2022-04-29,2023-07-06,433,360505
+loan_app_000485,68369906953.0,3741451275,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,collections,2020-10-28,2024-08-26,1398,360505
+loan_app_000486,60773648935.0,3945462478,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2018-10-21,2021-07-03,986,691038
+loan_app_000487,67223529326.0,3681538433,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2019-04-22,2020-03-25,338,495640
+loan_app_000488,67206438031.0,3734302885,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2019-03-24,2022-02-19,1063,1830453
+loan_app_000489,69745405332.0,3747824029,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,collections,2021-09-03,2022-07-02,302,606494
+loan_app_000490,69326912167.0,3489257009,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2022-01-31,2023-08-15,561,1383480
+loan_app_000491,66881896939.0,3345385310,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,customer_onboarding,2021-07-28,2021-09-18,52,382931
+loan_app_000492,66155399033.0,3993598070,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2018-12-14,2022-03-14,1186,1443635
+loan_app_000493,67919471266.0,3993598070,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2022-07-01,2025-01-10,924,1443635
+loan_app_000494,68687601712.0,3962986188,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2022-07-13,2024-10-21,831,458758
+loan_app_000495,66904385242.0,3962986188,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2021-06-24,2022-10-24,487,458758
+loan_app_000496,66758373181.0,3881471095,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2019-03-24,2019-04-19,26,598036
+loan_app_000497,60611204240.0,3554972503,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2018-11-07,2019-03-03,116,591830
+loan_app_000498,60852883109.0,3466008767,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,collections,2022-04-30,2023-11-24,573,1526124
+loan_app_000499,66902439596.0,3520173341,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2023-07-23,2024-07-03,346,410148
+loan_app_000500,69708510035.0,3520173341,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2021-06-20,2024-02-27,982,410148
+loan_app_000501,60477085186.0,3885010139,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2023-02-17,2024-08-25,555,1442566
+loan_app_000502,68610863818.0,3885010139,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2018-11-19,2019-09-24,309,1442566
+loan_app_000503,65985651894.0,3987855603,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2019-04-10,2019-11-06,210,1348712
+loan_app_000504,69359694998.0,3800146058,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,collections,2020-03-23,2021-11-23,610,1361690
+loan_app_000505,69899824325.0,3800146058,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2018-11-19,2019-02-23,96,1361690
+loan_app_000506,67471455008.0,3158593855,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2022-03-29,2023-08-13,502,1448637
+loan_app_000507,63941118870.0,3522727664,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,legal_and_valuation,2019-09-20,2022-07-05,1019,455923
+loan_app_000508,63130482602.0,3838394629,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2020-04-25,2022-11-29,948,343419
+loan_app_000509,65988783873.0,3541532277,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2020-03-31,2023-08-05,1222,1109970
+loan_app_000510,63148060683.0,3748953871,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2021-06-07,2023-06-21,744,560841
+loan_app_000511,62519609409.0,3614395357,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-06-05,2020-06-08,369,766991
+loan_app_000512,68315825311.0,3988548729,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2024-05-23,2025-02-01,254,1485829
+loan_app_000513,67750259424.0,3988548729,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2021-10-13,2022-01-10,89,1485829
+loan_app_000514,67078630580.0,3196673609,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2018-11-02,2019-03-13,131,521939
+loan_app_000515,62036157291.0,3139150088,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2021-10-02,2022-10-06,369,1655633
+loan_app_000516,68785493836.0,3139150088,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2020-03-04,2022-05-22,809,1655633
+loan_app_000517,62979042511.0,3840353615,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2019-11-22,2019-12-28,36,1544687
+loan_app_000518,66600977170.0,3212105499,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-09-14,2020-03-29,197,1067166
+loan_app_000519,66299058769.0,3212105499,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2020-07-27,2021-11-10,471,1067166
+loan_app_000520,60188645604.0,3704817633,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2021-07-29,2024-09-12,1141,826972
+loan_app_000521,69024741133.0,3111641620,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,collections,2021-12-28,2023-06-27,546,364830
+loan_app_000522,67727546026.0,3554665435,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2021-03-09,2022-10-08,578,360505
+loan_app_000523,66962782470.0,3006835483,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2019-08-03,2019-12-08,127,1731398
+loan_app_000524,65559246487.0,3842219022,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,collections,2019-07-04,2024-10-20,1935,556712
+loan_app_000525,64916217906.0,3346759426,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-03-21,2019-10-04,197,826972
+loan_app_000526,61756607333.0,3509878282,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2019-12-27,2024-09-13,1722,1061742
+loan_app_000527,62973477783.0,3509878282,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2019-03-16,2023-10-26,1685,1061742
+loan_app_000528,60868958293.0,3585429779,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2020-09-01,2023-09-10,1104,1300329
+loan_app_000529,63194148872.0,3965220965,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-11-27,2022-07-25,971,1061742
+loan_app_000530,63553626894.0,3295940430,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-03-09,2024-01-04,1762,372254
+loan_app_000531,62954027922.0,3525653568,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2021-04-22,2023-10-17,908,766991
+loan_app_000532,63306393216.0,3899066292,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2020-12-16,2022-03-27,466,1667013
+loan_app_000533,62719740770.0,3153286274,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-07-30,2023-01-08,1258,411818
+loan_app_000534,62590560142.0,3153286274,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-04-23,2021-03-22,699,411818
+loan_app_000535,66898652093.0,3340838296,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2018-11-29,2019-05-08,160,354615
+loan_app_000536,60270043204.0,3046643127,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2018-11-14,2019-01-01,48,792149
+loan_app_000537,60255570762.0,3712925075,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2019-02-20,2023-09-09,1662,1403328
+loan_app_000538,63925982467.0,3078186312,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2018-10-02,2023-10-03,1827,533721
+loan_app_000539,60304959101.0,3078186312,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2019-07-24,2023-11-11,1571,533721
+loan_app_000540,68231025903.0,3849263579,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-08-02,2020-06-02,305,1808469
+loan_app_000541,67620744117.0,3724449760,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2019-02-06,2022-08-05,1276,493758
+loan_app_000542,67602198965.0,3799478435,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2018-10-31,2021-03-21,872,1988006
+loan_app_000543,65540423383.0,3308534611,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,collections,2019-03-31,2019-04-30,30,1245948
+loan_app_000544,62127258595.0,3308534611,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-04-28,2022-11-16,1298,1245948
+loan_app_000545,62970079160.0,3988631800,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2022-09-10,2022-12-10,91,1853723
+loan_app_000546,62810473906.0,3784869223,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,customer_onboarding,2021-01-13,2024-02-28,1141,720025
+loan_app_000547,69654546996.0,3784869223,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-01-09,2021-03-15,796,720025
+loan_app_000548,63333396380.0,3679512810,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2018-10-29,2020-11-19,752,1477250
+loan_app_000549,66629168286.0,3182274451,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L3,collections,2020-03-20,2022-11-18,973,430629
+loan_app_000550,60618160525.0,3271364874,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-06-02,2023-12-11,1653,313589
+loan_app_000551,63666172027.0,3271364874,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-02-23,2022-01-03,1045,313589
+loan_app_000552,65551227698.0,3768074162,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2019-09-20,2020-10-28,404,481432
+loan_app_000553,62574435092.0,3948165001,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2020-02-11,2023-09-06,1303,1128403
+loan_app_000554,60418239425.0,3228006220,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2018-12-05,2021-04-14,861,313589
+loan_app_000555,65470374003.0,3263290320,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-03-15,2019-08-03,141,1849429
+loan_app_000556,67295868516.0,3631067881,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-04-10,2019-09-15,158,558438
+loan_app_000557,60730201752.0,3631067881,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-12-19,2020-02-09,52,558438
+loan_app_000558,62184041069.0,3594600728,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2020-06-15,2020-11-27,165,1451632
+loan_app_000559,66615358801.0,3829896890,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2022-04-20,2024-01-21,641,638517
+loan_app_000560,61696928586.0,3537186095,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_bb_sme,2022-12-24,2024-10-11,657,1866366
+loan_app_000561,68848490356.0,3537186095,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2019-05-19,2019-12-10,205,1866366
+loan_app_000562,62013830573.0,3351125141,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2018-12-21,2021-03-23,823,1808469
+loan_app_000563,61052444124.0,3637974204,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2020-03-13,2023-10-14,1310,1031024
+loan_app_000564,68116868725.0,3378881644,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2018-10-15,2020-03-15,517,1494367
+loan_app_000565,65991197396.0,3400173776,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-06-15,2021-02-22,618,910498
+loan_app_000566,62011926786.0,3165232335,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-06-29,2020-02-02,218,334788
+loan_app_000567,62079673521.0,3165232335,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2021-01-25,2022-03-28,427,334788
+loan_app_000568,61804090236.0,3632936264,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,legal_and_valuation,2019-03-12,2020-09-24,562,1451632
+loan_app_000569,68438762613.0,3634681445,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2019-04-02,2020-03-10,343,1338351
+loan_app_000570,65533809721.0,3695467230,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,collections,2019-01-19,2019-09-15,239,1077042
+loan_app_000571,68453403698.0,3980176803,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_bb_sme,2022-09-15,2023-06-08,266,1351334
+loan_app_000572,65057300459.0,3751008005,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,customer_onboarding,2019-01-20,2020-12-27,707,720025
+loan_app_000573,66755625292.0,3500637178,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,collections,2019-03-09,2023-05-01,1514,1077042
+loan_app_000574,64377560866.0,3500637178,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,collections,2019-02-26,2020-03-25,393,1077042
+loan_app_000575,69335453420.0,3253717809,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,trade_finance_ops,2019-10-21,2022-01-09,811,558588
+loan_app_000576,60234224792.0,3253717809,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2020-12-02,2025-01-11,1501,558588
+loan_app_000577,65877607082.0,3386041130,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2020-08-07,2022-11-23,838,1361690
+loan_app_000578,60204239708.0,3237146802,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2023-10-19,2024-03-05,138,1808762
+loan_app_000579,61910887883.0,3763303930,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2019-07-09,2022-05-06,1032,316253
+loan_app_000580,67101953040.0,3467578065,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2019-01-23,2023-09-14,1695,678450
+loan_app_000581,61562730741.0,3065122234,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2018-10-30,2019-04-14,166,434187
+loan_app_000582,63939699273.0,3065122234,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2018-11-06,2024-07-06,2069,434187
+loan_app_000583,66441924761.0,3841902227,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2023-01-17,2024-12-15,698,1830453
+loan_app_000584,67537045965.0,3841902227,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2019-02-17,2024-03-27,1865,1830453
+loan_app_000585,69387223467.0,3408191451,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-12-27,2022-03-24,818,1544146
+loan_app_000586,67931991317.0,3090646529,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,credit_underwriting,2020-04-11,2020-12-20,253,1348712
+loan_app_000587,65085299700.0,3763372463,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,trade_finance_ops,2021-11-13,2022-11-26,378,1876800
+loan_app_000588,68953369382.0,3165147319,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-04-19,2022-04-02,1079,1245948
+loan_app_000589,63472484814.0,3691029794,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2018-11-09,2020-07-23,622,1351882
+loan_app_000590,61095564549.0,3784538002,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-03-17,2022-09-01,1264,1085236
+loan_app_000591,68699615856.0,3153268524,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L3,credit_underwriting,2020-06-29,2021-05-18,323,1503742
+loan_app_000592,66911997348.0,3095985012,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-10-25,2020-04-18,176,1109970
+loan_app_000593,61245023163.0,3389529301,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2021-08-06,2023-03-21,592,1675026
+loan_app_000594,60918676317.0,3419329143,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2019-04-24,2023-09-28,1618,826972
+loan_app_000595,61482286923.0,3477373906,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2018-11-01,2019-12-20,414,354615
+loan_app_000596,67861484970.0,3252981311,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-05-16,2023-03-03,1387,1031024
+loan_app_000597,67155814487.0,3616335597,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,collections,2021-12-11,2023-01-04,389,910498
+loan_app_000598,64695449556.0,3833909338,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2021-04-07,2022-08-19,499,1351882
+loan_app_000599,69455780871.0,3833909338,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2021-03-25,2021-05-13,49,1351882
+loan_app_000600,62144002477.0,3387085170,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_bb_sme,2018-11-26,2019-07-09,225,1067166
+loan_app_000601,63172908444.0,3474613615,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2019-03-16,2019-04-21,36,558588
+loan_app_000602,60246953157.0,3474613615,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_bb_sme,2018-10-07,2020-04-12,553,558588
+loan_app_000603,67765853818.0,3596826895,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-06-01,2023-06-27,1487,1988006
+loan_app_000604,69203779422.0,3430558033,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,collections,2018-12-15,2019-07-23,220,708550
+loan_app_000605,68583933926.0,3687350628,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2020-10-06,2022-02-21,503,826972
+loan_app_000606,63258111498.0,3518728399,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L3,customer_onboarding,2020-03-06,2020-05-02,57,1675026
+loan_app_000607,63083618444.0,3518728399,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L3,legal_and_valuation,2019-09-25,2019-11-21,57,1675026
+loan_app_000608,64167094091.0,3482959211,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-06-21,2024-08-09,1876,1067166
+loan_app_000609,63686257268.0,3482959211,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2018-11-24,2019-01-27,64,1067166
+loan_app_000610,61267411253.0,3787465762,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2023-01-03,2023-08-04,213,1731398
+loan_app_000611,66850753931.0,3502715311,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,customer_onboarding,2024-05-28,2024-07-07,40,861437
+loan_app_000612,64517339641.0,3949605317,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2021-03-17,2022-10-01,563,1988006
+loan_app_000613,67935104504.0,3567899823,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,trade_finance_ops,2019-09-03,2023-08-27,1454,1391954
+loan_app_000614,68471750591.0,3645851220,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L3,legal_and_valuation,2021-04-13,2024-07-26,1200,1056915
+loan_app_000615,62169052541.0,3645851220,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,legal_and_valuation,2021-01-02,2022-02-06,400,1056915
+loan_app_000616,61679582018.0,3260152695,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,credit_underwriting,2022-12-01,2023-10-05,308,1909289
+loan_app_000617,66806435944.0,3115016781,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2020-04-01,2024-01-24,1393,1853723
+loan_app_000618,62564449268.0,3743073485,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,legal_and_valuation,2019-10-13,2021-08-29,686,1086296
+loan_app_000619,64289173784.0,3882899064,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_retail,2023-08-19,2024-08-09,356,1952323
+loan_app_000620,65783620801.0,3480646527,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,customer_onboarding,2023-02-22,2023-11-28,279,1002032
+loan_app_000621,67720854518.0,3480646527,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L4,customer_onboarding,2022-06-28,2022-09-09,73,1002032
+loan_app_000622,63205366926.0,3271515939,Business Banking,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,collections,2019-02-12,2019-04-17,64,399648
+loan_app_000623,62505279106.0,3271515939,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_retail,2019-05-20,2020-02-03,259,399648
+loan_app_000624,67957293665.0,3765045132,Business Banking,Overdraft (OD),mortgage_doc_tranche_setup,Disbursed,L3,collections,2019-11-30,2023-01-10,1137,1902734
+loan_app_000625,63871465832.0,3765045132,Business Banking,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2023-09-09,2023-11-22,74,1902734
+loan_app_000626,65645547956.0,3893498313,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L3,credit_ops_bb_sme,2019-09-23,2021-07-26,672,1128403
+loan_app_000627,64481672145.0,3212767023,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2018-11-07,2019-05-07,181,529895
+loan_app_000628,67834154402.0,3828004187,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2020-09-13,2021-05-27,256,1061742
+loan_app_000629,65031439933.0,3343237435,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_bb_sme,2020-09-30,2021-10-14,379,1655633
+loan_app_000630,60588606416.0,3343237435,Business Banking,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2024-05-03,2024-10-12,162,1655633
+loan_app_000631,61378797425.0,3990823780,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,collections,2023-02-28,2024-11-25,636,1651814
+loan_app_000632,67137770311.0,3494228798,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2020-02-07,2021-05-01,449,1607827
+loan_app_000633,60912613898.0,3494228798,Business Banking,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L3,trade_finance_ops,2022-03-22,2023-09-02,529,1607827
+loan_app_000634,64747223379.0,3885664035,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_bb_sme,2019-10-02,2020-09-19,353,1004447
+loan_app_000635,68823386954.0,3885664035,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-12-06,2021-05-27,538,1004447
+loan_app_000636,69112689112.0,3915552249,Business Banking,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2022-08-05,2023-04-18,256,1443635
+loan_app_000637,65751742929.0,3899866479,Business Banking,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2018-11-29,2019-02-20,83,1128403
+loan_app_000638,60624097757.0,3899866479,Business Banking,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L3,trade_finance_ops,2021-10-04,2022-07-03,272,1128403
+loan_app_000639,62657928260.0,3961646458,Business Banking,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L3,credit_ops_bb_sme,2019-01-02,2020-06-07,522,358543
+loan_app_000640,67691536447.0,5234403037,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L5,legal_and_valuation,2022-04-11,2022-05-12,31,1373751
+loan_app_000641,64430380833.0,5431643715,SME,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L5,trade_finance_ops,2019-02-04,2019-06-03,119,736663
+loan_app_000642,67731544136.0,5431643715,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L5,credit_ops_bb_sme,2020-05-19,2020-06-18,30,736663
+loan_app_000643,64891967333.0,5016891225,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,credit_underwriting,2019-01-08,2019-02-06,29,399648
+loan_app_000644,61030748082.0,5168962422,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L5,legal_and_valuation,2019-10-29,2023-05-25,1304,533721
+loan_app_000645,63713140122.0,5168962422,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2021-02-04,2023-02-14,740,533721
+loan_app_000646,66687465991.0,5948467197,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L5,customer_onboarding,2022-03-06,2022-06-04,90,481432
+loan_app_000647,65682398902.0,5971184963,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L5,legal_and_valuation,2023-10-15,2025-02-16,490,1728057
+loan_app_000648,69349384009.0,5384243913,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L5,collections,2024-06-20,2024-08-05,46,343419
+loan_app_000649,61565664138.0,5352344586,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L5,legal_and_valuation,2019-07-30,2019-09-09,41,382931
+loan_app_000650,67127324585.0,5784557251,SME,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L5,credit_underwriting,2018-12-30,2021-12-24,1090,1869394
+loan_app_000651,67347420082.0,5784557251,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L5,customer_onboarding,2018-12-10,2019-04-21,132,1869394
+loan_app_000652,66810673904.0,5731985688,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,trade_finance_ops,2019-01-31,2022-12-01,1400,1373751
+loan_app_000653,60569119912.0,5689898956,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L5,customer_onboarding,2022-01-31,2022-11-05,278,434187
+loan_app_000654,62722437179.0,5689898956,SME,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L5,credit_ops_retail,2020-01-06,2021-03-27,446,434187
+loan_app_000655,63905403354.0,5748175077,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2021-03-19,2024-06-19,1188,1049053
+loan_app_000656,67826037145.0,5748175077,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L5,credit_ops_bb_sme,2020-05-08,2020-09-20,135,1049053
+loan_app_000657,69953405957.0,5543486071,SME,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L5,credit_underwriting,2019-05-01,2019-08-28,119,1876800
+loan_app_000658,67399622966.0,5543486071,SME,Term Loan (TL),mortgage_doc_tranche_setup,Disbursed,L5,customer_onboarding,2019-01-05,2019-09-30,268,1876800
+loan_app_000659,65664343682.0,5543486071,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L5,customer_onboarding,2022-01-05,2024-11-05,1035,1876800
+loan_app_000660,61115432273.0,5097574138,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2020-05-27,2020-08-28,93,1696624
+loan_app_000661,64358886063.0,5097574138,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2021-02-20,2023-01-03,682,1696624
+loan_app_000662,69538226978.0,5097574138,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L5,credit_ops_bb_sme,2022-12-14,2024-02-11,424,1696624
+loan_app_000663,69513626035.0,5120937867,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2021-01-13,2023-07-01,899,1300329
+loan_app_000664,61343719963.0,5420271894,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L5,credit_underwriting,2020-04-22,2024-04-22,1461,1067166
+loan_app_000665,68745544798.0,5420271894,SME,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-09-13,2020-02-15,155,1067166
+loan_app_000666,67920304356.0,5596408690,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2023-07-05,2025-01-09,554,1162863
+loan_app_000667,62714503563.0,5596408690,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L4,legal_and_valuation,2020-11-20,2022-03-04,469,1162863
+loan_app_000668,61461023646.0,5596408690,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2020-07-17,2020-09-17,62,1162863
+loan_app_000669,68958019348.0,5612966401,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2023-04-26,2024-08-16,478,691038
+loan_app_000670,65080262425.0,5612966401,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2018-10-13,2019-02-15,125,691038
+loan_app_000671,68146363729.0,5869034186,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L5,collections,2019-11-06,2020-06-19,226,364830
+loan_app_000672,61543389838.0,5869034186,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2019-06-17,2021-08-25,800,364830
+loan_app_000673,62938243891.0,5168836893,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L5,legal_and_valuation,2021-01-30,2024-06-12,1229,1409764
+loan_app_000674,66590580551.0,5483940214,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,customer_onboarding,2022-04-03,2023-06-28,451,1443635
+loan_app_000675,68975670991.0,5350347107,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L5,collections,2019-11-28,2024-05-30,1645,410148
+loan_app_000676,66640341623.0,5350347107,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L5,credit_ops_retail,2020-04-09,2022-08-18,861,410148
+loan_app_000677,69249973940.0,5350347107,SME,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2020-11-22,2022-09-12,659,410148
+loan_app_000678,68931871482.0,5231944223,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L5,collections,2021-01-06,2021-04-05,89,383767
+loan_app_000679,65684544717.0,5188868131,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L5,trade_finance_ops,2019-05-19,2019-07-16,58,1607827
+loan_app_000680,62171976785.0,5439203292,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L5,collections,2020-04-23,2024-11-19,1671,1561039
+loan_app_000681,62532219391.0,5621570250,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L5,trade_finance_ops,2019-07-22,2021-02-21,580,1607827
+loan_app_000682,67778787122.0,5365476659,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2020-01-01,2020-04-19,109,1970111
+loan_app_000683,65272471885.0,5365476659,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L5,credit_underwriting,2020-02-20,2023-11-07,1356,1970111
+loan_app_000684,65817501598.0,5365476659,SME,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L5,legal_and_valuation,2022-02-14,2023-02-25,376,1970111
+loan_app_000685,67839527368.0,5664553193,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L5,credit_ops_retail,2018-10-25,2023-01-25,1553,434187
+loan_app_000686,64428953980.0,5118736380,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2020-09-20,2023-01-02,834,1338351
+loan_app_000687,65153605664.0,5118736380,SME,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2018-11-22,2019-02-28,98,1338351
+loan_app_000688,69494792032.0,5719191208,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,legal_and_valuation,2020-07-30,2022-01-23,542,1597872
+loan_app_000689,68672892418.0,5538742448,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L5,credit_underwriting,2019-04-20,2022-12-15,1335,352537
+loan_app_000690,67489563240.0,5373283747,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L5,legal_and_valuation,2020-01-03,2022-12-23,1085,1107311
+loan_app_000691,69074394463.0,5373283747,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-04-08,2019-05-22,44,1107311
+loan_app_000692,67792649695.0,5474828538,SME,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L5,credit_underwriting,2019-09-01,2020-09-01,366,1264696
+loan_app_000693,62972715361.0,5279451638,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-03-04,2019-06-01,89,1878969
+loan_app_000694,68193371256.0,5425319735,SME,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L5,legal_and_valuation,2020-01-02,2024-08-04,1676,898142
+loan_app_000695,61880094840.0,5425319735,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L4,trade_finance_ops,2018-11-03,2022-08-22,1388,898142
+loan_app_000696,64044805208.0,5425319735,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2021-06-08,2022-11-04,514,898142
+loan_app_000697,69963612946.0,5571924521,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L5,credit_ops_bb_sme,2020-09-11,2020-11-01,51,1869394
+loan_app_000698,62962898367.0,5571924521,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L4,credit_ops_retail,2021-03-22,2023-02-14,694,1869394
+loan_app_000699,63296708910.0,5083011794,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2018-12-26,2024-04-15,1937,558707
+loan_app_000700,62905371829.0,5916563528,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L5,legal_and_valuation,2022-01-08,2024-01-13,735,736663
+loan_app_000701,65952706068.0,5717917047,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2019-04-23,2020-02-26,309,1437543
+loan_app_000702,67994183381.0,5717917047,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2021-11-05,2022-02-10,97,1437543
+loan_app_000703,69260702604.0,5717917047,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L5,collections,2021-06-03,2023-02-27,634,1437543
+loan_app_000704,62654964108.0,5420003671,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2020-07-07,2020-09-04,59,969343
+loan_app_000705,61021732952.0,5420003671,SME,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L5,trade_finance_ops,2018-11-22,2019-04-14,143,969343
+loan_app_000706,64591810050.0,5420003671,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2020-04-04,2023-08-17,1230,969343
+loan_app_000707,61551754900.0,5097038802,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L5,credit_ops_bb_sme,2020-03-27,2021-01-29,308,652140
+loan_app_000708,62270571890.0,5097038802,SME,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L5,credit_underwriting,2022-08-07,2022-09-25,49,652140
+loan_app_000709,60468752443.0,5759842967,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L5,credit_underwriting,2018-12-30,2019-02-06,38,660935
+loan_app_000710,68352184376.0,5759842967,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L5,credit_ops_retail,2020-10-01,2020-11-13,43,660935
+loan_app_000711,64864876297.0,5788582140,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2020-03-03,2021-06-06,460,1442566
+loan_app_000712,66108882011.0,5788582140,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L5,credit_underwriting,2018-10-25,2022-01-09,1172,1442566
+loan_app_000713,64958753749.0,5788582140,SME,Pre-Shipment Credit (PCFC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_bb_sme,2020-08-09,2020-12-28,141,1442566
+loan_app_000714,60812367831.0,5613499114,SME,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L4,credit_underwriting,2020-12-05,2024-07-08,1311,1830453
+loan_app_000715,64371552554.0,5613499114,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L5,customer_onboarding,2022-07-18,2023-04-22,278,1830453
+loan_app_000716,68910367790.0,5613499114,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L5,collections,2019-04-11,2021-11-28,962,1830453
+loan_app_000717,62449467218.0,5803573506,SME,Bank Guarantee (BG),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2021-02-24,2024-01-04,1044,1502507
+loan_app_000718,65962092157.0,5343975655,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L5,collections,2019-02-19,2019-04-19,59,399648
+loan_app_000719,64542705133.0,5343975655,SME,Bill Collection Facility (BC),tranche_or_full_limit_setup,Disbursed,L4,legal_and_valuation,2020-09-13,2021-12-31,474,399648
+loan_app_000720,65989039024.0,5319556371,SME,Cash Credit (CC),mortgage_doc_tranche_setup,Disbursed,L5,credit_underwriting,2023-01-06,2024-08-20,592,1562597
+loan_app_000721,60229142268.0,5867766007,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L4,trade_finance_ops,2020-05-15,2024-08-18,1556,401322
+loan_app_000722,60049329485.0,5551488506,SME,Loan Against Securities/MF (LAS),tranche_or_full_limit_setup,Disbursed,L5,collections,2019-10-28,2021-06-19,600,1607827
+loan_app_000723,62232322762.0,5180546906,SME,Letter of Credit (LC),tranche_or_full_limit_setup,Disbursed,L4,credit_ops_retail,2019-03-09,2020-09-01,542,1673385
+loan_app_000724,65924146406.0,5180546906,SME,Export Packing Credit (EPC),tranche_or_full_limit_setup,Disbursed,L5,credit_ops_retail,2020-01-11,2025-02-24,1871,1673385
+loan_app_000725,65019831485.0,5436513476,SME,Bill Discounting,tranche_or_full_limit_setup,Disbursed,L5,legal_and_valuation,2023-02-16,2024-06-13,483,1869394
+loan_app_000726,60504619468.0,5706015702,SME,Lease Rental Discounting (LRD),mortgage_doc_tranche_setup,Disbursed,L4,credit_underwriting,2023-02-14,2023-11-28,287,1451632
+loan_app_000727,,17144741,Retail,Loan Against Property (LAP),disbursement_pre_disbursal_doc,Sanctioned,Branch Credit Committee,credit_ops_retail,2022-07-22,2022-09-08,48,1109970
+loan_app_000728,,188960159,Wealth,Letter of Credit (LC),disbursement_pre_disbursal_doc,Sanctioned,L3,collections,2025-02-09,2025-03-29,48,1264696
+loan_app_000729,,4179403158,MSME,CGTMSE Collateral-Free Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,credit_ops_bb_sme,2025-01-21,2025-04-04,73,708550
+loan_app_000730,,3212767023,Business Banking,Bill Collection Facility (BC),sanction_approval,Sanctioned,L3,credit_underwriting,2022-07-04,2022-08-09,36,529895
+loan_app_000731,,3104097666,Business Banking,Overdraft (OD),document_collection,Logged,,credit_ops_retail,2024-03-02,2024-03-29,27,1696624
+loan_app_000732,,3988631800,Business Banking,Export Packing Credit (EPC),login_upload_analysis,Dropped,,collections,2023-11-23,2024-01-09,47,1853723
+loan_app_000733,,4863429083,MSME,CGTMSE Collateral-Free Loan,query_docs_justification_resolution,Rejected,,credit_underwriting,2024-12-14,2025-02-23,71,1675026
+loan_app_000734,,124595493,Wealth,Bank Guarantee (BG),committee_approval_deferral_signoff,Approved,L4,customer_onboarding,2024-03-03,2024-03-26,23,861437
+loan_app_000735,,12498492,Retail,Education Loan,query_docs_justification_resolution,Under Credit,,customer_onboarding,2023-09-20,2023-09-24,4,1300329
+loan_app_000736,,18940771,Retail,Loan Against Property (LAP),sanction_approval,Sanctioned,L3,credit_underwriting,2025-01-23,2025-04-16,83,1153629
+loan_app_000737,,146647963,Wealth,Bank Guarantee (BG),property_valuation,WIP,,credit_underwriting,2023-10-16,2024-01-03,79,306358
+loan_app_000738,,3489257009,Business Banking,Term Loan (TL),legal_vetting,Sanctioned,L3,credit_ops_bb_sme,2023-01-19,2023-04-07,78,1383480
+loan_app_000739,,3412085622,Business Banking,Export Packing Credit (EPC),credit_evaluation_query,Under Credit,,credit_ops_retail,2022-01-01,2022-03-23,81,1348712
+loan_app_000740,,14705847,Retail,Education Loan,credit_pickup_assignment,Under Credit,,credit_ops_bb_sme,2024-05-03,2024-06-12,40,1290344
+loan_app_000741,,5957271389,SME,Bill Collection Facility (BC),login_upload_analysis,Logged,,credit_underwriting,2024-03-19,2024-04-03,15,1245948
+loan_app_000742,,4621907151,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Dropped,,customer_onboarding,2022-04-22,2022-06-20,59,1290344
+loan_app_000743,,10082590,Retail,Loan Against Property (LAP),query_docs_justification_resolution,Under Credit,,trade_finance_ops,2025-02-13,2025-05-06,82,352537
+loan_app_000744,,3741225575,Business Banking,Export Packing Credit (EPC),query_docs_justification_resolution,Under Credit,,legal_and_valuation,2022-07-13,2022-08-19,37,1218703
+loan_app_000745,,13971992,Retail,Education Loan,sanction_approval,Approved,L3,credit_underwriting,2023-07-04,2023-09-12,70,1004447
+loan_app_000746,,14187247,Retail,Home Loan (HL),query_docs_justification_resolution,Under Credit,,credit_ops_retail,2022-01-28,2022-02-27,30,413363
+loan_app_000747,,4821873853,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Cancelled,,trade_finance_ops,2025-02-17,2025-05-02,74,1655633
+loan_app_000748,,12237487,Retail,Education Loan,post_pd_query,Rejected,,credit_ops_retail,2024-04-04,2024-04-15,11,1655633
+loan_app_000749,,11718977,Retail,Loan Against Property (LAP),credit_pickup_assignment,Under Credit,,legal_and_valuation,2023-11-06,2023-12-20,44,372254
+loan_app_000750,,11294142,Retail,Home Loan (HL),credit_evaluation_query,Dropped,,trade_finance_ops,2023-06-09,2023-08-28,80,802236
+loan_app_000751,,13240484,Retail,Home Loan (HL),credit_pickup_assignment,Dropped,,customer_onboarding,2024-09-29,2024-10-05,6,316253
+loan_app_000752,,13106220,Retail,Education Loan,document_collection,Logged,,credit_ops_retail,2022-03-06,2022-04-06,31,1502507
+loan_app_000753,,3830728520,Business Banking,Letter of Credit (LC),post_pd_query,Rejected,,credit_underwriting,2023-05-30,2023-06-21,22,838618
+loan_app_000754,,11507735,Retail,Home Loan (HL),login_upload_analysis,Logged,,credit_underwriting,2024-05-08,2024-07-30,83,1536393
+loan_app_000755,,18156117,Retail,Education Loan,legal_vetting,Sanctioned,L3,collections,2024-03-12,2024-05-07,56,1383480
+loan_app_000756,,4919865650,MSME,CGTMSE Collateral-Free Loan,document_collection,Cancelled,,trade_finance_ops,2025-01-29,2025-04-29,90,334788
+loan_app_000757,,4697125866,MSME,CGTMSE Collateral-Free Loan,credit_approval_on_query,Rejected,,customer_onboarding,2025-02-09,2025-03-07,26,1851594
+loan_app_000758,,13556202,Retail,Education Loan,credit_evaluation_query,Under Credit,,collections,2023-06-17,2023-08-20,64,1338351
+loan_app_000759,,153495213,Wealth,Bank Guarantee (BG),credit_visit_customer,WIP,,legal_and_valuation,2022-06-14,2022-06-21,7,1031024
+loan_app_000760,,15385366,Retail,Home Loan (HL),query_docs_justification_resolution,Under Credit,,trade_finance_ops,2022-07-30,2022-08-03,4,545739
+loan_app_000761,,11077970,Retail,Home Loan (HL),credit_visit_customer,WIP,,credit_underwriting,2024-08-17,2024-09-26,40,1885348
+loan_app_000762,,19813379,Retail,Home Loan (HL),disbursement_pre_disbursal_doc,Sanctioned,L3,credit_ops_bb_sme,2022-07-28,2022-08-19,22,694192
+loan_app_000763,,16036484,Retail,Home Loan (HL),credit_evaluation_query,Under Credit,,credit_ops_bb_sme,2022-06-08,2022-07-22,44,1869394
+loan_app_000764,,19382850,Retail,Home Loan (HL),disbursement_pre_disbursal_doc,Sanctioned,L3,legal_and_valuation,2023-03-08,2023-05-20,73,1655633
+loan_app_000765,,10002506,Retail,Education Loan,sanction_approval,Approved,L3,legal_and_valuation,2022-09-14,2022-10-08,24,1485829
+loan_app_000766,,4290061545,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,WIP,,trade_finance_ops,2022-08-23,2022-11-16,85,1335205
+loan_app_000767,,13933891,Retail,Loan Against Property (LAP),login_upload_analysis,Dropped,,credit_underwriting,2024-09-11,2024-10-21,40,1853723
+loan_app_000768,,5180546906,SME,Bank Guarantee (BG),disbursement_pre_disbursal_doc,Sanctioned,L4,credit_underwriting,2023-05-23,2023-05-29,6,1673385
+loan_app_000769,,16812974,Retail,Education Loan,credit_evaluation_query,Dropped,,credit_ops_retail,2023-02-24,2023-04-07,42,694192
+loan_app_000770,,10715487,Retail,Home Loan (HL),credit_pickup_assignment,Cancelled,,credit_underwriting,2025-01-15,2025-04-15,90,919258
+loan_app_000771,,17999403,Retail,Education Loan,committee_approval_deferral_signoff,Approved,L3,customer_onboarding,2023-09-15,2023-10-15,30,382931
+loan_app_000772,,16651031,Retail,Education Loan,credit_pickup_assignment,Cancelled,,credit_ops_bb_sme,2023-12-11,2024-01-25,45,591830
+loan_app_000773,,15876422,Retail,Education Loan,credit_visit_customer,WIP,,credit_underwriting,2023-08-07,2023-08-13,6,334788
+loan_app_000774,,17794103,Retail,Education Loan,document_collection,Cancelled,,trade_finance_ops,2023-08-06,2023-10-09,64,1090864
+loan_app_000775,,4144593617,MSME,CGTMSE Collateral-Free Loan,sanction_signoff_customer,Sanctioned,L3,credit_ops_bb_sme,2024-06-24,2024-09-13,81,910498
+loan_app_000776,,17600882,Retail,Loan Against Property (LAP),login_upload_analysis,Cancelled,,credit_underwriting,2023-12-28,2024-01-25,28,1952323
+loan_app_000777,,3596826895,Business Banking,Cash Credit (CC),query_docs_justification_resolution,Rejected,,customer_onboarding,2023-04-26,2023-05-06,10,1988006
+loan_app_000778,,4732932869,MSME,CGTMSE Collateral-Free Loan,credit_approval_on_query,Rejected,,credit_ops_retail,2024-12-24,2025-01-10,17,1107311
+loan_app_000779,,4066073692,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,WIP,,trade_finance_ops,2024-03-15,2024-05-04,50,1361690
+loan_app_000780,,16197122,Retail,Loan Against Property (LAP),credit_approval_on_query,WIP,,collections,2024-07-27,2024-09-09,44,591830
+loan_app_000781,,13558597,Retail,Loan Against Property (LAP),login_upload_analysis,Logged,,credit_ops_bb_sme,2022-07-17,2022-08-08,22,484720
+loan_app_000782,,18161164,Retail,Home Loan (HL),sanction_approval,Sanctioned,L3,legal_and_valuation,2023-04-09,2023-06-19,71,300752
+loan_app_000783,,3915552249,Business Banking,Bill Discounting,credit_approval_on_query,Rejected,,trade_finance_ops,2023-07-25,2023-10-11,78,1443635
+loan_app_000784,,12295712,Retail,Loan Against Property (LAP),credit_pickup_assignment,Cancelled,,trade_finance_ops,2022-11-04,2022-11-25,21,526149
+loan_app_000785,,16773273,Retail,Education Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,credit_ops_retail,2024-02-07,2024-04-18,71,1597872
+loan_app_000786,,12027187,Retail,Loan Against Property (LAP),legal_vetting,Sanctioned,L3,customer_onboarding,2023-11-16,2023-12-18,32,1526124
+loan_app_000787,,4008396932,MSME,CGTMSE Collateral-Free Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,credit_underwriting,2023-01-08,2023-03-06,57,1485829
+loan_app_000788,,4724271535,MSME,CGTMSE Collateral-Free Loan,credit_pickup_assignment,Dropped,,credit_ops_retail,2022-11-18,2023-01-19,62,1011884
+loan_app_000789,,4068451854,MSME,CGTMSE Collateral-Free Loan,post_pd_query,Rejected,,trade_finance_ops,2024-03-30,2024-06-11,73,656474
+loan_app_000790,,11013946,Retail,Education Loan,document_collection,Cancelled,,credit_underwriting,2023-06-13,2023-07-23,40,1085236
+loan_app_000791,,148024788,Wealth,Bank Guarantee (BG),credit_pickup_assignment,Dropped,,trade_finance_ops,2022-06-17,2022-07-05,18,1655633
+loan_app_000792,,18851776,Retail,Home Loan (HL),credit_approval_on_query,Rejected,,credit_underwriting,2022-12-05,2023-01-09,35,1869394
+loan_app_000793,,3885010139,Business Banking,Bill Discounting,sanction_approval,Sanctioned,L3,credit_ops_bb_sme,2024-10-01,2024-12-15,75,1442566
+loan_app_000794,,3691029794,Business Banking,Term Loan (TL),legal_vetting,Sanctioned,L3,credit_underwriting,2024-04-20,2024-05-07,17,1351882
+loan_app_000795,,13014036,Retail,Education Loan,sanction_approval,Sanctioned,L3,credit_ops_bb_sme,2023-09-09,2023-10-21,42,1782562
+loan_app_000796,,18904025,Retail,Home Loan (HL),sanction_approval,Approved,L3,credit_ops_retail,2023-09-21,2023-09-27,6,1536393
+loan_app_000797,,15929402,Retail,Home Loan (HL),credit_approval_on_query,Rejected,,collections,2022-06-03,2022-07-04,31,526149
+loan_app_000798,,4280070873,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Dropped,,credit_ops_bb_sme,2024-11-12,2025-01-28,77,1378733
+loan_app_000799,,11060268,Retail,Education Loan,credit_evaluation_query,Under Credit,,credit_ops_bb_sme,2023-08-08,2023-09-30,53,708550
+loan_app_000800,,19675769,Retail,Home Loan (HL),property_valuation,WIP,,credit_ops_retail,2024-03-27,2024-04-19,23,1337835
+loan_app_000801,,12498492,Retail,Loan Against Property (LAP),login_upload_analysis,Cancelled,,customer_onboarding,2023-05-12,2023-07-23,72,1300329
+loan_app_000802,,116306927,Wealth,Loan Against Securities/MF (LAS),sanction_approval,Approved,L3,credit_ops_retail,2022-06-17,2022-09-11,86,826972
+loan_app_000803,,4101715214,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Dropped,,trade_finance_ops,2023-09-12,2023-10-14,32,1351882
+loan_app_000804,,12278772,Retail,Loan Against Property (LAP),sanction_approval,Approved,L3,credit_ops_bb_sme,2022-08-06,2022-09-11,36,1866366
+loan_app_000805,,127919248,Wealth,Letter of Credit (LC),credit_evaluation_query,WIP,,customer_onboarding,2023-06-21,2023-07-07,16,521939
+loan_app_000806,,14916980,Retail,Education Loan,committee_approval_deferral_signoff,Approved,Branch Credit Committee,credit_ops_retail,2023-12-10,2024-02-29,81,545739
+loan_app_000807,,5538742448,SME,Bill Collection Facility (BC),sanction_approval,Approved,L4,trade_finance_ops,2024-02-05,2024-04-07,62,352537
+loan_app_000808,,4788171995,MSME,CGTMSE Collateral-Free Loan,legal_vetting,Sanctioned,L3,credit_underwriting,2023-03-06,2023-05-14,69,1049053
+loan_app_000809,,14437479,Retail,Loan Against Property (LAP),query_docs_justification_resolution,Rejected,,credit_ops_retail,2023-10-10,2023-10-15,5,1667013
+loan_app_000810,,3687350628,Business Banking,Term Loan (TL),document_collection,Cancelled,,customer_onboarding,2024-01-28,2024-03-07,39,826972
+loan_app_000811,,19765942,Retail,Education Loan,login_upload_analysis,Dropped,,trade_finance_ops,2023-01-02,2023-01-26,24,1675026
+loan_app_000812,,3156271894,Business Banking,Bill Collection Facility (BC),query_docs_justification_resolution,Rejected,,customer_onboarding,2024-09-23,2024-12-02,70,1191357
+loan_app_000813,,12594373,Retail,Loan Against Property (LAP),sanction_signoff_customer,Sanctioned,L3,credit_underwriting,2022-01-24,2022-01-29,5,1090864
+loan_app_000814,,17357364,Retail,Education Loan,login_upload_analysis,Cancelled,,collections,2024-02-22,2024-04-21,59,861437
+loan_app_000815,,12386837,Retail,Loan Against Property (LAP),credit_pickup_assignment,Cancelled,,credit_ops_retail,2023-11-06,2024-01-10,65,1361690
+loan_app_000816,,137866783,Wealth,Loan Against Securities/MF (LAS),sanction_approval,Sanctioned,L4,credit_ops_bb_sme,2024-01-30,2024-04-11,72,1808762
+loan_app_000817,,3340838296,Business Banking,Term Loan (TL),disbursement_pre_disbursal_doc,Sanctioned,L3,customer_onboarding,2023-06-26,2023-08-21,56,354615
+loan_app_000818,,3830728520,Business Banking,Bank Guarantee (BG),query_docs_justification_resolution,Rejected,,credit_ops_retail,2022-08-29,2022-10-29,61,838618
+loan_app_000819,,3078186312,Business Banking,Overdraft (OD),document_collection,Cancelled,,collections,2022-06-17,2022-07-28,41,533721
+loan_app_000820,,155508788,Wealth,Loan Against Securities/MF (LAS),login_upload_analysis,Cancelled,,customer_onboarding,2024-10-14,2024-11-08,25,1264696
+loan_app_000821,,19796376,Retail,Education Loan,query_docs_justification_resolution,Under Credit,,credit_ops_bb_sme,2024-06-05,2024-07-03,28,1739023
+loan_app_000822,,4521635173,MSME,CGTMSE Collateral-Free Loan,credit_pickup_assignment,Under Credit,,trade_finance_ops,2024-04-27,2024-07-07,71,910498
+loan_app_000823,,10180083,Retail,Home Loan (HL),credit_visit_customer,WIP,,collections,2023-05-24,2023-07-19,56,410148
+loan_app_000824,,120212005,Wealth,Loan Against Securities/MF (LAS),credit_evaluation_query,Dropped,,credit_ops_bb_sme,2023-04-12,2023-06-11,60,1437543
+loan_app_000825,,15295162,Retail,Loan Against Property (LAP),document_collection,Logged,,customer_onboarding,2022-08-09,2022-10-28,80,1830453
+loan_app_000826,,17794103,Retail,Education Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,credit_ops_bb_sme,2022-12-30,2023-01-28,29,1090864
+loan_app_000827,,11507735,Retail,Home Loan (HL),committee_approval_deferral_signoff,Approved,L3,trade_finance_ops,2024-06-02,2024-08-04,63,1536393
+loan_app_000828,,5788582140,SME,Cash Credit (CC),login_upload_analysis,Cancelled,,collections,2023-06-03,2023-06-11,8,1442566
+loan_app_000829,,5237548830,SME,Lease Rental Discounting (LRD),credit_approval_on_query,Rejected,,credit_underwriting,2022-11-21,2022-12-30,39,355823
+loan_app_000830,,4443176413,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Dropped,,credit_underwriting,2023-11-12,2023-12-03,21,413363
+loan_app_000831,,14368262,Retail,Home Loan (HL),query_docs_justification_resolution,WIP,,legal_and_valuation,2023-12-23,2024-01-24,32,461737
+loan_app_000832,,13901459,Retail,Home Loan (HL),credit_evaluation_query,Dropped,,collections,2024-08-06,2024-09-16,41,1108091
+loan_app_000833,,4762099599,MSME,CGTMSE Collateral-Free Loan,credit_pickup_assignment,Under Credit,,credit_underwriting,2022-07-15,2022-08-06,22,1382121
+loan_app_000834,,3915552249,Business Banking,Bill Collection Facility (BC),credit_pickup_assignment,Under Credit,,credit_underwriting,2022-02-18,2022-04-11,52,1443635
+loan_app_000835,,11047756,Retail,Home Loan (HL),legal_vetting,Sanctioned,L3,credit_ops_retail,2024-03-14,2024-04-18,35,720025
+loan_app_000836,,3128246440,Business Banking,Bill Discounting,credit_pickup_assignment,Cancelled,,legal_and_valuation,2022-07-13,2022-09-30,79,606494
+loan_app_000837,,3165232335,Business Banking,Overdraft (OD),credit_approval_on_query,WIP,,credit_underwriting,2023-08-27,2023-10-08,42,334788
+loan_app_000838,,3346759426,Business Banking,Export Packing Credit (EPC),query_docs_justification_resolution,WIP,,collections,2024-02-02,2024-04-13,71,826972
+loan_app_000839,,12596964,Retail,Home Loan (HL),query_docs_justification_resolution,Under Credit,,collections,2023-02-12,2023-02-22,10,383767
+loan_app_000840,,19784848,Retail,Education Loan,legal_vetting,Sanctioned,L3,credit_ops_retail,2023-07-03,2023-08-15,43,598036
+loan_app_000841,,13014036,Retail,Education Loan,query_docs_justification_resolution,Under Credit,,customer_onboarding,2023-01-11,2023-03-30,78,1782562
+loan_app_000842,,4958196708,MSME,CGTMSE Collateral-Free Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,trade_finance_ops,2023-11-17,2024-01-31,75,1503742
+loan_app_000843,,3899866479,Business Banking,Bill Discounting,credit_evaluation_query,Under Credit,,credit_ops_bb_sme,2023-08-08,2023-09-28,51,1128403
+loan_app_000844,,13933891,Retail,Home Loan (HL),sanction_signoff_customer,Sanctioned,L3,customer_onboarding,2022-06-06,2022-08-14,69,1853723
+loan_app_000845,,4697125866,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,Under Credit,,collections,2022-06-30,2022-07-16,16,1851594
+loan_app_000846,,4440543038,MSME,CGTMSE Collateral-Free Loan,legal_vetting,Sanctioned,L3,legal_and_valuation,2022-03-12,2022-04-21,40,545739
+loan_app_000847,,5551488506,SME,Letter of Credit (LC),login_upload_analysis,Logged,,collections,2022-02-27,2022-03-26,27,1607827
+loan_app_000848,,11507735,Retail,Education Loan,sanction_signoff_customer,Sanctioned,L3,trade_finance_ops,2022-05-07,2022-07-04,58,1536393
+loan_app_000849,,12027187,Retail,Loan Against Property (LAP),document_collection,Cancelled,,credit_underwriting,2022-06-10,2022-08-28,79,1526124
+loan_app_000850,,13926410,Retail,Education Loan,credit_evaluation_query,WIP,,credit_ops_bb_sme,2023-12-20,2024-03-05,76,1264696
+loan_app_000851,,16870552,Retail,Home Loan (HL),credit_pickup_assignment,Under Credit,,credit_underwriting,2023-12-02,2024-02-13,73,360505
+loan_app_000852,,144724750,Wealth,Letter of Credit (LC),document_collection,Logged,,credit_ops_retail,2022-02-05,2022-04-07,61,1337835
+loan_app_000853,,10900761,Retail,Education Loan,sanction_approval,Sanctioned,L3,trade_finance_ops,2025-02-12,2025-04-30,77,1337835
+loan_app_000854,,16063236,Retail,Education Loan,credit_pickup_assignment,Under Credit,,credit_underwriting,2023-10-04,2023-10-18,14,1361690
+loan_app_000855,,5097574138,SME,Bill Collection Facility (BC),sanction_approval,Approved,L4,collections,2022-03-31,2022-06-05,66,1696624
+loan_app_000856,,4476299598,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,Under Credit,,customer_onboarding,2022-08-11,2022-09-17,37,1351334
+loan_app_000857,,3799478435,Business Banking,Bank Guarantee (BG),sanction_approval,Approved,L3,trade_finance_ops,2024-11-04,2025-02-01,89,1988006
+loan_app_000858,,4778682837,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,WIP,,credit_ops_bb_sme,2022-06-08,2022-08-01,54,652140
+loan_app_000859,,11473214,Retail,Home Loan (HL),credit_evaluation_query,Under Credit,,trade_finance_ops,2022-01-31,2022-04-30,89,1437543
+loan_app_000860,,11950370,Retail,Home Loan (HL),credit_evaluation_query,Dropped,,trade_finance_ops,2022-10-11,2022-11-19,39,1526124
+loan_app_000861,,10106360,Retail,Education Loan,credit_approval_on_query,WIP,,legal_and_valuation,2023-11-23,2023-12-02,9,1607005
+loan_app_000862,,3799478435,Business Banking,Term Loan (TL),committee_approval_deferral_signoff,Approved,L3,collections,2022-04-17,2022-05-22,35,1988006
+loan_app_000863,,4234614038,MSME,CGTMSE Collateral-Free Loan,sanction_approval,Approved,L3,trade_finance_ops,2023-01-15,2023-01-20,5,1090864
+loan_app_000864,,14113306,Retail,Home Loan (HL),credit_approval_on_query,Rejected,,credit_underwriting,2025-03-12,2025-06-06,86,838618
+loan_app_000865,,3554972503,Business Banking,Overdraft (OD),login_upload_analysis,Logged,,collections,2022-03-21,2022-06-16,87,591830
+loan_app_000866,,153675284,Wealth,Bank Guarantee (BG),credit_pickup_assignment,Under Credit,,credit_underwriting,2024-08-29,2024-09-13,15,1086296
+loan_app_000867,,17652482,Retail,Loan Against Property (LAP),login_upload_analysis,Cancelled,,credit_underwriting,2022-10-15,2022-11-22,38,1853723
+loan_app_000868,,13471334,Retail,Loan Against Property (LAP),query_docs_justification_resolution,Under Credit,,customer_onboarding,2022-04-05,2022-04-26,21,507529
+loan_app_000869,,137866783,Wealth,Bank Guarantee (BG),post_pd_query,Rejected,,collections,2023-03-04,2023-04-27,54,1808762
+loan_app_000870,,4317136382,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,Under Credit,,trade_finance_ops,2023-01-27,2023-02-28,32,1300329
+loan_app_000871,,10281174,Retail,Education Loan,document_collection,Logged,,credit_ops_retail,2024-06-03,2024-08-05,63,1485829
+loan_app_000872,,16468871,Retail,Education Loan,sanction_signoff_customer,Sanctioned,L3,credit_ops_retail,2024-12-02,2025-01-04,33,1782562
+loan_app_000873,,5751761173,SME,Letter of Credit (LC),query_docs_justification_resolution,Rejected,,credit_ops_retail,2024-07-05,2024-08-03,29,1108091
+loan_app_000874,,11650976,Retail,Home Loan (HL),credit_evaluation_query,Dropped,,customer_onboarding,2024-06-02,2024-07-14,42,660935
+loan_app_000875,,4756009935,MSME,CGTMSE Collateral-Free Loan,sanction_signoff_customer,Sanctioned,L3,credit_underwriting,2023-06-12,2023-06-17,5,558588
+loan_app_000876,,18344124,Retail,Home Loan (HL),document_collection,Cancelled,,credit_underwriting,2024-02-23,2024-02-29,6,1067166
+loan_app_000877,,14380081,Retail,Home Loan (HL),document_collection,Cancelled,,credit_underwriting,2023-08-16,2023-10-21,66,1460833
+loan_app_000878,,5867766007,SME,Bank Guarantee (BG),sanction_approval,Sanctioned,L4,customer_onboarding,2022-04-19,2022-05-01,12,401322
+loan_app_000879,,14864073,Retail,Education Loan,post_pd_query,Rejected,,trade_finance_ops,2022-05-22,2022-08-05,75,1536393
+loan_app_000880,,3567899823,Business Banking,Overdraft (OD),credit_evaluation_query,Dropped,,credit_ops_bb_sme,2025-01-31,2025-03-03,31,1391954
+loan_app_000881,,10778952,Retail,Loan Against Property (LAP),login_upload_analysis,Dropped,,trade_finance_ops,2022-06-11,2022-08-17,67,334788
+loan_app_000882,,146243905,Wealth,Bank Guarantee (BG),credit_pickup_assignment,Cancelled,,legal_and_valuation,2023-09-25,2023-11-20,56,1739023
+loan_app_000883,,5486477556,SME,Lease Rental Discounting (LRD),credit_pickup_assignment,Cancelled,,trade_finance_ops,2024-10-24,2024-12-08,45,383767
+loan_app_000884,,198792238,Wealth,Bank Guarantee (BG),post_pd_query,Rejected,,collections,2022-10-25,2022-11-17,23,411818
+loan_app_000885,,16667210,Retail,Loan Against Property (LAP),document_collection,Logged,,credit_ops_retail,2025-01-14,2025-04-05,81,1782562
+loan_app_000886,,17560544,Retail,Education Loan,credit_approval_on_query,WIP,,legal_and_valuation,2023-09-01,2023-09-19,18,969343
+loan_app_000887,,3849263579,Business Banking,Export Packing Credit (EPC),credit_evaluation_query,WIP,,collections,2023-06-09,2023-08-11,63,1808469
+loan_app_000888,,14502046,Retail,Loan Against Property (LAP),credit_evaluation_query,WIP,,customer_onboarding,2023-05-13,2023-07-17,65,316253
+loan_app_000889,,5689898956,SME,Export Packing Credit (EPC),login_upload_analysis,Dropped,,credit_ops_retail,2024-11-23,2025-01-15,53,434187
+loan_app_000890,,11060268,Retail,Education Loan,credit_pickup_assignment,Cancelled,,trade_finance_ops,2022-12-16,2022-12-19,3,708550
+loan_app_000891,,13240484,Retail,Loan Against Property (LAP),login_upload_analysis,Dropped,,legal_and_valuation,2022-09-06,2022-11-18,73,316253
+loan_app_000892,,3800146058,Business Banking,Cash Credit (CC),sanction_signoff_customer,Sanctioned,L3,legal_and_valuation,2023-04-22,2023-06-03,42,1361690
+loan_app_000893,,5180546906,SME,Export Packing Credit (EPC),login_upload_analysis,Dropped,,credit_ops_retail,2022-12-30,2023-01-03,4,1673385
+loan_app_000894,,3554665435,Business Banking,Bill Discounting,credit_pickup_assignment,Under Credit,,legal_and_valuation,2023-11-27,2024-02-23,88,360505
+loan_app_000895,,15881186,Retail,Home Loan (HL),credit_approval_on_query,WIP,,credit_ops_retail,2022-05-29,2022-08-13,76,360505
+loan_app_000896,,17879430,Retail,Education Loan,credit_approval_on_query,WIP,,credit_ops_bb_sme,2024-07-18,2024-08-29,42,1485829
+loan_app_000897,,3784538002,Business Banking,Bill Discounting,credit_visit_customer,WIP,,customer_onboarding,2022-05-09,2022-07-31,83,1085236
+loan_app_000898,,11784761,Retail,Home Loan (HL),credit_evaluation_query,WIP,,credit_ops_retail,2024-05-02,2024-05-28,26,1654244
+loan_app_000899,,3881471095,Business Banking,Export Packing Credit (EPC),sanction_approval,Sanctioned,L3,credit_underwriting,2023-10-01,2023-11-16,46,598036
+loan_app_000900,,16960745,Retail,Loan Against Property (LAP),sanction_signoff_customer,Sanctioned,L3,credit_underwriting,2024-09-07,2024-09-26,19,1808762
+loan_app_000901,,3354056381,Business Banking,Export Packing Credit (EPC),disbursement_pre_disbursal_doc,Sanctioned,L3,trade_finance_ops,2023-10-20,2023-12-07,48,1162863
+loan_app_000902,,3554665435,Business Banking,Term Loan (TL),login_upload_analysis,Logged,,collections,2024-04-13,2024-05-07,24,360505
+loan_app_000903,,116623066,Wealth,Letter of Credit (LC),disbursement_pre_disbursal_doc,Sanctioned,L4,trade_finance_ops,2022-04-20,2022-05-28,38,1153629
+loan_app_000904,,18386242,Retail,Loan Against Property (LAP),credit_visit_customer,WIP,,customer_onboarding,2022-08-06,2022-09-03,28,1775440
+loan_app_000905,,3585429779,Business Banking,Bill Discounting,credit_pickup_assignment,Under Credit,,credit_underwriting,2022-03-14,2022-05-14,61,1300329
+loan_app_000906,,11593210,Retail,Home Loan (HL),query_docs_justification_resolution,WIP,,credit_ops_retail,2023-08-15,2023-11-01,78,364830
+loan_app_000907,,147113086,Wealth,Loan Against Securities/MF (LAS),disbursement_pre_disbursal_doc,Sanctioned,L3,credit_ops_bb_sme,2023-02-10,2023-04-26,75,1731398
+loan_app_000908,,3623706856,Business Banking,Pre-Shipment Credit (PCFC),credit_pickup_assignment,Under Credit,,credit_ops_bb_sme,2023-01-12,2023-02-20,39,708550
+loan_app_000909,,14305100,Retail,Education Loan,query_docs_justification_resolution,Rejected,,collections,2023-10-12,2023-12-20,69,1442566
+loan_app_000910,,174976405,Wealth,Bank Guarantee (BG),document_collection,Logged,,collections,2023-08-09,2023-10-12,64,350600
+loan_app_000911,,3645851220,Business Banking,Bill Collection Facility (BC),credit_evaluation_query,Dropped,,trade_finance_ops,2022-08-26,2022-09-07,12,1056915
+loan_app_000912,,13408290,Retail,Home Loan (HL),credit_pickup_assignment,Under Credit,,legal_and_valuation,2024-12-07,2025-02-08,63,1651814
+loan_app_000913,,4306722084,MSME,CGTMSE Collateral-Free Loan,query_docs_justification_resolution,Under Credit,,customer_onboarding,2024-05-25,2024-07-27,63,355823
+loan_app_000914,,11629198,Retail,Education Loan,credit_evaluation_query,Under Credit,,trade_finance_ops,2023-03-20,2023-06-12,84,1731398
+loan_app_000915,,3156271894,Business Banking,Pre-Shipment Credit (PCFC),legal_vetting,Sanctioned,L3,legal_and_valuation,2023-03-06,2023-05-21,76,1191357
+loan_app_000916,,14382168,Retail,Loan Against Property (LAP),legal_vetting,Sanctioned,L3,credit_ops_bb_sme,2022-10-25,2022-11-05,11,1448637
+loan_app_000917,,15518628,Retail,Home Loan (HL),credit_pickup_assignment,Under Credit,,trade_finance_ops,2024-06-06,2024-08-17,72,1739023
+loan_app_000918,,18386242,Retail,Education Loan,sanction_signoff_customer,Sanctioned,L3,trade_finance_ops,2024-10-18,2024-12-26,69,1775440
+loan_app_000919,,11122591,Retail,Home Loan (HL),query_docs_justification_resolution,WIP,,credit_ops_retail,2022-04-14,2022-07-12,89,1885348
+loan_app_000920,,4605919292,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,Under Credit,,credit_underwriting,2024-08-10,2024-08-28,18,343419
+loan_app_000921,,17337913,Retail,Education Loan,sanction_approval,Approved,L3,legal_and_valuation,2022-11-13,2022-12-31,48,1348712
+loan_app_000922,,3104097666,Business Banking,Bank Guarantee (BG),post_pd_query,Rejected,,credit_underwriting,2024-11-01,2024-12-09,38,1696624
+loan_app_000923,,4373639715,MSME,CGTMSE Collateral-Free Loan,document_collection,Cancelled,,collections,2022-06-04,2022-07-13,39,1562597
+loan_app_000924,,4306722084,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Logged,,credit_ops_bb_sme,2022-07-10,2022-08-09,30,355823
+loan_app_000925,,11122591,Retail,Loan Against Property (LAP),disbursement_pre_disbursal_doc,Sanctioned,L3,customer_onboarding,2023-12-29,2024-03-11,73,1885348
+loan_app_000926,,3343237435,Business Banking,Cash Credit (CC),credit_visit_customer,WIP,,legal_and_valuation,2022-06-15,2022-09-07,84,1655633
+loan_app_000927,,3090646529,Business Banking,Bank Guarantee (BG),credit_pickup_assignment,Under Credit,,credit_underwriting,2023-02-05,2023-03-21,44,1348712
+loan_app_000928,,14398719,Retail,Loan Against Property (LAP),sanction_signoff_customer,Sanctioned,L3,credit_underwriting,2024-10-26,2024-11-02,7,1162863
+loan_app_000929,,19111163,Retail,Home Loan (HL),document_collection,Logged,,credit_ops_bb_sme,2025-02-21,2025-05-06,74,1853723
+loan_app_000930,,10810745,Retail,Education Loan,query_docs_justification_resolution,WIP,,credit_ops_bb_sme,2022-10-27,2022-11-15,19,1667013
+loan_app_000931,,16131637,Retail,Home Loan (HL),credit_evaluation_query,Dropped,,collections,2022-08-03,2022-09-13,41,1878969
+loan_app_000932,,11671113,Retail,Education Loan,document_collection,Logged,,credit_underwriting,2024-10-11,2024-11-07,27,792149
+loan_app_000933,,5538742448,SME,Cash Credit (CC),legal_vetting,Sanctioned,L4,collections,2023-12-23,2024-01-26,34,352537
+loan_app_000934,,18987207,Retail,Loan Against Property (LAP),post_pd_query,Rejected,,credit_underwriting,2024-10-26,2024-11-14,19,1694574
+loan_app_000935,,18312781,Retail,Loan Against Property (LAP),sanction_approval,Approved,L3,credit_ops_bb_sme,2022-10-16,2022-12-03,48,1267458
+loan_app_000936,,18063556,Retail,Education Loan,credit_approval_on_query,Rejected,,credit_underwriting,2023-08-28,2023-09-04,7,1313866
+loan_app_000937,,4892159985,MSME,CGTMSE Collateral-Free Loan,query_docs_justification_resolution,Under Credit,,trade_finance_ops,2024-04-12,2024-06-13,62,350600
+loan_app_000938,,167801513,Wealth,Letter of Credit (LC),sanction_signoff_customer,Sanctioned,L3,trade_finance_ops,2024-02-11,2024-04-27,76,766991
+loan_app_000939,,4859752298,MSME,CGTMSE Collateral-Free Loan,query_docs_justification_resolution,Rejected,,credit_ops_bb_sme,2024-12-18,2024-12-21,3,1338351
+loan_app_000940,,4300359044,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,Dropped,,credit_underwriting,2022-03-14,2022-04-03,20,1002032
+loan_app_000941,,4006578118,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Logged,,customer_onboarding,2022-02-19,2022-03-23,32,1477984
+loan_app_000942,,16258477,Retail,Loan Against Property (LAP),credit_evaluation_query,Dropped,,credit_underwriting,2024-12-24,2025-03-14,80,594869
+loan_app_000943,,16651031,Retail,Loan Against Property (LAP),property_valuation,WIP,,trade_finance_ops,2023-06-10,2023-09-05,87,591830
+loan_app_000944,,121451914,Wealth,Letter of Credit (LC),sanction_approval,Approved,L3,customer_onboarding,2024-08-29,2024-09-26,28,394979
+loan_app_000945,,12445091,Retail,Home Loan (HL),credit_pickup_assignment,Under Credit,,collections,2022-03-27,2022-05-22,56,1067326
+loan_app_000946,,14540463,Retail,Home Loan (HL),credit_visit_customer,WIP,,credit_ops_retail,2022-05-02,2022-07-20,79,802236
+loan_app_000947,,3583789657,Business Banking,Bill Collection Facility (BC),login_upload_analysis,Logged,,credit_underwriting,2025-01-16,2025-02-08,23,334788
+loan_app_000948,,3976938234,Business Banking,Bank Guarantee (BG),post_pd_query,Rejected,,collections,2025-03-02,2025-03-07,5,1218703
+loan_app_000949,,151721756,Wealth,Letter of Credit (LC),document_collection,Cancelled,,customer_onboarding,2024-09-05,2024-11-13,69,493758
+loan_app_000950,,122505996,Wealth,Letter of Credit (LC),disbursement_pre_disbursal_doc,Sanctioned,L3,legal_and_valuation,2024-05-11,2024-07-03,53,556712
+loan_app_000951,,10453520,Retail,Loan Against Property (LAP),login_upload_analysis,Logged,,trade_finance_ops,2022-06-15,2022-08-17,63,1597872
+loan_app_000952,,11549950,Retail,Education Loan,login_upload_analysis,Logged,,credit_underwriting,2022-09-26,2022-10-09,13,1597872
+loan_app_000953,,12363346,Retail,Education Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,legal_and_valuation,2023-07-15,2023-08-11,27,1875769
+loan_app_000954,,4234614038,MSME,CGTMSE Collateral-Free Loan,legal_vetting,Sanctioned,L3,customer_onboarding,2022-11-30,2022-12-30,30,1090864
+loan_app_000955,,5971184963,SME,Cash Credit (CC),sanction_approval,Approved,L4,credit_ops_bb_sme,2022-05-24,2022-06-23,30,1728057
+loan_app_000956,,11257487,Retail,Loan Against Property (LAP),query_docs_justification_resolution,WIP,,customer_onboarding,2024-10-26,2025-01-24,90,1673385
+loan_app_000957,,3679512810,Business Banking,Cash Credit (CC),credit_evaluation_query,WIP,,credit_ops_bb_sme,2025-01-06,2025-01-10,4,1477250
+loan_app_000958,,3987855603,Business Banking,Bank Guarantee (BG),login_upload_analysis,Logged,,credit_ops_bb_sme,2022-04-10,2022-04-18,8,1348712
+loan_app_000959,,16796140,Retail,Home Loan (HL),credit_evaluation_query,Under Credit,,legal_and_valuation,2023-05-11,2023-08-02,83,413363
+loan_app_000960,,18788988,Retail,Home Loan (HL),sanction_approval,Sanctioned,L3,credit_underwriting,2024-08-27,2024-11-10,75,1885348
+loan_app_000961,,17191834,Retail,Home Loan (HL),login_upload_analysis,Logged,,credit_ops_retail,2025-03-08,2025-05-27,80,493758
+loan_app_000962,,12729518,Retail,Loan Against Property (LAP),query_docs_justification_resolution,WIP,,credit_ops_bb_sme,2023-04-15,2023-05-12,27,1503742
+loan_app_000963,,13773425,Retail,Home Loan (HL),credit_pickup_assignment,Cancelled,,customer_onboarding,2022-05-15,2022-05-30,15,306358
+loan_app_000964,,4132612989,MSME,CGTMSE Collateral-Free Loan,credit_evaluation_query,Under Credit,,credit_ops_retail,2022-10-07,2022-11-12,36,1876800
+loan_app_000965,,19222462,Retail,Home Loan (HL),credit_pickup_assignment,Under Credit,,legal_and_valuation,2023-08-10,2023-10-11,62,656474
+loan_app_000966,,4709387097,MSME,CGTMSE Collateral-Free Loan,property_valuation,WIP,,trade_finance_ops,2023-04-15,2023-07-06,82,1502507
+loan_app_000967,,16693653,Retail,Home Loan (HL),query_docs_justification_resolution,Rejected,,customer_onboarding,2023-12-19,2023-12-25,6,983888
+loan_app_000968,,13167607,Retail,Home Loan (HL),disbursement_pre_disbursal_doc,Sanctioned,L3,credit_ops_bb_sme,2024-07-30,2024-10-13,75,606494
+loan_app_000969,,148789233,Wealth,Loan Against Securities/MF (LAS),login_upload_analysis,Cancelled,,credit_ops_bb_sme,2023-12-16,2024-02-29,75,1337835
+loan_app_000970,,4537658241,MSME,CGTMSE Collateral-Free Loan,sanction_signoff_customer,Sanctioned,L3,customer_onboarding,2023-03-16,2023-04-11,26,1383480
+loan_app_000971,,16386597,Retail,Loan Against Property (LAP),login_upload_analysis,Logged,,credit_ops_retail,2025-01-31,2025-03-22,50,529895
+loan_app_000972,,3748953871,Business Banking,Bill Collection Facility (BC),credit_visit_customer,WIP,,credit_underwriting,2024-12-12,2025-02-06,56,560841
+loan_app_000973,,3346759426,Business Banking,Bill Collection Facility (BC),query_docs_justification_resolution,Under Credit,,collections,2024-10-12,2024-11-21,40,826972
+loan_app_000974,,5384243913,SME,Bill Collection Facility (BC),legal_vetting,Sanctioned,L4,credit_ops_retail,2022-08-03,2022-08-07,4,343419
+loan_app_000975,,4476299598,MSME,CGTMSE Collateral-Free Loan,credit_visit_customer,WIP,,trade_finance_ops,2022-12-31,2023-01-22,22,1351334
+loan_app_000976,,17879430,Retail,Education Loan,legal_vetting,Sanctioned,L3,credit_ops_retail,2022-03-06,2022-05-01,56,1485829
+loan_app_000977,,4158708263,MSME,CGTMSE Collateral-Free Loan,sanction_approval,Approved,L3,collections,2024-04-05,2024-06-05,61,1739023
+loan_app_000978,,14368262,Retail,Home Loan (HL),query_docs_justification_resolution,Under Credit,,collections,2022-01-13,2022-01-24,11,461737
+loan_app_000979,,3306569457,Business Banking,Bill Collection Facility (BC),login_upload_analysis,Dropped,,trade_finance_ops,2023-05-01,2023-06-05,35,1480913
+loan_app_000980,,3567899823,Business Banking,Bill Collection Facility (BC),document_collection,Cancelled,,collections,2024-05-28,2024-07-23,56,1391954
+loan_app_000981,,5612966401,SME,Bill Collection Facility (BC),credit_approval_on_query,WIP,,credit_ops_bb_sme,2023-02-18,2023-03-03,13,691038
+loan_app_000982,,145782536,Wealth,Loan Against Securities/MF (LAS),credit_evaluation_query,WIP,,legal_and_valuation,2024-02-29,2024-03-30,30,1739023
+loan_app_000983,,16870552,Retail,Education Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,trade_finance_ops,2025-02-10,2025-05-09,88,360505
+loan_app_000984,,4054244142,MSME,CGTMSE Collateral-Free Loan,committee_approval_deferral_signoff,Approved,L3,collections,2022-10-17,2022-12-23,67,1909289
+loan_app_000985,,4778682837,MSME,CGTMSE Collateral-Free Loan,query_docs_justification_resolution,Under Credit,,collections,2024-06-21,2024-07-23,32,652140
+loan_app_000986,,10421936,Retail,Home Loan (HL),disbursement_pre_disbursal_doc,Sanctioned,L3,trade_finance_ops,2022-08-19,2022-10-26,68,351305
+loan_app_000987,,4757244696,MSME,CGTMSE Collateral-Free Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,credit_ops_retail,2022-02-14,2022-04-16,61,919258
+loan_app_000988,,11442425,Retail,Home Loan (HL),legal_vetting,Sanctioned,L3,customer_onboarding,2023-10-06,2023-12-20,75,558707
+loan_app_000989,,11143154,Retail,Home Loan (HL),disbursement_pre_disbursal_doc,Sanctioned,L3,credit_underwriting,2024-02-24,2024-04-13,49,426272
+loan_app_000990,,15301722,Retail,Education Loan,credit_visit_customer,WIP,,credit_underwriting,2023-12-06,2023-12-31,25,1351882
+loan_app_000991,,13408290,Retail,Loan Against Property (LAP),committee_approval_deferral_signoff,Approved,Branch Credit Committee,credit_ops_bb_sme,2024-05-24,2024-07-02,39,1651814
+loan_app_000992,,4532840827,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Cancelled,,credit_underwriting,2022-08-01,2022-08-31,30,529895
+loan_app_000993,,4373639715,MSME,CGTMSE Collateral-Free Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,customer_onboarding,2024-10-02,2024-12-22,81,1562597
+loan_app_000994,,114093142,Wealth,Loan Against Securities/MF (LAS),credit_evaluation_query,WIP,,legal_and_valuation,2024-12-13,2025-02-23,72,360505
+loan_app_000995,,11714247,Retail,Loan Against Property (LAP),query_docs_justification_resolution,Under Credit,,legal_and_valuation,2024-04-22,2024-05-18,26,1607827
+loan_app_000996,,3692321907,Business Banking,Export Packing Credit (EPC),query_docs_justification_resolution,WIP,,customer_onboarding,2023-06-17,2023-08-26,70,1383480
+loan_app_000997,,187738779,Wealth,Letter of Credit (LC),post_pd_query,Rejected,,collections,2022-11-07,2022-12-20,43,652140
+loan_app_000998,,13556220,Retail,Home Loan (HL),document_collection,Logged,,credit_underwriting,2022-04-09,2022-06-18,70,382931
+loan_app_000999,,12390252,Retail,Education Loan,login_upload_analysis,Logged,,customer_onboarding,2023-07-11,2023-09-13,64,486655
+loan_app_001000,,10433800,Retail,Loan Against Property (LAP),query_docs_justification_resolution,WIP,,credit_ops_bb_sme,2023-02-03,2023-03-15,40,310656
+loan_app_001001,,13919853,Retail,Education Loan,credit_evaluation_query,Under Credit,,credit_ops_bb_sme,2024-09-11,2024-09-17,6,656474
+loan_app_001002,,3612241244,Business Banking,Bill Discounting,query_docs_justification_resolution,Rejected,,customer_onboarding,2023-07-17,2023-09-04,49,354615
+loan_app_001003,,13529970,Retail,Education Loan,credit_pickup_assignment,Under Credit,,collections,2022-11-04,2023-01-13,70,358543
+loan_app_001004,,101375163,Wealth,Letter of Credit (LC),document_collection,Cancelled,,trade_finance_ops,2023-09-18,2023-10-28,40,591830
+loan_app_001005,,4756009935,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Logged,,credit_ops_retail,2022-03-11,2022-04-16,36,558588
+loan_app_001006,,18336031,Retail,Home Loan (HL),credit_approval_on_query,WIP,,legal_and_valuation,2023-02-10,2023-04-30,79,1782562
+loan_app_001007,,13279770,Retail,Home Loan (HL),legal_vetting,Sanctioned,L3,credit_ops_bb_sme,2022-05-05,2022-05-30,25,434187
+loan_app_001008,,4077061699,MSME,CGTMSE Collateral-Free Loan,credit_pickup_assignment,Cancelled,,trade_finance_ops,2022-11-07,2022-12-08,31,1544687
+loan_app_001009,,5097574138,SME,Term Loan (TL),credit_evaluation_query,Under Credit,,credit_ops_bb_sme,2024-05-24,2024-08-04,72,1696624
+loan_app_001010,,120212005,Wealth,Loan Against Securities/MF (LAS),committee_approval_deferral_signoff,Approved,L3,customer_onboarding,2023-05-14,2023-05-27,13,1437543
+loan_app_001011,,19636748,Retail,Home Loan (HL),credit_evaluation_query,WIP,,customer_onboarding,2022-11-09,2023-01-28,80,1477984
+loan_app_001012,,18386242,Retail,Loan Against Property (LAP),credit_pickup_assignment,Cancelled,,customer_onboarding,2023-07-16,2023-09-29,75,1775440
+loan_app_001013,,3988631800,Business Banking,Cash Credit (CC),sanction_approval,Sanctioned,L3,legal_and_valuation,2023-01-01,2023-01-30,29,1853723
+loan_app_001014,,3263290320,Business Banking,Term Loan (TL),sanction_approval,Sanctioned,L3,trade_finance_ops,2024-05-23,2024-07-22,60,1849429
+loan_app_001015,,15437046,Retail,Education Loan,document_collection,Logged,,credit_underwriting,2023-02-11,2023-04-29,77,898142
+loan_app_001016,,3125307461,Business Banking,Letter of Credit (LC),credit_approval_on_query,WIP,,credit_ops_retail,2022-08-12,2022-09-23,42,306358
+loan_app_001017,,12429955,Retail,Loan Against Property (LAP),credit_pickup_assignment,Under Credit,,credit_ops_retail,2023-08-04,2023-10-08,65,430629
+loan_app_001018,,13083697,Retail,Education Loan,login_upload_analysis,Cancelled,,credit_ops_bb_sme,2022-06-25,2022-07-02,7,481432
+loan_app_001019,,17652482,Retail,Home Loan (HL),legal_vetting,Sanctioned,Branch Credit Committee,credit_ops_retail,2024-10-08,2024-12-10,63,1853723
+loan_app_001020,,3057976952,Business Banking,Bank Guarantee (BG),credit_evaluation_query,Under Credit,,credit_ops_retail,2025-02-27,2025-05-26,88,1888268
+loan_app_001021,,13313922,Retail,Loan Against Property (LAP),credit_approval_on_query,WIP,,trade_finance_ops,2024-03-28,2024-05-17,50,1869394
+loan_app_001022,,12644523,Retail,Loan Against Property (LAP),document_collection,Logged,,credit_ops_retail,2022-06-03,2022-07-03,30,1451632
+loan_app_001023,,15385016,Retail,Home Loan (HL),document_collection,Logged,,credit_ops_bb_sme,2022-03-02,2022-04-09,38,351305
+loan_app_001024,,17957288,Retail,Home Loan (HL),property_valuation,WIP,,collections,2022-06-16,2022-08-25,70,708550
+loan_app_001025,,5486477556,SME,Bill Collection Facility (BC),document_collection,Logged,,collections,2024-06-06,2024-07-10,34,383767
+loan_app_001026,,19693803,Retail,Home Loan (HL),credit_pickup_assignment,Dropped,,customer_onboarding,2022-10-10,2023-01-02,84,434187
+loan_app_001027,,3987855603,Business Banking,Cash Credit (CC),query_docs_justification_resolution,WIP,,legal_and_valuation,2024-07-25,2024-08-06,12,1348712
+loan_app_001028,,4359390173,MSME,CGTMSE Collateral-Free Loan,document_collection,Logged,,customer_onboarding,2022-02-21,2022-04-25,63,1902734
+loan_app_001029,,4280070873,MSME,CGTMSE Collateral-Free Loan,query_docs_justification_resolution,Under Credit,,legal_and_valuation,2024-03-31,2024-05-06,36,1378733
+loan_app_001030,,10715487,Retail,Loan Against Property (LAP),login_upload_analysis,Logged,,trade_finance_ops,2024-11-13,2024-12-29,46,919258
+loan_app_001031,,3374288625,Business Banking,Overdraft (OD),query_docs_justification_resolution,Under Credit,,legal_and_valuation,2024-03-23,2024-05-20,58,1434961
+loan_app_001032,,5869034186,SME,Bank Guarantee (BG),login_upload_analysis,Logged,,legal_and_valuation,2024-08-04,2024-09-08,35,364830
+loan_app_001033,,12672163,Retail,Education Loan,credit_evaluation_query,Dropped,,trade_finance_ops,2022-04-14,2022-04-30,16,354615
+loan_app_001034,,3554972503,Business Banking,Cash Credit (CC),committee_approval_deferral_signoff,Approved,L3,credit_ops_retail,2024-08-11,2024-10-17,67,591830
+loan_app_001035,,140819455,Wealth,Letter of Credit (LC),document_collection,Cancelled,,credit_ops_bb_sme,2023-07-19,2023-08-11,23,720025
+loan_app_001036,,4110965026,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Dropped,,collections,2025-02-26,2025-03-12,14,529869
+loan_app_001037,,18755127,Retail,Education Loan,credit_pickup_assignment,Cancelled,,credit_ops_retail,2023-04-10,2023-05-18,38,350600
+loan_app_001038,,4732932869,MSME,CGTMSE Collateral-Free Loan,disbursement_pre_disbursal_doc,Sanctioned,L3,credit_ops_retail,2024-02-04,2024-03-02,27,1107311
+loan_app_001039,,168012197,Wealth,Bank Guarantee (BG),login_upload_analysis,Cancelled,,credit_ops_bb_sme,2024-03-17,2024-04-05,19,1348712
+loan_app_001040,,4639711354,MSME,CGTMSE Collateral-Free Loan,query_docs_justification_resolution,WIP,,trade_finance_ops,2022-10-17,2023-01-07,82,1477250
+loan_app_001041,,11507735,Retail,Loan Against Property (LAP),committee_approval_deferral_signoff,Approved,L3,legal_and_valuation,2025-01-09,2025-01-28,19,1536393
+loan_app_001042,,12674953,Retail,Home Loan (HL),sanction_approval,Approved,L3,trade_finance_ops,2023-08-04,2023-09-06,33,720025
+loan_app_001043,,17827144,Retail,Loan Against Property (LAP),sanction_signoff_customer,Sanctioned,L3,trade_finance_ops,2023-03-07,2023-04-02,26,1391954
+loan_app_001044,,17939295,Retail,Education Loan,sanction_approval,Sanctioned,L3,collections,2022-01-29,2022-04-09,70,1869394
+loan_app_001045,,5784557251,SME,Export Packing Credit (EPC),sanction_approval,Sanctioned,L4,credit_underwriting,2023-07-22,2023-08-17,26,1869394
+loan_app_001046,,13116128,Retail,Home Loan (HL),credit_approval_on_query,WIP,,customer_onboarding,2023-03-04,2023-04-02,29,316253
+loan_app_001047,,16230199,Retail,Education Loan,property_valuation,WIP,,credit_underwriting,2023-07-16,2023-09-21,67,493758
+loan_app_001048,,4730949952,MSME,CGTMSE Collateral-Free Loan,login_upload_analysis,Logged,,trade_finance_ops,2023-12-01,2024-02-29,90,1267458
+loan_app_001049,,15589082,Retail,Loan Against Property (LAP),committee_approval_deferral_signoff,Approved,L3,credit_ops_bb_sme,2022-08-05,2022-09-17,43,910498
+loan_app_001050,,18828751,Retail,Loan Against Property (LAP),document_collection,Logged,,credit_ops_bb_sme,2022-01-27,2022-03-24,56,1888268
+loan_app_001051,,15185697,Retail,Education Loan,committee_approval_deferral_signoff,Approved,L3,collections,2022-05-14,2022-08-12,90,493758
+loan_app_001052,,16386597,Retail,Home Loan (HL),login_upload_analysis,Cancelled,,trade_finance_ops,2022-03-27,2022-05-04,38,529895

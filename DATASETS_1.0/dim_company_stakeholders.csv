@@ -1,0 +1,1642 @@
+cust_id,stakeholder_name,role,is_authorized_signatory,personal_cibil_score
+3944066236,Laxman Agarwal,Proprietor,TRUE,726
+3208061430,Harish Menon,Authorized Director,TRUE,705
+3208061430,Ajay Bose,Managing Director,TRUE,504
+3208061430,Lakshmi Walia,Director / Shareholder,FALSE,597
+3951322686,Rajesh Murthy,Managing Director,TRUE,709
+3951322686,Ajay Bhat,Managing Director,TRUE,786
+3951322686,Sanjay Joshi,Director / Shareholder,FALSE,812
+3691029794,Sudha Patel,Executive Director,TRUE,688
+3691029794,Nilesh Gupta,Managing Director,TRUE,704
+3691029794,Harish Mitra,Managing Director,TRUE,705
+3691029794,Bala Mukherjee,Director / Shareholder,FALSE,624
+3691029794,Ravi Sawant,Director / Shareholder,FALSE,889
+3691029794,Deepa Mukherjee,Director / Shareholder,FALSE,770
+3691029794,Rahul Patil,Director / Shareholder,FALSE,719
+3691029794,Radha Das,Director / Shareholder,FALSE,860
+3776337771,Apex Desai,Proprietor,TRUE,733
+3228006220,Ajay Desai,Executive Director,TRUE,771
+3228006220,Nitin Bhat,Executive Director,TRUE,755
+3228006220,Pooja Mishra,Director / Shareholder,FALSE,401
+3228006220,Sudha Nair,Director / Shareholder,FALSE,728
+3228006220,Varsha Patel,Director / Shareholder,FALSE,745
+3228006220,Deepa Patel,Director / Shareholder,FALSE,476
+3084664711,Ashok Walia,Executive Director,TRUE,723
+3084664711,Yogesh Banerjee,Authorized Director,TRUE,693
+3084664711,Karthik Mukherjee,Managing Director,TRUE,844
+3084664711,Beena Shukla,Director / Shareholder,FALSE,847
+3084664711,Beena Verma,Director / Shareholder,FALSE,764
+3084664711,Ravi Shukla,Director / Shareholder,FALSE,731
+3751008005,Advanced Kamath,Proprietor,TRUE,638
+3065122234,Usha Shukla,Authorized Director,TRUE,719
+3065122234,Dinesh Dubey,Executive Director,TRUE,631
+3065122234,Nirmala Pillai,Executive Director,TRUE,651
+3065122234,Arjun Gupta,Director / Shareholder,FALSE,551
+3065122234,Saroja Singh,Director / Shareholder,FALSE,826
+3065122234,Venkat Bose,Director / Shareholder,FALSE,617
+3065122234,Yogesh Menon,Director / Shareholder,FALSE,432
+3065122234,Naresh Kulkarni,Director / Shareholder,FALSE,723
+3993598070,Dynamic Shukla,Proprietor,TRUE,700
+3291839700,Sunrise Bajaj,Proprietor,TRUE,766
+3262395744,Spectrum Yadav,Proprietor,TRUE,318
+3882899064,Greenfield Dey,Proprietor,TRUE,632
+3840353615,Amit Kamath,Managing Director,TRUE,786
+3840353615,Rajesh Roy,Executive Director,TRUE,769
+3840353615,Sunita Krishnan,Director / Shareholder,FALSE,868
+3158593855,Naresh Basu,Managing Director,TRUE,630
+3158593855,Rekha Pillai,Authorized Director,TRUE,734
+3158593855,Geetha Joshi,Director / Shareholder,FALSE,706
+3509878282,Gopal Sinha,Managing Partner,TRUE,832
+3509878282,Rohit Joshi,Partner,TRUE,711
+3509878282,Varsha Arora,Partner,FALSE,874
+3480646527,Seema Agarwal,Managing Partner,TRUE,630
+3480646527,Mohit Mukherjee,Partner,TRUE,759
+3480646527,Sita Yadav,Partner,FALSE,890
+3480646527,Jyoti Patel,Partner,FALSE,806
+3480646527,Ajay Arora,Partner,FALSE,735
+3263290320,Santosh Bose,Executive Director,TRUE,868
+3263290320,Shyam Kamath,Executive Director,TRUE,632
+3263290320,Tarun Basu,Authorized Director,TRUE,730
+3263290320,Rakesh Menon,Director / Shareholder,FALSE,806
+3006835483,Rakesh Dubey,Authorized Director,TRUE,417
+3006835483,Pooja Khanna,Executive Director,TRUE,757
+3006835483,Neha Bhat,Director / Shareholder,FALSE,624
+3006835483,Jyoti Bose,Director / Shareholder,FALSE,762
+3156271894,Advanced Bajaj,Proprietor,TRUE,808
+3787465762,Venkat Kumar,Managing Partner,TRUE,849
+3787465762,Divya Patel,Partner,TRUE,722
+3212767023,Sunita Biswas,Managing Partner,TRUE,612
+3212767023,Girish Ghosh,Partner,TRUE,722
+3212767023,Mohan Gowda,Partner,FALSE,731
+3212767023,Suresh Chandra,Partner,FALSE,725
+3212767023,Mohan Chakraborty,Partner,FALSE,761
+3200914120,Horizon Nair,Proprietor,TRUE,838
+3732903427,Greenfield Ghosh,Proprietor,TRUE,664
+3692321907,Poonam Banerjee,Managing Partner,TRUE,796
+3692321907,Rahul Rajan,Partner,TRUE,833
+3866065753,Pallavi Mitra,Managing Partner,TRUE,855
+3866065753,Saroja Naidu,Partner,TRUE,832
+3866065753,Padma Naik,Partner,FALSE,894
+3400173776,Sita Murthy,Managing Partner,TRUE,713
+3400173776,Naresh Mishra,Partner,TRUE,690
+3400173776,Priya Roy,Partner,FALSE,747
+3400173776,Ajay Khanna,Partner,FALSE,779
+3522727664,Karthik Shah,Authorized Director,TRUE,426
+3522727664,Jyoti Naik,Authorized Director,TRUE,888
+3554665435,Ganesh Murthy,Managing Partner,TRUE,867
+3554665435,Jyoti Hegde,Partner,TRUE,308
+3554665435,Rahul Kulkarni,Partner,FALSE,602
+3554665435,Girija Bajaj,Partner,FALSE,432
+3554665435,Swati Yadav,Partner,FALSE,633
+3165147319,Rahul Pandey,Managing Partner,TRUE,830
+3165147319,Karthik Sinha,Partner,TRUE,696
+3165147319,Ganesh Basu,Partner,FALSE,816
+3165147319,Vivek Mukherjee,Partner,FALSE,412
+3915552249,Neha Basu,Authorized Director,TRUE,619
+3915552249,Latha Sen,Managing Director,TRUE,774
+3915552249,Ashok Shetty,Executive Director,TRUE,724
+3915552249,Sushma Mishra,Director / Shareholder,FALSE,900
+3915552249,Sunil Sarkar,Director / Shareholder,FALSE,688
+3915552249,Ashok Kumar,Director / Shareholder,FALSE,810
+3614395357,Rupa Menon,Managing Partner,TRUE,406
+3614395357,Swati Walia,Partner,TRUE,666
+3614395357,Ashok Bose,Partner,FALSE,465
+3614395357,Jyoti Kumar,Partner,FALSE,619
+3614395357,Satish Mehta,Partner,FALSE,461
+3139150088,Innovative Trivedi,Proprietor,TRUE,628
+3961646458,Santosh Nair,Managing Partner,TRUE,884
+3961646458,Yogesh Pillai,Partner,TRUE,703
+3575007037,United Pillai,Proprietor,TRUE,804
+3085237803,Meena Bajaj,Executive Director,TRUE,824
+3085237803,Dinesh Sharma,Managing Director,TRUE,769
+3085237803,Kavita Reddy,Director / Shareholder,FALSE,897
+3295940430,Yogesh Pillai,Authorized Director,TRUE,414
+3295940430,Neha Sharma,Authorized Director,TRUE,683
+3295940430,Hemant Mukherjee,Managing Director,TRUE,854
+3295940430,Nitin Chatterjee,Director / Shareholder,FALSE,761
+3295940430,Girish Rajan,Director / Shareholder,FALSE,305
+3295940430,Santosh Shah,Director / Shareholder,FALSE,794
+3295940430,Shyam Kumar,Director / Shareholder,FALSE,808
+3295940430,Harish Chandra,Director / Shareholder,FALSE,768
+3988631800,Sunil Rao,Managing Partner,TRUE,706
+3988631800,Rakesh Shah,Partner,TRUE,624
+3988631800,Shilpa Shetty,Partner,FALSE,827
+3988631800,Rahul Bajaj,Partner,FALSE,714
+3988631800,Naresh Kapoor,Partner,FALSE,744
+3139112647,Naresh Tiwari,Executive Director,TRUE,812
+3139112647,Rahul Mishra,Authorized Director,TRUE,445
+3139112647,Shilpa Biswas,Managing Director,TRUE,770
+3139112647,Santosh Dey,Director / Shareholder,FALSE,835
+3784538002,United Roy,Proprietor,TRUE,630
+3838394629,Satish Kamath,Managing Partner,TRUE,715
+3838394629,Sita Kumar,Partner,TRUE,741
+3838394629,Beena Agarwal,Partner,FALSE,891
+3838394629,Nilesh Bose,Partner,FALSE,834
+3632936264,Priya Kulkarni,Managing Director,TRUE,706
+3632936264,Mohit Khanna,Managing Director,TRUE,730
+3632936264,Manoj Krishnan,Director / Shareholder,FALSE,845
+3132662279,Vijay Chakraborty,Managing Partner,TRUE,338
+3132662279,Rahul Verma,Partner,TRUE,763
+3132662279,Pallavi Sarkar,Partner,FALSE,748
+3132662279,Deepa Naidu,Partner,FALSE,642
+3132662279,Yogesh Gowda,Partner,FALSE,779
+3474613615,Dinesh Kumar,Executive Director,TRUE,633
+3474613615,Varsha Mitra,Authorized Director,TRUE,597
+3474613615,Radha Trivedi,Director / Shareholder,FALSE,702
+3474613615,Shyam Mishra,Director / Shareholder,FALSE,719
+3474613615,Sudha Singh,Director / Shareholder,FALSE,722
+3374288625,National Mukherjee,Proprietor,TRUE,624
+3541532277,Suresh Patil,Managing Director,TRUE,716
+3541532277,Sudha Mehta,Executive Director,TRUE,763
+3541532277,Yogesh Banerjee,Authorized Director,TRUE,591
+3541532277,Sanjay Banerjee,Director / Shareholder,FALSE,839
+3541532277,Hemant Bose,Director / Shareholder,FALSE,662
+3541532277,Harish Rajan,Director / Shareholder,FALSE,722
+3541532277,Usha Gupta,Director / Shareholder,FALSE,350
+3541532277,Nisha Nair,Director / Shareholder,FALSE,712
+3541532277,Radha Dey,Director / Shareholder,FALSE,745
+3541532277,Shilpa Pillai,Director / Shareholder,FALSE,719
+3190594351,Beena Paul,Authorized Director,TRUE,692
+3190594351,Hemant Mehta,Executive Director,TRUE,407
+3190594351,Manoj Bose,Executive Director,TRUE,647
+3190594351,Beena Menon,Director / Shareholder,FALSE,574
+3190594351,Sudha Bajaj,Director / Shareholder,FALSE,671
+3190594351,Nisha Mishra,Director / Shareholder,FALSE,839
+3190594351,Satish Patel,Director / Shareholder,FALSE,729
+3271515939,Yogesh Sawant,Managing Director,TRUE,731
+3271515939,Yogesh Bhat,Managing Director,TRUE,796
+3271515939,Sudha Mishra,Director / Shareholder,FALSE,800
+3271515939,Nilesh Shah,Director / Shareholder,FALSE,786
+3430558033,Smita Murthy,Authorized Director,TRUE,748
+3430558033,Ravi Shetty,Authorized Director,TRUE,860
+3430558033,Rashmi Shukla,Managing Director,TRUE,713
+3430558033,Girija Patil,Director / Shareholder,FALSE,604
+3430558033,Ashok Nair,Director / Shareholder,FALSE,805
+3430558033,Rahul Joshi,Director / Shareholder,FALSE,721
+3430558033,Mohan Das,Director / Shareholder,FALSE,712
+3768074162,Dinesh Sen,Managing Partner,TRUE,704
+3768074162,Saroja Bose,Partner,TRUE,631
+3768074162,Seema Khanna,Partner,FALSE,714
+3768074162,Sushma Arora,Partner,FALSE,708
+3153268524,Anita Bajaj,Managing Partner,TRUE,826
+3153268524,Ravi Dey,Partner,TRUE,769
+3153286274,Rakesh Joshi,Managing Partner,TRUE,658
+3153286274,Savita Mehta,Partner,TRUE,870
+3153286274,Savita Agarwal,Partner,FALSE,852
+3153286274,Meena Arora,Partner,FALSE,665
+3153286274,Saroja Yadav,Partner,FALSE,844
+3634681445,Shilpa Das,Managing Partner,TRUE,627
+3634681445,Suresh Mishra,Partner,TRUE,763
+3634681445,Santosh Joshi,Partner,FALSE,723
+3634681445,Kavita Tiwari,Partner,FALSE,669
+3634681445,Hemant Modi,Partner,FALSE,754
+3482959211,Harish Pandey,Managing Partner,TRUE,755
+3482959211,Aarti Mitra,Partner,TRUE,811
+3482959211,Neha Chakraborty,Partner,FALSE,802
+3482959211,Arun Sen,Partner,FALSE,825
+3482959211,Nilesh Tiwari,Partner,FALSE,716
+3252981311,Global Ghosh,Proprietor,TRUE,683
+3510496631,Progressive Sinha,Proprietor,TRUE,399
+3810378059,Rohit Hegde,Managing Partner,TRUE,725
+3810378059,Vijay Kulkarni,Partner,TRUE,858
+3489257009,Mohit Mehta,Executive Director,TRUE,753
+3489257009,Rajesh Shah,Authorized Director,TRUE,729
+3489257009,Saroja Patel,Authorized Director,TRUE,879
+3489257009,Nirmala Ghosh,Director / Shareholder,FALSE,638
+3489257009,Nilesh Basu,Director / Shareholder,FALSE,873
+3489257009,Ramesh Mukherjee,Director / Shareholder,FALSE,640
+3965220965,United Dey,Proprietor,TRUE,858
+3518728399,Girish Paul,Managing Partner,TRUE,701
+3518728399,Nitin Agarwal,Partner,TRUE,519
+3741451275,Greenfield Sen,Proprietor,TRUE,791
+3392294338,Nirmala Chatterjee,Managing Director,TRUE,684
+3392294338,Savita Basu,Authorized Director,TRUE,760
+3392294338,Girija Sarkar,Managing Director,TRUE,888
+3392294338,Vimala Pillai,Director / Shareholder,FALSE,900
+3392294338,Anil Rao,Director / Shareholder,FALSE,606
+3392294338,Rakesh Pillai,Director / Shareholder,FALSE,860
+3637974204,Sunil Verma,Managing Director,TRUE,360
+3637974204,Yogesh Naik,Authorized Director,TRUE,660
+3637974204,Nirmala Chandra,Managing Director,TRUE,738
+3637974204,Mohit Kumar,Director / Shareholder,FALSE,703
+3637974204,Vijay Pillai,Director / Shareholder,FALSE,854
+3637974204,Harish Khanna,Director / Shareholder,FALSE,765
+3637974204,Usha Dey,Director / Shareholder,FALSE,604
+3348007865,Ashok Patil,Managing Director,TRUE,880
+3348007865,Prakash Kapoor,Authorized Director,TRUE,827
+3348007865,Lakshmi Arora,Managing Director,TRUE,760
+3348007865,Amit Kulkarni,Director / Shareholder,FALSE,836
+3378881644,Integrated Trivedi,Proprietor,TRUE,734
+3313227456,Deepa Bose,Managing Director,TRUE,817
+3313227456,Ajay Pandey,Executive Director,TRUE,707
+3313227456,Nirmala Sinha,Executive Director,TRUE,630
+3313227456,Rupa Tiwari,Director / Shareholder,FALSE,692
+3313227456,Mohan Pillai,Director / Shareholder,FALSE,403
+3987855603,Swati Chandra,Managing Partner,TRUE,818
+3987855603,Dinesh Sawant,Partner,TRUE,865
+3987855603,Ramesh Sawant,Partner,FALSE,666
+3969900267,Rekha Sarkar,Managing Partner,TRUE,704
+3969900267,Poonam Agarwal,Partner,TRUE,776
+3969900267,Mohan Bose,Partner,FALSE,889
+3969900267,Arjun Chakraborty,Partner,FALSE,673
+3969900267,Ravi Murthy,Partner,FALSE,728
+3306569457,Rajesh Mehta,Managing Partner,TRUE,839
+3306569457,Girija Modi,Partner,TRUE,870
+3093243077,Swati Mukherjee,Managing Director,TRUE,728
+3093243077,Shilpa Dey,Managing Director,TRUE,727
+3093243077,Nitin Singh,Director / Shareholder,FALSE,704
+3093243077,Priya Roy,Director / Shareholder,FALSE,742
+3093243077,Radha Trivedi,Director / Shareholder,FALSE,769
+3093243077,Padma Modi,Director / Shareholder,FALSE,619
+3237146802,Hemant Tiwari,Managing Partner,TRUE,820
+3237146802,Shyam Tiwari,Partner,TRUE,833
+3237146802,Nirmala Chakraborty,Partner,FALSE,848
+3625520008,Suresh Sen,Executive Director,TRUE,750
+3625520008,Radha Arora,Executive Director,TRUE,718
+3625520008,Mohan Iyer,Authorized Director,TRUE,654
+3625520008,Radha Sawant,Director / Shareholder,FALSE,817
+3625520008,Sushma Agarwal,Director / Shareholder,FALSE,770
+3625520008,Arun Dubey,Director / Shareholder,FALSE,723
+3625520008,Prakash Bhat,Director / Shareholder,FALSE,799
+3625520008,Sita Paul,Director / Shareholder,FALSE,869
+3381238814,Modern Gowda,Proprietor,TRUE,678
+3885664035,Latha Banerjee,Managing Partner,TRUE,738
+3885664035,Beena Gupta,Partner,TRUE,372
+3885664035,Kamala Mitra,Partner,FALSE,785
+3885664035,Shilpa Banerjee,Partner,FALSE,467
+3885664035,Naresh Pandey,Partner,FALSE,329
+3351025893,Bala Pillai,Managing Partner,TRUE,768
+3351025893,Nitin Shetty,Partner,TRUE,865
+3351025893,Vijay Menon,Partner,FALSE,707
+3351025893,Satish Bose,Partner,FALSE,753
+3787434456,Innovative Shetty,Proprietor,TRUE,603
+3645851220,Divya Mitra,Managing Partner,TRUE,881
+3645851220,Ashok Tiwari,Partner,TRUE,633
+3095985012,Ganesh Patel,Managing Partner,TRUE,781
+3095985012,Vimala Sarkar,Partner,TRUE,846
+3095985012,Jyoti Desai,Partner,FALSE,781
+3095985012,Nirmala Reddy,Partner,FALSE,728
+3095985012,Dinesh Pillai,Partner,FALSE,868
+3747824029,Savita Shetty,Managing Director,TRUE,721
+3747824029,Venkat Kamath,Executive Director,TRUE,733
+3747824029,Aarti Verma,Director / Shareholder,FALSE,647
+3747824029,Nirmala Walia,Director / Shareholder,FALSE,724
+3747824029,Rekha Mehta,Director / Shareholder,FALSE,615
+3747824029,Ashok Agarwal,Director / Shareholder,FALSE,817
+3747824029,Bala Khanna,Director / Shareholder,FALSE,870
+3747824029,Swati Nair,Director / Shareholder,FALSE,619
+3408191451,Santosh Iyer,Managing Director,TRUE,759
+3408191451,Hemant Dubey,Executive Director,TRUE,770
+3408191451,Pallavi Joshi,Executive Director,TRUE,605
+3408191451,Venkat Trivedi,Director / Shareholder,FALSE,547
+3408191451,Arjun Hegde,Director / Shareholder,FALSE,773
+3408191451,Kavita Mehta,Director / Shareholder,FALSE,497
+3623706856,Rakesh Menon,Executive Director,TRUE,872
+3623706856,Yogesh Mukherjee,Executive Director,TRUE,745
+3623706856,Pooja Walia,Executive Director,TRUE,860
+3623706856,Vivek Pandey,Director / Shareholder,FALSE,784
+3980176803,Karthik Naik,Executive Director,TRUE,744
+3980176803,Poonam Kapoor,Executive Director,TRUE,788
+3209968985,Mohan Shah,Managing Partner,TRUE,762
+3209968985,Rashmi Chatterjee,Partner,TRUE,837
+3209968985,Sudha Kapoor,Partner,FALSE,642
+3412085622,Seema Reddy,Executive Director,TRUE,686
+3412085622,Bala Mehta,Authorized Director,TRUE,854
+3412085622,Naresh Verma,Authorized Director,TRUE,824
+3412085622,Jyoti Sinha,Director / Shareholder,FALSE,384
+3679512810,Greenfield Menon,Proprietor,TRUE,628
+3876126038,Dynamic Iyer,Proprietor,TRUE,759
+3351125141,Integrated Iyer,Proprietor,TRUE,790
+3168484382,Nilesh Singh,Managing Partner,TRUE,737
+3168484382,Rohit Pillai,Partner,TRUE,842
+3168484382,Padma Rajan,Partner,FALSE,816
+3168484382,Girija Mitra,Partner,FALSE,862
+3168484382,Rohit Sinha,Partner,FALSE,667
+3104097666,Greenfield Mishra,Proprietor,TRUE,536
+3950909054,Amit Bhat,Executive Director,TRUE,815
+3950909054,Varsha Bhat,Executive Director,TRUE,732
+3950909054,Rakesh Patil,Director / Shareholder,FALSE,777
+3950909054,Kamala Rao,Director / Shareholder,FALSE,338
+3950909054,Rakesh Biswas,Director / Shareholder,FALSE,653
+3950909054,Prakash Pillai,Director / Shareholder,FALSE,763
+3950909054,Lakshmi Arora,Director / Shareholder,FALSE,651
+3950909054,Rahul Desai,Director / Shareholder,FALSE,897
+3833909338,Latha Naidu,Managing Partner,TRUE,877
+3833909338,Rahul Rajan,Partner,TRUE,690
+3500637178,Seema Kumar,Managing Director,TRUE,837
+3500637178,Shilpa Gupta,Authorized Director,TRUE,744
+3500637178,Naresh Krishnan,Director / Shareholder,FALSE,718
+3261472688,Tarun Pillai,Managing Partner,TRUE,678
+3261472688,Vijay Mehta,Partner,TRUE,494
+3976938234,Innovative Paul,Proprietor,TRUE,840
+3962986188,Progressive Tiwari,Proprietor,TRUE,712
+3447792287,Dinesh Modi,Managing Partner,TRUE,643
+3447792287,Rekha Ghosh,Partner,TRUE,661
+3814837358,Hemant Naidu,Managing Partner,TRUE,635
+3814837358,Dinesh Paul,Partner,TRUE,770
+3814837358,Neha Trivedi,Partner,FALSE,737
+3814837358,Usha Sen,Partner,FALSE,847
+3814837358,Swati Biswas,Partner,FALSE,786
+3348953906,Arjun Shetty,Managing Partner,TRUE,617
+3348953906,Sunil Basu,Partner,TRUE,603
+3585429779,Priya Mishra,Managing Partner,TRUE,751
+3585429779,Vikram Sen,Partner,TRUE,855
+3675399652,Sterling Chatterjee,Proprietor,TRUE,813
+3178294821,Sudha Reddy,Managing Director,TRUE,500
+3178294821,Nisha Shetty,Executive Director,TRUE,837
+3178294821,Ashok Sarkar,Director / Shareholder,FALSE,736
+3178294821,Sudha Sharma,Director / Shareholder,FALSE,796
+3178294821,Usha Mishra,Director / Shareholder,FALSE,727
+3178294821,Meena Sinha,Director / Shareholder,FALSE,572
+3178294821,Ravi Pandey,Director / Shareholder,FALSE,888
+3681538433,Manju Bhat,Managing Partner,TRUE,749
+3681538433,Vivek Das,Partner,TRUE,760
+3681538433,Rajesh Reddy,Partner,FALSE,715
+3687287634,Radha Murthy,Executive Director,TRUE,733
+3687287634,Mohit Mehta,Authorized Director,TRUE,620
+3687287634,Rahul Iyer,Director / Shareholder,FALSE,375
+3687287634,Rohit Sinha,Director / Shareholder,FALSE,371
+3687287634,Priya Iyer,Director / Shareholder,FALSE,759
+3687287634,Naresh Ghosh,Director / Shareholder,FALSE,807
+3687287634,Tarun Gupta,Director / Shareholder,FALSE,694
+3687287634,Beena Reddy,Director / Shareholder,FALSE,735
+3172460802,Greenfield Desai,Proprietor,TRUE,605
+3583789657,Ravi Naidu,Managing Partner,TRUE,818
+3583789657,Sita Rajan,Partner,TRUE,330
+3583789657,Divya Iyer,Partner,FALSE,739
+3799478435,Vikram Mehta,Authorized Director,TRUE,769
+3799478435,Ajay Hegde,Authorized Director,TRUE,882
+3799478435,Neha Mishra,Director / Shareholder,FALSE,552
+3799478435,Priya Menon,Director / Shareholder,FALSE,663
+3799478435,Aarti Paul,Director / Shareholder,FALSE,602
+3799478435,Anil Verma,Director / Shareholder,FALSE,660
+3554972503,Nirmala Yadav,Managing Director,TRUE,899
+3554972503,Vijay Kumar,Executive Director,TRUE,857
+3554972503,Sanjay Desai,Executive Director,TRUE,773
+3554972503,Nirmala Mishra,Director / Shareholder,FALSE,741
+3554972503,Poonam Kumar,Director / Shareholder,FALSE,719
+3554972503,Rahul Pillai,Director / Shareholder,FALSE,650
+3554972503,Harish Mitra,Director / Shareholder,FALSE,680
+3554972503,Hemlata Basu,Director / Shareholder,FALSE,338
+3554972503,Shilpa Kulkarni,Director / Shareholder,FALSE,839
+3115016781,Swati Rajan,Authorized Director,TRUE,773
+3115016781,Hemlata Modi,Managing Director,TRUE,728
+3115016781,Saroja Rao,Executive Director,TRUE,794
+3115016781,Satish Sawant,Director / Shareholder,FALSE,841
+3115016781,Anita Mishra,Director / Shareholder,FALSE,640
+3115016781,Karthik Agarwal,Director / Shareholder,FALSE,603
+3115016781,Padma Yadav,Director / Shareholder,FALSE,622
+3115016781,Smita Desai,Director / Shareholder,FALSE,827
+3271364874,Rajesh Rajan,Executive Director,TRUE,358
+3271364874,Naresh Reddy,Managing Director,TRUE,735
+3271364874,Kavita Shukla,Director / Shareholder,FALSE,395
+3238116455,Girish Bajaj,Managing Partner,TRUE,479
+3238116455,Hemlata Naidu,Partner,TRUE,523
+3238116455,Harish Das,Partner,FALSE,696
+3248507933,Kavita Dubey,Managing Partner,TRUE,835
+3248507933,Karthik Mishra,Partner,TRUE,308
+3248507933,Kamala Trivedi,Partner,FALSE,419
+3419329143,Global Rao,Proprietor,TRUE,836
+3346254047,Beena Banerjee,Executive Director,TRUE,896
+3346254047,Suresh Kapoor,Managing Director,TRUE,761
+3346254047,Anil Nair,Director / Shareholder,FALSE,775
+3346254047,Pallavi Nair,Director / Shareholder,FALSE,844
+3346254047,Nirmala Roy,Director / Shareholder,FALSE,818
+3346254047,Neha Sawant,Director / Shareholder,FALSE,888
+3346254047,Nirmala Paul,Director / Shareholder,FALSE,849
+3537186095,Integrated Pandey,Proprietor,TRUE,745
+3841902227,Nisha Kamath,Authorized Director,TRUE,797
+3841902227,Girish Patel,Executive Director,TRUE,685
+3841902227,Vivek Desai,Director / Shareholder,FALSE,767
+3841902227,Rahul Roy,Director / Shareholder,FALSE,847
+3841902227,Venkat Patel,Director / Shareholder,FALSE,433
+3841902227,Mohit Menon,Director / Shareholder,FALSE,831
+3977782584,Varsha Sharma,Executive Director,TRUE,741
+3977782584,Rupa Bajaj,Managing Director,TRUE,878
+3977782584,Tanuja Khanna,Authorized Director,TRUE,896
+3977782584,Beena Mitra,Director / Shareholder,FALSE,837
+3977782584,Sushma Tiwari,Director / Shareholder,FALSE,885
+3977782584,Saroja Krishnan,Director / Shareholder,FALSE,826
+3977782584,Rohit Basu,Director / Shareholder,FALSE,469
+3977782584,Rashmi Roy,Director / Shareholder,FALSE,746
+3345385310,Lakshmi Dubey,Managing Partner,TRUE,842
+3345385310,Radha Agarwal,Partner,TRUE,798
+3345385310,Vimala Mitra,Partner,FALSE,694
+3345385310,Sanjay Mukherjee,Partner,FALSE,650
+3354056381,Radha Banerjee,Authorized Director,TRUE,665
+3354056381,Tarun Hegde,Authorized Director,TRUE,865
+3354056381,Tanuja Sawant,Authorized Director,TRUE,658
+3354056381,Swati Hegde,Director / Shareholder,FALSE,661
+3354056381,Jyoti Chandra,Director / Shareholder,FALSE,785
+3620943765,Dinesh Menon,Authorized Director,TRUE,682
+3620943765,Anil Iyer,Authorized Director,TRUE,733
+3620943765,Rekha Desai,Director / Shareholder,FALSE,671
+3620943765,Sanjay Pillai,Director / Shareholder,FALSE,647
+3620943765,Shyam Rajan,Director / Shareholder,FALSE,485
+3620943765,Sanjay Chatterjee,Director / Shareholder,FALSE,863
+3893498313,Manoj Biswas,Executive Director,TRUE,830
+3893498313,Rakesh Shetty,Authorized Director,TRUE,809
+3893498313,Divya Sen,Managing Director,TRUE,727
+3893498313,Sudha Desai,Director / Shareholder,FALSE,648
+3893498313,Geetha Kulkarni,Director / Shareholder,FALSE,842
+3893498313,Tanuja Kumar,Director / Shareholder,FALSE,813
+3893498313,Amit Rao,Director / Shareholder,FALSE,892
+3893498313,Sanjay Mitra,Director / Shareholder,FALSE,756
+3948165001,National Banerjee,Proprietor,TRUE,726
+3346759426,Reliable Sinha,Proprietor,TRUE,830
+3616335597,Sanjay Iyer,Managing Director,TRUE,764
+3616335597,Varsha Bajaj,Managing Director,TRUE,794
+3774674432,Pallavi Pandey,Managing Director,TRUE,601
+3774674432,Tarun Modi,Managing Director,TRUE,757
+3774674432,Jyoti Mishra,Managing Director,TRUE,815
+3774674432,Manju Arora,Director / Shareholder,FALSE,833
+3774674432,Yogesh Mehta,Director / Shareholder,FALSE,730
+3774674432,Prakash Singh,Director / Shareholder,FALSE,800
+3774674432,Sunita Ghosh,Director / Shareholder,FALSE,634
+3774674432,Sunil Banerjee,Director / Shareholder,FALSE,823
+3502715311,Radha Modi,Authorized Director,TRUE,777
+3502715311,Sita Bajaj,Authorized Director,TRUE,388
+3502715311,Ajay Shetty,Director / Shareholder,FALSE,670
+3502715311,Rajesh Iyer,Director / Shareholder,FALSE,730
+3520173341,Smita Krishnan,Managing Partner,TRUE,723
+3520173341,Anil Iyer,Partner,TRUE,850
+3520173341,Poonam Khanna,Partner,FALSE,823
+3520173341,Tarun Mishra,Partner,FALSE,667
+3520173341,Vikram Joshi,Partner,FALSE,757
+3477373906,Ravi Krishnan,Managing Director,TRUE,654
+3477373906,Vijay Banerjee,Authorized Director,TRUE,753
+3477373906,Rakesh Shetty,Director / Shareholder,FALSE,834
+3477373906,Usha Gowda,Director / Shareholder,FALSE,741
+3477373906,Nirmala Sinha,Director / Shareholder,FALSE,754
+3830728520,Modern Bose,Proprietor,TRUE,380
+3945462478,Radha Tiwari,Managing Partner,TRUE,573
+3945462478,Kamala Modi,Partner,TRUE,758
+3945462478,Saroja Patel,Partner,FALSE,788
+3945462478,Savita Roy,Partner,FALSE,816
+3212105499,Arjun Khanna,Executive Director,TRUE,756
+3212105499,Ajay Ghosh,Authorized Director,TRUE,847
+3212105499,Sanjay Walia,Director / Shareholder,FALSE,745
+3212105499,Anil Kamath,Director / Shareholder,FALSE,694
+3212105499,Usha Kamath,Director / Shareholder,FALSE,875
+3990823780,Pooja Verma,Executive Director,TRUE,718
+3990823780,Kavita Joshi,Managing Director,TRUE,768
+3990823780,Amit Dubey,Director / Shareholder,FALSE,726
+3990823780,Varsha Kulkarni,Director / Shareholder,FALSE,605
+3196673609,Padma Reddy,Managing Partner,TRUE,816
+3196673609,Sushma Dubey,Partner,TRUE,813
+3196673609,Bala Naidu,Partner,FALSE,397
+3960688850,Aarti Joshi,Managing Director,TRUE,846
+3960688850,Rekha Rajan,Managing Director,TRUE,543
+3960688850,Amit Paul,Director / Shareholder,FALSE,750
+3960688850,Ashok Pandey,Director / Shareholder,FALSE,425
+3960688850,Sunita Chandra,Director / Shareholder,FALSE,561
+3960688850,Rahul Rao,Director / Shareholder,FALSE,652
+3960688850,Poonam Rao,Director / Shareholder,FALSE,557
+3960688850,Santosh Patel,Director / Shareholder,FALSE,631
+3466008767,Sita Naidu,Authorized Director,TRUE,522
+3466008767,Sanjay Ghosh,Authorized Director,TRUE,670
+3466008767,Prakash Verma,Director / Shareholder,FALSE,748
+3466008767,Amit Mehta,Director / Shareholder,FALSE,742
+3466008767,Rashmi Kamath,Director / Shareholder,FALSE,588
+3165232335,Venkat Tiwari,Authorized Director,TRUE,640
+3165232335,Mohan Kulkarni,Managing Director,TRUE,708
+3165232335,Poonam Trivedi,Executive Director,TRUE,888
+3165232335,Suresh Hegde,Director / Shareholder,FALSE,649
+3165232335,Usha Pillai,Director / Shareholder,FALSE,776
+3165232335,Hemant Menon,Director / Shareholder,FALSE,725
+3042066093,Reliable Nair,Proprietor,TRUE,868
+3832588605,Horizon Kamath,Proprietor,TRUE,675
+3729443142,Pallavi Tiwari,Managing Partner,TRUE,750
+3729443142,Tanuja Mehta,Partner,TRUE,647
+3729443142,Neha Dey,Partner,FALSE,713
+3881471095,Pooja Naidu,Authorized Director,TRUE,877
+3881471095,Manoj Sawant,Authorized Director,TRUE,732
+3881471095,Beena Hegde,Managing Director,TRUE,669
+3881471095,Kamala Menon,Director / Shareholder,FALSE,704
+3881471095,Mohit Biswas,Director / Shareholder,FALSE,663
+3881471095,Nilesh Ghosh,Director / Shareholder,FALSE,615
+3498617781,Lakshmi Agarwal,Managing Director,TRUE,770
+3498617781,Hemant Chatterjee,Authorized Director,TRUE,849
+3498617781,Shilpa Murthy,Director / Shareholder,FALSE,777
+3498617781,Bala Pandey,Director / Shareholder,FALSE,825
+3498617781,Vivek Khanna,Director / Shareholder,FALSE,875
+3498617781,Harish Das,Director / Shareholder,FALSE,873
+3498617781,Pallavi Chakraborty,Director / Shareholder,FALSE,897
+3498617781,Poonam Verma,Director / Shareholder,FALSE,816
+3498617781,Sudha Verma,Director / Shareholder,FALSE,694
+3763372463,Vikram Naidu,Managing Partner,TRUE,835
+3763372463,Sita Mishra,Partner,TRUE,622
+3763372463,Savita Shah,Partner,FALSE,815
+3111641620,Nilesh Banerjee,Managing Partner,TRUE,748
+3111641620,Deepa Hegde,Partner,TRUE,641
+3322158268,Padma Rajan,Managing Partner,TRUE,719
+3322158268,Sunita Kulkarni,Partner,TRUE,860
+3567899823,Dynamic Bose,Proprietor,TRUE,730
+3538639504,Anita Sen,Authorized Director,TRUE,777
+3538639504,Padma Roy,Authorized Director,TRUE,771
+3538639504,Geetha Gupta,Authorized Director,TRUE,833
+3538639504,Kamala Ghosh,Director / Shareholder,FALSE,886
+3538639504,Venkat Patel,Director / Shareholder,FALSE,771
+3386041130,Integrated Pillai,Proprietor,TRUE,743
+3828004187,Prakash Kapoor,Managing Director,TRUE,762
+3828004187,Padma Basu,Executive Director,TRUE,649
+3828004187,Seema Trivedi,Director / Shareholder,FALSE,590
+3828004187,Deepa Arora,Director / Shareholder,FALSE,681
+3849263579,Ajay Das,Authorized Director,TRUE,411
+3849263579,Bala Roy,Executive Director,TRUE,884
+3631067881,Priya Biswas,Executive Director,TRUE,578
+3631067881,Nisha Menon,Executive Director,TRUE,600
+3631067881,Sudha Mukherjee,Managing Director,TRUE,743
+3631067881,Sanjay Pillai,Director / Shareholder,FALSE,789
+3631067881,Rupa Hegde,Director / Shareholder,FALSE,856
+3631067881,Rajesh Sarkar,Director / Shareholder,FALSE,774
+3631067881,Padma Khanna,Director / Shareholder,FALSE,468
+3631067881,Rohit Tiwari,Director / Shareholder,FALSE,664
+3057976952,Progressive Murthy,Proprietor,TRUE,843
+3308534611,Usha Bhat,Managing Partner,TRUE,853
+3308534611,Nisha Basu,Partner,TRUE,742
+3308534611,Lakshmi Shukla,Partner,FALSE,708
+3308534611,Arun Patil,Partner,FALSE,807
+3308534611,Savita Sawant,Partner,FALSE,896
+3033936871,Priya Patil,Managing Partner,TRUE,726
+3033936871,Bala Ghosh,Partner,TRUE,760
+3033936871,Kamala Shukla,Partner,FALSE,841
+3033936871,Aarti Chakraborty,Partner,FALSE,780
+3033936871,Neha Shukla,Partner,FALSE,701
+3524063670,Divya Basu,Managing Director,TRUE,868
+3524063670,Vivek Bose,Executive Director,TRUE,688
+3748953871,Premier Tiwari,Proprietor,TRUE,609
+3627389569,Yogesh Mitra,Managing Partner,TRUE,873
+3627389569,Rohit Murthy,Partner,TRUE,605
+3627389569,Bala Shah,Partner,FALSE,768
+3627389569,Harish Pandey,Partner,FALSE,617
+3449113478,Priya Chandra,Managing Partner,TRUE,882
+3449113478,Pallavi Joshi,Partner,TRUE,650
+3449113478,Rahul Arora,Partner,FALSE,789
+3596826895,Pooja Biswas,Managing Director,TRUE,840
+3596826895,Girish Pandey,Executive Director,TRUE,343
+3596826895,Shyam Trivedi,Director / Shareholder,FALSE,719
+3035904795,Gopal Hegde,Executive Director,TRUE,479
+3035904795,Jyoti Verma,Authorized Director,TRUE,826
+3035904795,Neha Das,Executive Director,TRUE,748
+3035904795,Sunil Mukherjee,Director / Shareholder,FALSE,866
+3035904795,Vijay Gupta,Director / Shareholder,FALSE,739
+3035904795,Karthik Kapoor,Director / Shareholder,FALSE,819
+3899866479,Jyoti Dey,Managing Partner,TRUE,807
+3899866479,Manoj Biswas,Partner,TRUE,864
+3632345277,Nilesh Kulkarni,Authorized Director,TRUE,618
+3632345277,Vikram Desai,Managing Director,TRUE,681
+3632345277,Hemlata Sawant,Authorized Director,TRUE,707
+3632345277,Lakshmi Paul,Director / Shareholder,FALSE,777
+3125307461,National Pandey,Proprietor,TRUE,764
+3724449760,Girish Mitra,Managing Director,TRUE,695
+3724449760,Radha Gupta,Authorized Director,TRUE,887
+3724449760,Gopal Arora,Director / Shareholder,FALSE,826
+3724449760,Vikram Sen,Director / Shareholder,FALSE,808
+3525653568,Meena Kapoor,Managing Partner,TRUE,885
+3525653568,Rohit Bhat,Partner,TRUE,808
+3525653568,Smita Roy,Partner,FALSE,777
+3525653568,Beena Krishnan,Partner,FALSE,758
+3046643127,Girija Reddy,Managing Partner,TRUE,850
+3046643127,Bala Paul,Partner,TRUE,715
+3046643127,Girish Agarwal,Partner,FALSE,621
+3604371548,Rahul Chandra,Managing Partner,TRUE,633
+3604371548,Yogesh Paul,Partner,TRUE,897
+3604371548,Neha Sharma,Partner,FALSE,789
+3604371548,Padma Banerjee,Partner,FALSE,767
+3052240295,Divya Hegde,Managing Partner,TRUE,781
+3052240295,Usha Nair,Partner,TRUE,734
+3052240295,Santosh Patel,Partner,FALSE,643
+3687350628,Jyoti Menon,Managing Partner,TRUE,859
+3687350628,Rupa Nair,Partner,TRUE,756
+3687350628,Nirmala Patel,Partner,FALSE,630
+3687350628,Manju Sawant,Partner,FALSE,759
+3914338172,Mohan Naik,Executive Director,TRUE,610
+3914338172,Sunita Gupta,Executive Director,TRUE,702
+3914338172,Harish Dey,Director / Shareholder,FALSE,861
+3914338172,Gopal Khanna,Director / Shareholder,FALSE,884
+3914338172,Rashmi Sharma,Director / Shareholder,FALSE,713
+3914338172,Sunita Gowda,Director / Shareholder,FALSE,783
+3914338172,Nirmala Agarwal,Director / Shareholder,FALSE,719
+3914338172,Pallavi Rao,Director / Shareholder,FALSE,672
+3914338172,Anil Naidu,Director / Shareholder,FALSE,795
+3988548729,Ajay Das,Managing Director,TRUE,723
+3988548729,Sita Rao,Managing Director,TRUE,611
+3988548729,Ramesh Biswas,Director / Shareholder,FALSE,879
+3988548729,Aarti Bose,Director / Shareholder,FALSE,649
+3988548729,Lakshmi Paul,Director / Shareholder,FALSE,808
+3988548729,Hemlata Walia,Director / Shareholder,FALSE,866
+3988548729,Mohit Walia,Director / Shareholder,FALSE,730
+3800146058,Shilpa Shetty,Managing Partner,TRUE,710
+3800146058,Seema Roy,Partner,TRUE,647
+3800146058,Ajay Murthy,Partner,FALSE,806
+3800146058,Naresh Gowda,Partner,FALSE,899
+3257270495,Innovative Shetty,Proprietor,TRUE,822
+3743073485,Sudha Chatterjee,Executive Director,TRUE,795
+3743073485,Bala Yadav,Managing Director,TRUE,745
+3258517507,Yogesh Biswas,Executive Director,TRUE,729
+3258517507,Beena Banerjee,Managing Director,TRUE,782
+3258517507,Girish Chatterjee,Authorized Director,TRUE,889
+3258517507,Nilesh Mitra,Director / Shareholder,FALSE,794
+3258517507,Tanuja Trivedi,Director / Shareholder,FALSE,769
+3258517507,Shilpa Sarkar,Director / Shareholder,FALSE,892
+3258517507,Shilpa Biswas,Director / Shareholder,FALSE,848
+3258517507,Sunita Reddy,Director / Shareholder,FALSE,610
+3258517507,Nitin Mukherjee,Director / Shareholder,FALSE,733
+3017247887,Sanjay Roy,Authorized Director,TRUE,723
+3017247887,Naresh Ghosh,Managing Director,TRUE,715
+3017247887,Nilesh Naidu,Managing Director,TRUE,736
+3017247887,Priya Sen,Director / Shareholder,FALSE,638
+3017247887,Santosh Roy,Director / Shareholder,FALSE,687
+3017247887,Padma Murthy,Director / Shareholder,FALSE,717
+3704817633,Horizon Bose,Proprietor,TRUE,878
+3585819527,Poonam Biswas,Executive Director,TRUE,577
+3585819527,Seema Naik,Authorized Director,TRUE,888
+3585819527,Anil Gowda,Authorized Director,TRUE,744
+3585819527,Prakash Sen,Director / Shareholder,FALSE,751
+3585819527,Savita Dubey,Director / Shareholder,FALSE,652
+3283785217,Arjun Patel,Executive Director,TRUE,744
+3283785217,Pallavi Rajan,Executive Director,TRUE,376
+3283785217,Ganesh Ghosh,Managing Director,TRUE,812
+3283785217,Geetha Shah,Director / Shareholder,FALSE,746
+3283785217,Kamala Pandey,Director / Shareholder,FALSE,827
+3343237435,Rahul Mitra,Managing Partner,TRUE,632
+3343237435,Venkat Dey,Partner,TRUE,714
+3343237435,Sita Iyer,Partner,FALSE,864
+3343237435,Pooja Nair,Partner,FALSE,889
+3343237435,Sudha Sinha,Partner,FALSE,666
+3387085170,Apex Iyer,Proprietor,TRUE,894
+3389529301,Global Mishra,Proprietor,TRUE,619
+3260152695,Lakshmi Patil,Executive Director,TRUE,758
+3260152695,Neha Ghosh,Managing Director,TRUE,697
+3260152695,Harish Mukherjee,Executive Director,TRUE,739
+3260152695,Nitin Dubey,Director / Shareholder,FALSE,752
+3260152695,Saroja Naik,Director / Shareholder,FALSE,822
+3866507893,Vivek Sarkar,Managing Partner,TRUE,809
+3866507893,Anil Walia,Partner,TRUE,744
+3866507893,Deepa Banerjee,Partner,FALSE,770
+3763303930,Seema Nair,Executive Director,TRUE,739
+3763303930,Satish Naidu,Executive Director,TRUE,819
+3763303930,Vikram Shah,Director / Shareholder,FALSE,785
+3763303930,Aarti Murthy,Director / Shareholder,FALSE,633
+3763303930,Rahul Biswas,Director / Shareholder,FALSE,831
+3763303930,Arun Desai,Director / Shareholder,FALSE,796
+3763303930,Geetha Shetty,Director / Shareholder,FALSE,735
+3614503731,Vijay Paul,Executive Director,TRUE,734
+3614503731,Ashok Arora,Executive Director,TRUE,853
+3614503731,Shilpa Banerjee,Director / Shareholder,FALSE,681
+3614503731,Anita Krishnan,Director / Shareholder,FALSE,776
+3614503731,Mohit Khanna,Director / Shareholder,FALSE,630
+3614503731,Kavita Pandey,Director / Shareholder,FALSE,758
+3594600728,Rupa Sharma,Managing Partner,TRUE,356
+3594600728,Prakash Mukherjee,Partner,TRUE,827
+3594600728,Neha Chatterjee,Partner,FALSE,762
+3594600728,Rekha Kamath,Partner,FALSE,806
+3903939166,Sudha Chatterjee,Authorized Director,TRUE,744
+3903939166,Swati Walia,Executive Director,TRUE,873
+3903939166,Ganesh Bhat,Director / Shareholder,FALSE,819
+3903939166,Sunil Patel,Director / Shareholder,FALSE,838
+3662104854,Advanced Murthy,Proprietor,TRUE,781
+3340838296,Nirmala Walia,Managing Partner,TRUE,862
+3340838296,Prakash Bose,Partner,TRUE,771
+3340838296,Vimala Patel,Partner,FALSE,874
+3340838296,Savita Mishra,Partner,FALSE,879
+3340838296,Arun Banerjee,Partner,FALSE,801
+3655365067,Shilpa Rajan,Managing Partner,TRUE,617
+3655365067,Prakash Pandey,Partner,TRUE,776
+3655365067,Saroja Hegde,Partner,FALSE,758
+3655365067,Gopal Agarwal,Partner,FALSE,849
+3655365067,Ajay Basu,Partner,FALSE,864
+3117224394,Sudha Banerjee,Managing Partner,TRUE,860
+3117224394,Saroja Agarwal,Partner,TRUE,759
+3117224394,Seema Modi,Partner,FALSE,864
+3117224394,Prakash Khanna,Partner,FALSE,681
+3117224394,Rohit Patil,Partner,FALSE,781
+3695467230,Sunita Shetty,Managing Partner,TRUE,649
+3695467230,Neha Mitra,Partner,TRUE,858
+3695467230,Rupa Arora,Partner,FALSE,527
+3695467230,Rashmi Paul,Partner,FALSE,711
+3253717809,Rupa Pandey,Managing Partner,TRUE,854
+3253717809,Yogesh Chakraborty,Partner,TRUE,807
+3467578065,Premier Chandra,Proprietor,TRUE,731
+3181154558,Shyam Yadav,Managing Partner,TRUE,698
+3181154558,Rahul Arora,Partner,TRUE,688
+3181154558,Mohan Paul,Partner,FALSE,630
+3181154558,Nisha Mehta,Partner,FALSE,623
+3181154558,Sita Mitra,Partner,FALSE,816
+3829896890,Spectrum Krishnan,Proprietor,TRUE,752
+3899066292,Dinesh Murthy,Managing Partner,TRUE,711
+3899066292,Vimala Hegde,Partner,TRUE,741
+3899066292,Vikram Rajan,Partner,FALSE,641
+3899066292,Beena Ghosh,Partner,FALSE,710
+3899066292,Ramesh Gowda,Partner,FALSE,821
+3847735820,Ganesh Verma,Managing Partner,TRUE,776
+3847735820,Anita Chandra,Partner,TRUE,652
+3847735820,Rahul Bajaj,Partner,FALSE,517
+3911968964,Mohit Bose,Managing Director,TRUE,752
+3911968964,Venkat Shukla,Authorized Director,TRUE,609
+3911968964,Padma Sharma,Director / Shareholder,FALSE,835
+3911968964,Latha Krishnan,Director / Shareholder,FALSE,735
+3911968964,Sushma Bose,Director / Shareholder,FALSE,662
+3911968964,Mohit Nair,Director / Shareholder,FALSE,745
+3911968964,Sunil Arora,Director / Shareholder,FALSE,625
+3911968964,Tanuja Dey,Director / Shareholder,FALSE,352
+3765045132,Varsha Das,Executive Director,TRUE,564
+3765045132,Sushma Bajaj,Authorized Director,TRUE,859
+3765045132,Poonam Iyer,Director / Shareholder,FALSE,686
+3765045132,Nitin Biswas,Director / Shareholder,FALSE,727
+3765045132,Gopal Sinha,Director / Shareholder,FALSE,669
+3765045132,Ashok Singh,Director / Shareholder,FALSE,500
+3765045132,Anil Kulkarni,Director / Shareholder,FALSE,694
+3765045132,Gopal Mehta,Director / Shareholder,FALSE,300
+3612241244,Nitin Singh,Managing Partner,TRUE,763
+3612241244,Manju Paul,Partner,TRUE,800
+3494228798,Radha Dubey,Authorized Director,TRUE,708
+3494228798,Manoj Chakraborty,Authorized Director,TRUE,838
+3619231875,Usha Mehta,Managing Director,TRUE,615
+3619231875,Kavita Reddy,Authorized Director,TRUE,778
+3619231875,Rahul Walia,Director / Shareholder,FALSE,863
+3619231875,Santosh Shetty,Director / Shareholder,FALSE,832
+3619231875,Nisha Verma,Director / Shareholder,FALSE,565
+3619231875,Smita Sarkar,Director / Shareholder,FALSE,828
+3619231875,Meena Murthy,Director / Shareholder,FALSE,332
+3619231875,Manju Bajaj,Director / Shareholder,FALSE,611
+3087926299,Smita Patil,Authorized Director,TRUE,502
+3087926299,Tanuja Roy,Executive Director,TRUE,589
+3087926299,Meena Kumar,Authorized Director,TRUE,745
+3087926299,Ajay Singh,Director / Shareholder,FALSE,878
+3087926299,Nitin Chatterjee,Director / Shareholder,FALSE,892
+3087926299,Hemant Sinha,Director / Shareholder,FALSE,758
+3656292081,Pooja Sen,Authorized Director,TRUE,757
+3656292081,Pallavi Kulkarni,Managing Director,TRUE,571
+3656292081,Pooja Kumar,Executive Director,TRUE,696
+3656292081,Prakash Kamath,Director / Shareholder,FALSE,779
+3656292081,Latha Menon,Director / Shareholder,FALSE,721
+3090646529,Amit Kapoor,Managing Director,TRUE,716
+3090646529,Ravi Paul,Authorized Director,TRUE,781
+3090646529,Vimala Trivedi,Director / Shareholder,FALSE,646
+3090646529,Rohit Hegde,Director / Shareholder,FALSE,690
+3885010139,Saroja Sarkar,Managing Partner,TRUE,519
+3885010139,Prakash Patel,Partner,TRUE,599
+3885010139,Satish Chandra,Partner,FALSE,447
+3885010139,Vimala Das,Partner,FALSE,752
+3885010139,Rashmi Agarwal,Partner,FALSE,657
+3949605317,Shilpa Singh,Authorized Director,TRUE,766
+3949605317,Bala Pandey,Managing Director,TRUE,771
+3949605317,Padma Rajan,Director / Shareholder,FALSE,841
+3949605317,Savita Menon,Director / Shareholder,FALSE,831
+3949605317,Usha Arora,Director / Shareholder,FALSE,718
+3949605317,Girish Shah,Director / Shareholder,FALSE,758
+3842219022,Swati Biswas,Managing Partner,TRUE,689
+3842219022,Tanuja Trivedi,Partner,TRUE,398
+3842219022,Rakesh Iyer,Partner,FALSE,583
+3774861250,National Mishra,Proprietor,TRUE,706
+3355122710,Rashmi Shukla,Executive Director,TRUE,797
+3355122710,Radha Rao,Authorized Director,TRUE,608
+3355122710,Ravi Dey,Director / Shareholder,FALSE,847
+3355122710,Swati Dubey,Director / Shareholder,FALSE,840
+3355122710,Ashok Gowda,Director / Shareholder,FALSE,751
+3355122710,Smita Reddy,Director / Shareholder,FALSE,690
+3784869223,Savita Patil,Managing Partner,TRUE,782
+3784869223,Aarti Walia,Partner,TRUE,777
+3128246440,Rahul Basu,Managing Partner,TRUE,851
+3128246440,Ramesh Mitra,Partner,TRUE,831
+3128246440,Nilesh Walia,Partner,FALSE,838
+3128246440,Shilpa Reddy,Partner,FALSE,760
+3128246440,Latha Joshi,Partner,FALSE,773
+3741225575,Seema Dey,Managing Director,TRUE,600
+3741225575,Aarti Khanna,Authorized Director,TRUE,743
+3741225575,Meena Verma,Authorized Director,TRUE,684
+3741225575,Geetha Mitra,Director / Shareholder,FALSE,832
+3712925075,Prakash Yadav,Executive Director,TRUE,498
+3712925075,Vivek Pandey,Managing Director,TRUE,356
+3712925075,Rupa Murthy,Director / Shareholder,FALSE,753
+3360731227,Rakesh Bose,Managing Director,TRUE,677
+3360731227,Rashmi Das,Authorized Director,TRUE,745
+3182274451,Radha Pillai,Managing Partner,TRUE,682
+3182274451,Sita Biswas,Partner,TRUE,627
+3401832480,Spectrum Modi,Proprietor,TRUE,710
+3210626623,Innovative Sarkar,Proprietor,TRUE,650
+3078186312,Yogesh Gowda,Authorized Director,TRUE,706
+3078186312,Tarun Murthy,Authorized Director,TRUE,786
+3078186312,Nirmala Roy,Authorized Director,TRUE,719
+3078186312,Tarun Sarkar,Director / Shareholder,FALSE,337
+3078186312,Priya Trivedi,Director / Shareholder,FALSE,776
+3078186312,Anita Iyer,Director / Shareholder,FALSE,501
+3078186312,Padma Das,Director / Shareholder,FALSE,790
+3078186312,Hemlata Das,Director / Shareholder,FALSE,614
+3734302885,Vikram Bajaj,Authorized Director,TRUE,823
+3734302885,Seema Bhat,Authorized Director,TRUE,726
+3734302885,Shilpa Ghosh,Director / Shareholder,FALSE,813
+3734302885,Nilesh Shah,Director / Shareholder,FALSE,318
+3734302885,Geetha Mukherjee,Director / Shareholder,FALSE,728
+3734302885,Sita Chatterjee,Director / Shareholder,FALSE,820
+3734302885,Dinesh Modi,Director / Shareholder,FALSE,862
+3734302885,Neha Sinha,Director / Shareholder,FALSE,736
+4350408876,Modern Bhat,Proprietor,TRUE,749
+4125748264,Spectrum Agarwal,Proprietor,TRUE,732
+4629419535,Ravi Naidu,Managing Partner,TRUE,784
+4629419535,Nirmala Modi,Partner,TRUE,660
+4629419535,Manoj Desai,Partner,FALSE,776
+4629419535,Nitin Naidu,Partner,FALSE,664
+4629419535,Aarti Gupta,Partner,FALSE,757
+4905349098,Sunita Agarwal,Managing Director,TRUE,756
+4905349098,Sunil Roy,Managing Director,TRUE,458
+4210514481,Karthik Kumar,Authorized Director,TRUE,740
+4210514481,Tanuja Chandra,Executive Director,TRUE,738
+4817787751,Santosh Naidu,Executive Director,TRUE,738
+4817787751,Rupa Yadav,Executive Director,TRUE,718
+4414419644,Harish Sarkar,Managing Partner,TRUE,884
+4414419644,Ajay Shukla,Partner,TRUE,706
+4414419644,Bala Das,Partner,FALSE,605
+4730949952,Landmark Desai,Proprietor,TRUE,609
+4316292898,Arjun Dubey,Managing Partner,TRUE,714
+4316292898,Dinesh Joshi,Partner,TRUE,635
+4316292898,Sita Kulkarni,Partner,FALSE,880
+4316292898,Kavita Gowda,Partner,FALSE,724
+4316292898,Nitin Mishra,Partner,FALSE,776
+4517713575,Bala Menon,Managing Partner,TRUE,781
+4517713575,Anil Joshi,Partner,TRUE,714
+4517713575,Rupa Patel,Partner,FALSE,865
+4676209008,Smita Iyer,Managing Partner,TRUE,765
+4676209008,Rupa Sen,Partner,TRUE,657
+4676209008,Ramesh Murthy,Partner,FALSE,876
+4676209008,Sushma Iyer,Partner,FALSE,759
+4676209008,Satish Bajaj,Partner,FALSE,731
+4450564787,Velocity Shah,Proprietor,TRUE,891
+4046940052,Naresh Gowda,Managing Partner,TRUE,737
+4046940052,Neha Sen,Partner,TRUE,634
+4658013854,Jyoti Chatterjee,Managing Partner,TRUE,770
+4658013854,Hemlata Singh,Partner,TRUE,613
+4658013854,Shilpa Walia,Partner,FALSE,836
+4658013854,Ashok Modi,Partner,FALSE,843
+4658013854,Bala Dey,Partner,FALSE,650
+4532869411,Spectrum Patil,Proprietor,TRUE,798
+4113623515,Smita Rajan,Managing Partner,TRUE,740
+4113623515,Deepa Dubey,Partner,TRUE,865
+4113623515,Sita Iyer,Partner,FALSE,849
+4167604675,Sunil Gupta,Managing Partner,TRUE,741
+4167604675,Sushma Shukla,Partner,TRUE,744
+4167604675,Meena Rao,Partner,FALSE,854
+4167604675,Ashok Roy,Partner,FALSE,865
+4197646804,Hemlata Sawant,Managing Partner,TRUE,739
+4197646804,Hemant Arora,Partner,TRUE,807
+4197646804,Swati Kulkarni,Partner,FALSE,705
+4621907151,United Das,Proprietor,TRUE,715
+4017393013,Naresh Bhat,Managing Director,TRUE,786
+4017393013,Shyam Mukherjee,Executive Director,TRUE,884
+4017393013,Arun Joshi,Director / Shareholder,FALSE,528
+4017393013,Pallavi Chatterjee,Director / Shareholder,FALSE,691
+4017393013,Sushma Dubey,Director / Shareholder,FALSE,775
+4144593617,Premier Rao,Proprietor,TRUE,780
+4684358062,Kamala Sawant,Managing Partner,TRUE,757
+4684358062,Amit Rao,Partner,TRUE,761
+4008396932,Innovative Joshi,Proprietor,TRUE,784
+4300359044,Advanced Kulkarni,Proprietor,TRUE,828
+4758409529,Innovative Mitra,Proprietor,TRUE,793
+4373639715,Suresh Menon,Authorized Director,TRUE,663
+4373639715,Vikram Arora,Managing Director,TRUE,717
+4373639715,Girish Shah,Director / Shareholder,FALSE,654
+4373639715,Saroja Shetty,Director / Shareholder,FALSE,868
+4373639715,Dinesh Das,Director / Shareholder,FALSE,700
+4373639715,Poonam Gupta,Director / Shareholder,FALSE,655
+4373639715,Varsha Mitra,Director / Shareholder,FALSE,817
+4808668821,Shilpa Kumar,Managing Partner,TRUE,779
+4808668821,Pooja Khanna,Partner,TRUE,664
+4808668821,Tarun Kumar,Partner,FALSE,890
+4808668821,Sita Dubey,Partner,FALSE,777
+4808668821,Arjun Pillai,Partner,FALSE,376
+4344452601,Dynamic Patil,Proprietor,TRUE,722
+4234614038,Priya Mukherjee,Managing Partner,TRUE,724
+4234614038,Kavita Paul,Partner,TRUE,846
+4234614038,Pooja Krishnan,Partner,FALSE,810
+4234614038,Rajesh Krishnan,Partner,FALSE,315
+4234614038,Naresh Paul,Partner,FALSE,883
+4762099599,United Chandra,Proprietor,TRUE,724
+4179403158,Mohan Gowda,Managing Partner,TRUE,328
+4179403158,Arjun Gowda,Partner,TRUE,751
+4179403158,Rekha Modi,Partner,FALSE,847
+4942988708,Horizon Patil,Proprietor,TRUE,891
+4468702799,Bharat Sharma,Proprietor,TRUE,547
+4306722084,Bharat Walia,Proprietor,TRUE,841
+4311451505,Nitin Sharma,Managing Director,TRUE,698
+4311451505,Naresh Pillai,Managing Director,TRUE,752
+4311451505,Hemlata Arora,Managing Director,TRUE,802
+4311451505,Sunil Pillai,Director / Shareholder,FALSE,660
+4311451505,Latha Joshi,Director / Shareholder,FALSE,776
+4311451505,Lakshmi Nair,Director / Shareholder,FALSE,822
+4274107310,Rashmi Kapoor,Managing Partner,TRUE,672
+4274107310,Arun Rajan,Partner,TRUE,741
+4274107310,Nitin Patel,Partner,FALSE,626
+4274107310,Ramesh Chandra,Partner,FALSE,347
+4274107310,Aarti Krishnan,Partner,FALSE,603
+4520920280,Geetha Sen,Executive Director,TRUE,809
+4520920280,Varsha Mukherjee,Authorized Director,TRUE,867
+4520920280,Ravi Rajan,Director / Shareholder,FALSE,752
+4204447625,National Ghosh,Proprietor,TRUE,860
+4710980971,Nitin Walia,Managing Partner,TRUE,705
+4710980971,Sunil Gowda,Partner,TRUE,830
+4710980971,Varsha Kumar,Partner,FALSE,468
+4710980971,Rekha Rajan,Partner,FALSE,688
+4359390173,Kamala Sawant,Managing Partner,TRUE,758
+4359390173,Rohit Murthy,Partner,TRUE,604
+4181120232,Girish Kulkarni,Managing Partner,TRUE,424
+4181120232,Ramesh Gupta,Partner,TRUE,543
+4181120232,Hemlata Rao,Partner,FALSE,691
+4181120232,Tanuja Hegde,Partner,FALSE,720
+4072778233,Savita Verma,Managing Partner,TRUE,682
+4072778233,Rekha Naidu,Partner,TRUE,714
+4072778233,Yogesh Gupta,Partner,FALSE,760
+4072778233,Poonam Rajan,Partner,FALSE,741
+4072778233,Manoj Shetty,Partner,FALSE,867
+4862048850,National Mitra,Proprietor,TRUE,767
+4848647020,Shilpa Banerjee,Managing Partner,TRUE,730
+4848647020,Dinesh Modi,Partner,TRUE,422
+4903667629,Advanced Sarkar,Proprietor,TRUE,838
+4362599635,Santosh Kulkarni,Managing Partner,TRUE,797
+4362599635,Smita Biswas,Partner,TRUE,887
+4639711354,Greenfield Sawant,Proprietor,TRUE,719
+4706922977,Dynamic Khanna,Proprietor,TRUE,829
+4732932869,Divya Shetty,Managing Partner,TRUE,557
+4732932869,Pooja Sen,Partner,TRUE,766
+4732932869,Ramesh Kamath,Partner,FALSE,754
+4425066911,Greenfield Patel,Proprietor,TRUE,840
+4894969726,Sterling Murthy,Proprietor,TRUE,704
+4594326959,Mohan Patel,Managing Partner,TRUE,895
+4594326959,Deepa Reddy,Partner,TRUE,731
+4594326959,Hemlata Patil,Partner,FALSE,822
+4594326959,Rajesh Dey,Partner,FALSE,767
+4594326959,Hemlata Naik,Partner,FALSE,846
+4060720315,Pioneer Sen,Proprietor,TRUE,722
+4187870645,Poonam Bose,Managing Partner,TRUE,691
+4187870645,Swati Yadav,Partner,TRUE,511
+4006578118,Horizon Murthy,Proprietor,TRUE,668
+4605919292,Horizon Tiwari,Proprietor,TRUE,851
+4158708263,Mohan Sarkar,Managing Partner,TRUE,619
+4158708263,Sudha Kamath,Partner,TRUE,601
+4158708263,Shilpa Shah,Partner,FALSE,603
+4642384126,Sunrise Basu,Proprietor,TRUE,860
+4222442652,National Bhat,Proprietor,TRUE,700
+4132612989,Spectrum Shukla,Proprietor,TRUE,346
+4772893235,Radha Modi,Authorized Director,TRUE,738
+4772893235,Radha Reddy,Managing Director,TRUE,707
+4772893235,Anita Rao,Director / Shareholder,FALSE,886
+4772893235,Usha Mitra,Director / Shareholder,FALSE,798
+4772893235,Sita Desai,Director / Shareholder,FALSE,750
+4772893235,Beena Singh,Director / Shareholder,FALSE,786
+4772893235,Kamala Nair,Director / Shareholder,FALSE,756
+4772893235,Geetha Patel,Director / Shareholder,FALSE,880
+4023193630,Sita Sinha,Managing Partner,TRUE,797
+4023193630,Seema Sawant,Partner,TRUE,820
+4023193630,Dinesh Pillai,Partner,FALSE,765
+4415592686,Kavita Das,Managing Partner,TRUE,737
+4415592686,Anil Walia,Partner,TRUE,859
+4415592686,Harish Dey,Partner,FALSE,736
+4756009935,National Patil,Proprietor,TRUE,840
+4683175803,Priya Sarkar,Managing Partner,TRUE,851
+4683175803,Sunil Modi,Partner,TRUE,710
+4683175803,Beena Gowda,Partner,FALSE,703
+4683175803,Ajay Mukherjee,Partner,FALSE,634
+4919865650,Tarun Roy,Managing Partner,TRUE,761
+4919865650,Arun Gupta,Partner,TRUE,703
+4919865650,Sanjay Das,Partner,FALSE,813
+4101715214,Spectrum Rajan,Proprietor,TRUE,737
+4771749399,Smita Dubey,Executive Director,TRUE,869
+4771749399,Divya Menon,Managing Director,TRUE,897
+4771749399,Lakshmi Shah,Director / Shareholder,FALSE,806
+4689862128,Spectrum Bhat,Proprietor,TRUE,645
+4778682837,Kavita Joshi,Authorized Director,TRUE,794
+4778682837,Ashok Rao,Managing Director,TRUE,462
+4778682837,Santosh Sinha,Executive Director,TRUE,712
+4778682837,Vivek Desai,Director / Shareholder,FALSE,809
+4778682837,Tanuja Verma,Director / Shareholder,FALSE,892
+4778682837,Nilesh Tiwari,Director / Shareholder,FALSE,672
+4778682837,Vivek Joshi,Director / Shareholder,FALSE,776
+4778682837,Naresh Shukla,Director / Shareholder,FALSE,872
+4054244142,Girish Patil,Managing Partner,TRUE,638
+4054244142,Saroja Sawant,Partner,TRUE,615
+4487396340,Savita Dubey,Managing Director,TRUE,644
+4487396340,Girish Murthy,Authorized Director,TRUE,747
+4487396340,Pooja Nair,Director / Shareholder,FALSE,601
+4487396340,Gopal Rajan,Director / Shareholder,FALSE,816
+4487396340,Rupa Sen,Director / Shareholder,FALSE,617
+4487396340,Shyam Arora,Director / Shareholder,FALSE,602
+4487396340,Geetha Murthy,Director / Shareholder,FALSE,684
+4476698043,Landmark Sen,Proprietor,TRUE,855
+4599593619,Horizon Chandra,Proprietor,TRUE,831
+4317136382,Pallavi Trivedi,Managing Partner,TRUE,753
+4317136382,Sita Chatterjee,Partner,TRUE,805
+4317136382,Saroja Patil,Partner,FALSE,748
+4317136382,Prakash Mishra,Partner,FALSE,758
+4233978147,Varsha Kumar,Managing Partner,TRUE,668
+4233978147,Amit Desai,Partner,TRUE,835
+4233978147,Sushma Biswas,Partner,FALSE,491
+4866788803,Smita Menon,Managing Partner,TRUE,714
+4866788803,Venkat Reddy,Partner,TRUE,630
+4866788803,Varsha Patel,Partner,FALSE,680
+4049831371,Premier Rajan,Proprietor,TRUE,765
+4819738348,Jyoti Patel,Managing Partner,TRUE,620
+4819738348,Kavita Biswas,Partner,TRUE,572
+4819738348,Rajesh Chandra,Partner,FALSE,898
+4819738348,Nisha Mitra,Partner,FALSE,891
+4837225085,Integrated Shukla,Proprietor,TRUE,654
+4863429083,Advanced Sawant,Proprietor,TRUE,885
+4565241991,Anil Shah,Managing Partner,TRUE,793
+4565241991,Hemant Modi,Partner,TRUE,744
+4565241991,Hemlata Naidu,Partner,FALSE,751
+4110965026,Shree Das,Proprietor,TRUE,670
+4889445214,Modern Gowda,Proprietor,TRUE,807
+4898943826,Geetha Bhat,Managing Partner,TRUE,658
+4898943826,Sunil Yadav,Partner,TRUE,843
+4094873957,Integrated Sawant,Proprietor,TRUE,759
+4639096384,Nirmala Das,Managing Partner,TRUE,854
+4639096384,Ashok Mitra,Partner,TRUE,816
+4639096384,Vikram Arora,Partner,FALSE,854
+4639096384,Divya Basu,Partner,FALSE,836
+4240751452,Savita Rajan,Managing Partner,TRUE,856
+4240751452,Rohit Chatterjee,Partner,TRUE,813
+4007985747,Bala Naik,Managing Partner,TRUE,723
+4007985747,Bala Arora,Partner,TRUE,742
+4007985747,Dinesh Shah,Partner,FALSE,766
+4007985747,Jyoti Bhat,Partner,FALSE,738
+4703122038,Horizon Sarkar,Proprietor,TRUE,729
+4646553446,Rashmi Sen,Managing Partner,TRUE,741
+4646553446,Ganesh Bajaj,Partner,TRUE,842
+4646553446,Ashok Arora,Partner,FALSE,778
+4646553446,Prakash Ghosh,Partner,FALSE,751
+4646553446,Vivek Naik,Partner,FALSE,673
+4637872218,Rajesh Kamath,Managing Partner,TRUE,306
+4637872218,Naresh Roy,Partner,TRUE,756
+4637872218,Satish Rao,Partner,FALSE,845
+4637872218,Jyoti Yadav,Partner,FALSE,774
+4709387097,Integrated Hegde,Proprietor,TRUE,811
+4004728623,Satish Bose,Authorized Director,TRUE,474
+4004728623,Rohit Sharma,Authorized Director,TRUE,766
+4004728623,Hemant Walia,Executive Director,TRUE,685
+4004728623,Hemlata Singh,Director / Shareholder,FALSE,754
+4004728623,Sushma Krishnan,Director / Shareholder,FALSE,557
+4004728623,Vivek Dey,Director / Shareholder,FALSE,848
+4004728623,Manoj Iyer,Director / Shareholder,FALSE,838
+4004728623,Venkat Chatterjee,Director / Shareholder,FALSE,885
+4616757757,Integrated Banerjee,Proprietor,TRUE,752
+4097088051,Arun Mukherjee,Managing Partner,TRUE,738
+4097088051,Ajay Singh,Partner,TRUE,608
+4097088051,Geetha Walia,Partner,FALSE,805
+4097088051,Gopal Pandey,Partner,FALSE,622
+4097088051,Jyoti Tiwari,Partner,FALSE,728
+4365607508,Priya Shah,Managing Partner,TRUE,857
+4365607508,Yogesh Gupta,Partner,TRUE,753
+4365607508,Sushma Kapoor,Partner,FALSE,815
+4365607508,Padma Sinha,Partner,FALSE,859
+4114954004,Dynamic Shukla,Proprietor,TRUE,726
+4296740875,Global Shukla,Proprietor,TRUE,818
+4020117960,Rohit Khanna,Managing Partner,TRUE,661
+4020117960,Seema Kapoor,Partner,TRUE,830
+4292031205,Neha Rajan,Managing Partner,TRUE,649
+4292031205,Ashok Bajaj,Partner,TRUE,742
+4292031205,Smita Singh,Partner,FALSE,608
+4292031205,Nitin Menon,Partner,FALSE,791
+4292031205,Neha Iyer,Partner,FALSE,748
+4982724803,Suresh Menon,Managing Partner,TRUE,679
+4982724803,Anita Menon,Partner,TRUE,739
+4681649732,Innovative Chatterjee,Proprietor,TRUE,660
+4640873220,Dynamic Walia,Proprietor,TRUE,731
+4066073692,National Patil,Proprietor,TRUE,859
+4988827627,Savita Naidu,Executive Director,TRUE,683
+4988827627,Priya Krishnan,Executive Director,TRUE,890
+4988827627,Geetha Verma,Director / Shareholder,FALSE,708
+4988827627,Venkat Kumar,Director / Shareholder,FALSE,690
+4988827627,Shilpa Roy,Director / Shareholder,FALSE,604
+4988827627,Mohan Krishnan,Director / Shareholder,FALSE,617
+4988827627,Varsha Joshi,Director / Shareholder,FALSE,848
+4988827627,Yogesh Gowda,Director / Shareholder,FALSE,845
+4834793289,Nisha Shah,Managing Director,TRUE,792
+4834793289,Pooja Das,Authorized Director,TRUE,324
+4834793289,Ramesh Trivedi,Managing Director,TRUE,641
+4834793289,Yogesh Sharma,Director / Shareholder,FALSE,812
+4892159985,Sunrise Gupta,Proprietor,TRUE,796
+4555427926,Bharat Sawant,Proprietor,TRUE,715
+4290061545,Bala Das,Managing Partner,TRUE,861
+4290061545,Pallavi Bose,Partner,TRUE,694
+4290061545,Manoj Shukla,Partner,FALSE,748
+4290061545,Pooja Bhat,Partner,FALSE,761
+4521635173,Rekha Mishra,Managing Partner,TRUE,802
+4521635173,Tarun Naik,Partner,TRUE,807
+4521635173,Poonam Nair,Partner,FALSE,660
+4068451854,Modern Banerjee,Proprietor,TRUE,741
+4602346964,Anita Sawant,Managing Partner,TRUE,353
+4602346964,Dinesh Sarkar,Partner,TRUE,524
+4585944800,Nilesh Tiwari,Managing Partner,TRUE,661
+4585944800,Jyoti Hegde,Partner,TRUE,761
+4585944800,Rajesh Hegde,Partner,FALSE,758
+4697125866,Neha Mehta,Managing Partner,TRUE,853
+4697125866,Harish Mishra,Partner,TRUE,888
+4697125866,Poonam Basu,Partner,FALSE,786
+4906041404,Meena Das,Managing Partner,TRUE,679
+4906041404,Padma Shetty,Partner,TRUE,729
+4906041404,Rahul Mukherjee,Partner,FALSE,889
+4991920408,Varsha Sen,Managing Partner,TRUE,805
+4991920408,Rashmi Gupta,Partner,TRUE,780
+4356904275,Velocity Kamath,Proprietor,TRUE,829
+4237233360,Rashmi Pillai,Authorized Director,TRUE,790
+4237233360,Nirmala Mishra,Authorized Director,TRUE,760
+4237233360,Sanjay Singh,Executive Director,TRUE,586
+4237233360,Rashmi Gowda,Director / Shareholder,FALSE,702
+4237233360,Girija Roy,Director / Shareholder,FALSE,747
+4237233360,Dinesh Chakraborty,Director / Shareholder,FALSE,655
+4100229749,Venkat Arora,Managing Partner,TRUE,620
+4100229749,Gopal Sarkar,Partner,TRUE,402
+4100229749,Vivek Nair,Partner,FALSE,827
+4276090846,United Basu,Proprietor,TRUE,837
+4964271400,Usha Bhat,Executive Director,TRUE,889
+4964271400,Ramesh Kulkarni,Authorized Director,TRUE,654
+4964271400,Tarun Kapoor,Managing Director,TRUE,896
+4964271400,Venkat Trivedi,Director / Shareholder,FALSE,877
+4964271400,Rekha Mishra,Director / Shareholder,FALSE,729
+4964271400,Rakesh Dey,Director / Shareholder,FALSE,729
+4964271400,Prakash Yadav,Director / Shareholder,FALSE,719
+4964271400,Gopal Chandra,Director / Shareholder,FALSE,735
+4134006962,Sunrise Banerjee,Proprietor,TRUE,300
+4057881069,Advanced Mehta,Proprietor,TRUE,716
+4077061699,Harish Biswas,Managing Partner,TRUE,769
+4077061699,Sanjay Walia,Partner,TRUE,803
+4077061699,Vivek Shukla,Partner,FALSE,812
+4280070873,Landmark Sawant,Proprietor,TRUE,781
+4177271793,Bala Mehta,Managing Partner,TRUE,874
+4177271793,Vivek Pandey,Partner,TRUE,803
+4788171995,Kamala Kapoor,Managing Partner,TRUE,770
+4788171995,Jyoti Shetty,Partner,TRUE,802
+4788171995,Karthik Shah,Partner,FALSE,627
+4757244696,Saroja Yadav,Managing Partner,TRUE,640
+4757244696,Hemant Iyer,Partner,TRUE,841
+4662714371,Advanced Trivedi,Proprietor,TRUE,772
+4856713333,Pooja Kamath,Executive Director,TRUE,462
+4856713333,Dinesh Kumar,Executive Director,TRUE,706
+4856713333,Gopal Verma,Authorized Director,TRUE,572
+4856713333,Rahul Sinha,Director / Shareholder,FALSE,761
+4773903353,Integrated Hegde,Proprietor,TRUE,730
+4426008740,Global Basu,Proprietor,TRUE,849
+4451925816,Tanuja Menon,Managing Partner,TRUE,688
+4451925816,Sanjay Ghosh,Partner,TRUE,682
+4404263376,Global Shetty,Proprietor,TRUE,877
+4443176413,Velocity Modi,Proprietor,TRUE,761
+4572213406,Premier Gowda,Proprietor,TRUE,798
+4537658241,Reliable Rajan,Proprietor,TRUE,541
+4443536287,Modern Mishra,Proprietor,TRUE,781
+4750339658,Suresh Nair,Managing Partner,TRUE,829
+4750339658,Rekha Patel,Partner,TRUE,727
+4750339658,Vijay Dey,Partner,FALSE,820
+4750339658,Yogesh Yadav,Partner,FALSE,653
+4750339658,Rajesh Agarwal,Partner,FALSE,638
+4821873853,Shree Mitra,Proprietor,TRUE,788
+4516653607,Dynamic Banerjee,Proprietor,TRUE,680
+4670866620,Global Mukherjee,Proprietor,TRUE,630
+4724271535,Rupa Menon,Managing Partner,TRUE,877
+4724271535,Divya Pillai,Partner,TRUE,718
+4724271535,Vijay Sharma,Partner,FALSE,879
+4350744737,Hemlata Krishnan,Managing Partner,TRUE,849
+4350744737,Smita Chandra,Partner,TRUE,463
+4952385705,Sterling Singh,Proprietor,TRUE,853
+4859752298,Global Chakraborty,Proprietor,TRUE,729
+4928348000,Sanjay Pandey,Managing Partner,TRUE,713
+4928348000,Arjun Hegde,Partner,TRUE,871
+4928348000,Nirmala Khanna,Partner,FALSE,846
+4928348000,Harish Reddy,Partner,FALSE,826
+4481277719,Vimala Hegde,Authorized Director,TRUE,621
+4481277719,Naresh Sawant,Managing Director,TRUE,718
+4481277719,Harish Bajaj,Director / Shareholder,FALSE,800
+4440543038,Jyoti Tiwari,Managing Director,TRUE,896
+4440543038,Usha Mukherjee,Authorized Director,TRUE,736
+4440543038,Divya Gupta,Director / Shareholder,FALSE,871
+4440543038,Nisha Dubey,Director / Shareholder,FALSE,738
+4440543038,Kavita Iyer,Director / Shareholder,FALSE,688
+4440543038,Tarun Desai,Director / Shareholder,FALSE,665
+4532840827,Santosh Das,Managing Partner,TRUE,828
+4532840827,Tarun Modi,Partner,TRUE,719
+4532840827,Rupa Modi,Partner,FALSE,790
+4805370851,Harish Desai,Authorized Director,TRUE,853
+4805370851,Sunita Sen,Authorized Director,TRUE,638
+4805370851,Sunil Chandra,Authorized Director,TRUE,629
+4805370851,Seema Pillai,Director / Shareholder,FALSE,866
+4473028063,Kamala Sarkar,Managing Partner,TRUE,867
+4473028063,Santosh Nair,Partner,TRUE,888
+4473028063,Mohit Biswas,Partner,FALSE,410
+4473028063,Usha Sawant,Partner,FALSE,747
+4473028063,Pooja Modi,Partner,FALSE,768
+4902218187,Global Das,Proprietor,TRUE,848
+4097253986,Greenfield Singh,Proprietor,TRUE,789
+4742704860,Dynamic Paul,Proprietor,TRUE,746
+4511881293,Suresh Gowda,Managing Director,TRUE,695
+4511881293,Seema Shetty,Managing Director,TRUE,853
+4511881293,Poonam Roy,Managing Director,TRUE,816
+4511881293,Swati Singh,Director / Shareholder,FALSE,821
+4511881293,Beena Kapoor,Director / Shareholder,FALSE,643
+4511881293,Savita Joshi,Director / Shareholder,FALSE,787
+4146753591,Shyam Naik,Managing Partner,TRUE,888
+4146753591,Rekha Banerjee,Partner,TRUE,712
+4146753591,Tanuja Naik,Partner,FALSE,860
+4146753591,Gopal Dey,Partner,FALSE,705
+4958196708,Landmark Kamath,Proprietor,TRUE,719
+4476299598,Aarti Pillai,Executive Director,TRUE,700
+4476299598,Nirmala Sawant,Managing Director,TRUE,664
+4476299598,Amit Pandey,Director / Shareholder,FALSE,787
+5436513476,Rohit Gowda,Authorized Director,TRUE,727
+5436513476,Santosh Singh,Executive Director,TRUE,878
+5436513476,Sanjay Agarwal,Director / Shareholder,FALSE,837
+5436513476,Kavita Desai,Director / Shareholder,FALSE,672
+5436513476,Suresh Gowda,Director / Shareholder,FALSE,658
+5436513476,Shilpa Shukla,Director / Shareholder,FALSE,827
+5436513476,Vimala Paul,Director / Shareholder,FALSE,878
+5436513476,Radha Dubey,Director / Shareholder,FALSE,790
+5436513476,Geetha Mitra,Director / Shareholder,FALSE,630
+5538742448,Vikram Patil,Executive Director,TRUE,686
+5538742448,Satish Krishnan,Authorized Director,TRUE,502
+5538742448,Latha Murthy,Director / Shareholder,FALSE,864
+5538742448,Ashok Gowda,Director / Shareholder,FALSE,841
+5538742448,Tarun Shah,Director / Shareholder,FALSE,744
+5538742448,Pallavi Rajan,Director / Shareholder,FALSE,748
+5431643715,Smita Ghosh,Managing Partner,TRUE,890
+5431643715,Pallavi Shah,Partner,TRUE,785
+5425319735,Vivek Roy,Managing Partner,TRUE,367
+5425319735,Geetha Kumar,Partner,TRUE,829
+5425319735,Venkat Patil,Partner,FALSE,859
+5286340451,Harish Gupta,Managing Partner,TRUE,664
+5286340451,Vimala Arora,Partner,TRUE,750
+5343975655,Tanuja Chakraborty,Managing Director,TRUE,728
+5343975655,Hemant Agarwal,Managing Director,TRUE,628
+5343975655,Harish Mishra,Managing Director,TRUE,887
+5343975655,Nitin Joshi,Director / Shareholder,FALSE,809
+5343975655,Sunil Modi,Director / Shareholder,FALSE,894
+5343975655,Sita Roy,Director / Shareholder,FALSE,771
+5343975655,Rekha Dubey,Director / Shareholder,FALSE,703
+5551488506,Vijay Sen,Managing Director,TRUE,741
+5551488506,Mohan Chakraborty,Executive Director,TRUE,758
+5237548830,Neha Dubey,Managing Director,TRUE,729
+5237548830,Vikram Bose,Managing Director,TRUE,738
+5237548830,Rupa Desai,Director / Shareholder,FALSE,807
+5237548830,Shilpa Bajaj,Director / Shareholder,FALSE,700
+5237548830,Vijay Rao,Director / Shareholder,FALSE,623
+5237548830,Saroja Yadav,Director / Shareholder,FALSE,865
+5237548830,Swati Naik,Director / Shareholder,FALSE,772
+5237548830,Jyoti Agarwal,Director / Shareholder,FALSE,644
+5237548830,Nitin Mitra,Director / Shareholder,FALSE,486
+5178372810,Nisha Pillai,Authorized Director,TRUE,877
+5178372810,Geetha Singh,Authorized Director,TRUE,824
+5178372810,Neha Roy,Director / Shareholder,FALSE,393
+5178372810,Sunita Mishra,Director / Shareholder,FALSE,836
+5178372810,Ajay Gupta,Director / Shareholder,FALSE,852
+5178372810,Tarun Sen,Director / Shareholder,FALSE,790
+5178372810,Mohan Das,Director / Shareholder,FALSE,660
+5178372810,Sunita Bhat,Director / Shareholder,FALSE,671
+5178372810,Hemant Nair,Director / Shareholder,FALSE,848
+5178372810,Dinesh Mehta,Director / Shareholder,FALSE,768
+5759842967,Rakesh Rao,Managing Director,TRUE,838
+5759842967,Saroja Gowda,Managing Director,TRUE,841
+5759842967,Hemant Singh,Executive Director,TRUE,686
+5759842967,Girish Bhat,Director / Shareholder,FALSE,684
+5759842967,Usha Chandra,Director / Shareholder,FALSE,807
+5759842967,Savita Banerjee,Director / Shareholder,FALSE,330
+5759842967,Tarun Kapoor,Director / Shareholder,FALSE,716
+5759842967,Nisha Paul,Director / Shareholder,FALSE,697
+5759842967,Padma Iyer,Director / Shareholder,FALSE,820
+5759842967,Latha Verma,Director / Shareholder,FALSE,677
+5188868131,Sushma Sen,Authorized Director,TRUE,648
+5188868131,Swati Dubey,Executive Director,TRUE,725
+5188868131,Rashmi Banerjee,Director / Shareholder,FALSE,739
+5188868131,Sushma Banerjee,Director / Shareholder,FALSE,658
+5188868131,Vijay Kulkarni,Director / Shareholder,FALSE,825
+5188868131,Neha Yadav,Director / Shareholder,FALSE,800
+5180546906,Rohit Sen,Executive Director,TRUE,726
+5180546906,Prakash Banerjee,Authorized Director,TRUE,875
+5180546906,Priya Rao,Director / Shareholder,FALSE,811
+5180546906,Girish Walia,Director / Shareholder,FALSE,873
+5180546906,Ashok Biswas,Director / Shareholder,FALSE,420
+5365476659,Manoj Banerjee,Authorized Director,TRUE,847
+5365476659,Kavita Chatterjee,Executive Director,TRUE,748
+5365476659,Divya Roy,Authorized Director,TRUE,786
+5365476659,Beena Sarkar,Director / Shareholder,FALSE,610
+5543486071,Latha Ghosh,Managing Director,TRUE,870
+5543486071,Rahul Bajaj,Authorized Director,TRUE,884
+5543486071,Nilesh Mehta,Executive Director,TRUE,704
+5543486071,Venkat Banerjee,Director / Shareholder,FALSE,719
+5543486071,Manju Nair,Director / Shareholder,FALSE,775
+5543486071,Deepa Shetty,Director / Shareholder,FALSE,872
+5543486071,Manoj Basu,Director / Shareholder,FALSE,900
+5543486071,Shyam Mitra,Director / Shareholder,FALSE,825
+5543486071,Dinesh Murthy,Director / Shareholder,FALSE,708
+5543486071,Prakash Bose,Director / Shareholder,FALSE,765
+5442578049,Venkat Arora,Managing Director,TRUE,894
+5442578049,Anita Paul,Managing Director,TRUE,774
+5442578049,Latha Shetty,Managing Director,TRUE,358
+5442578049,Dinesh Sarkar,Director / Shareholder,FALSE,607
+5442578049,Yogesh Sinha,Director / Shareholder,FALSE,726
+5442578049,Beena Ghosh,Director / Shareholder,FALSE,739
+5748175077,Swati Kulkarni,Managing Partner,TRUE,734
+5748175077,Ramesh Patil,Partner,TRUE,643
+5748175077,Priya Sawant,Partner,FALSE,842
+5748175077,Neha Dubey,Partner,FALSE,754
+5748175077,Kavita Shukla,Partner,FALSE,745
+5373283747,Priya Kapoor,Authorized Director,TRUE,870
+5373283747,Nirmala Paul,Managing Director,TRUE,631
+5373283747,Padma Mehta,Authorized Director,TRUE,728
+5373283747,Hemant Bajaj,Director / Shareholder,FALSE,826
+5373283747,Nisha Pandey,Director / Shareholder,FALSE,721
+5373283747,Venkat Singh,Director / Shareholder,FALSE,725
+5373283747,Sita Patel,Director / Shareholder,FALSE,853
+5373283747,Ganesh Rao,Director / Shareholder,FALSE,655
+5731985688,Pooja Chatterjee,Authorized Director,TRUE,791
+5731985688,Anita Gowda,Executive Director,TRUE,821
+5731985688,Sanjay Sen,Director / Shareholder,FALSE,701
+5731985688,Pooja Bajaj,Director / Shareholder,FALSE,831
+5731985688,Mohit Bose,Director / Shareholder,FALSE,835
+5731985688,Nirmala Biswas,Director / Shareholder,FALSE,572
+5731985688,Jyoti Singh,Director / Shareholder,FALSE,854
+5731985688,Amit Ghosh,Director / Shareholder,FALSE,849
+5731985688,Tarun Nair,Director / Shareholder,FALSE,757
+5234403037,Rajesh Pandey,Managing Partner,TRUE,857
+5234403037,Priya Mehta,Partner,TRUE,835
+5234403037,Kamala Kumar,Partner,FALSE,743
+5867766007,Sanjay Murthy,Executive Director,TRUE,760
+5867766007,Anil Gowda,Executive Director,TRUE,757
+5867766007,Harish Patil,Director / Shareholder,FALSE,828
+5867766007,Prakash Singh,Director / Shareholder,FALSE,793
+5867766007,Geetha Sharma,Director / Shareholder,FALSE,786
+5869034186,Radha Desai,Authorized Director,TRUE,796
+5869034186,Vivek Gupta,Executive Director,TRUE,723
+5869034186,Anil Pillai,Director / Shareholder,FALSE,837
+5596408690,Rakesh Bajaj,Executive Director,TRUE,717
+5596408690,Sudha Hegde,Managing Director,TRUE,816
+5596408690,Sushma Kapoor,Director / Shareholder,FALSE,641
+5596408690,Karthik Chandra,Director / Shareholder,FALSE,897
+5596408690,Ashok Dey,Director / Shareholder,FALSE,878
+5664553193,Rajesh Bhat,Managing Partner,TRUE,653
+5664553193,Satish Agarwal,Partner,TRUE,847
+5499404223,Sunil Sarkar,Executive Director,TRUE,813
+5499404223,Rajesh Shukla,Authorized Director,TRUE,725
+5499404223,Pooja Joshi,Director / Shareholder,FALSE,771
+5499404223,Girija Sen,Director / Shareholder,FALSE,703
+5499404223,Ganesh Sawant,Director / Shareholder,FALSE,811
+5499404223,Varsha Dubey,Director / Shareholder,FALSE,774
+5499404223,Rajesh Pandey,Director / Shareholder,FALSE,763
+5499404223,Radha Desai,Director / Shareholder,FALSE,890
+5803573506,Rupa Patel,Authorized Director,TRUE,809
+5803573506,Seema Patil,Executive Director,TRUE,744
+5803573506,Meena Murthy,Director / Shareholder,FALSE,814
+5803573506,Karthik Joshi,Director / Shareholder,FALSE,877
+5803573506,Pooja Ghosh,Director / Shareholder,FALSE,782
+5803573506,Jyoti Basu,Director / Shareholder,FALSE,350
+5803573506,Poonam Banerjee,Director / Shareholder,FALSE,750
+5803573506,Divya Rajan,Director / Shareholder,FALSE,868
+5921650909,Nilesh Basu,Authorized Director,TRUE,789
+5921650909,Tarun Sharma,Managing Director,TRUE,778
+5921650909,Anita Hegde,Director / Shareholder,FALSE,876
+5768856047,Meena Singh,Managing Director,TRUE,664
+5768856047,Hemlata Sawant,Authorized Director,TRUE,863
+5768856047,Sunita Murthy,Director / Shareholder,FALSE,759
+5168962422,Rohit Bhat,Managing Director,TRUE,772
+5168962422,Harish Iyer,Authorized Director,TRUE,858
+5168962422,Amit Chandra,Authorized Director,TRUE,714
+5168962422,Girija Walia,Director / Shareholder,FALSE,635
+5168962422,Swati Krishnan,Director / Shareholder,FALSE,869
+5168962422,Bala Khanna,Director / Shareholder,FALSE,622
+5168962422,Sunil Sen,Director / Shareholder,FALSE,774
+5120937867,Gopal Gowda,Executive Director,TRUE,867
+5120937867,Nisha Murthy,Managing Director,TRUE,735
+5120937867,Divya Nair,Managing Director,TRUE,741
+5120937867,Mohan Menon,Director / Shareholder,FALSE,889
+5120937867,Poonam Menon,Director / Shareholder,FALSE,819
+5120937867,Karthik Sarkar,Director / Shareholder,FALSE,776
+5120937867,Divya Reddy,Director / Shareholder,FALSE,886
+5120937867,Deepa Trivedi,Director / Shareholder,FALSE,764
+5483940214,Aarti Bose,Executive Director,TRUE,759
+5483940214,Ramesh Gowda,Authorized Director,TRUE,761
+5483940214,Lakshmi Paul,Director / Shareholder,FALSE,876
+5483940214,Aarti Mehta,Director / Shareholder,FALSE,737
+5420271894,Mohit Patil,Authorized Director,TRUE,857
+5420271894,Swati Roy,Executive Director,TRUE,849
+5420271894,Rakesh Kumar,Director / Shareholder,FALSE,876
+5118736380,Nilesh Rao,Managing Director,TRUE,753
+5118736380,Rakesh Modi,Managing Director,TRUE,839
+5118736380,Vijay Pillai,Executive Director,TRUE,702
+5118736380,Savita Gupta,Director / Shareholder,FALSE,360
+5118736380,Vimala Reddy,Director / Shareholder,FALSE,777
+5118736380,Shyam Mitra,Director / Shareholder,FALSE,818
+5118736380,Venkat Roy,Director / Shareholder,FALSE,712
+5118736380,Lakshmi Pandey,Director / Shareholder,FALSE,880
+5118736380,Ashok Kumar,Director / Shareholder,FALSE,786
+5971184963,Naresh Shetty,Executive Director,TRUE,878
+5971184963,Rajesh Bose,Authorized Director,TRUE,719
+5971184963,Swati Singh,Director / Shareholder,FALSE,874
+5971184963,Beena Verma,Director / Shareholder,FALSE,327
+5971184963,Nitin Sinha,Director / Shareholder,FALSE,890
+5384243913,Arjun Hegde,Managing Director,TRUE,865
+5384243913,Ravi Agarwal,Authorized Director,TRUE,739
+5384243913,Kamala Sawant,Director / Shareholder,FALSE,752
+5384243913,Radha Roy,Director / Shareholder,FALSE,856
+5384243913,Rashmi Shukla,Director / Shareholder,FALSE,722
+5384243913,Savita Rao,Director / Shareholder,FALSE,586
+5384243913,Girish Walia,Director / Shareholder,FALSE,796
+5788582140,Swati Shah,Managing Director,TRUE,765
+5788582140,Saroja Arora,Authorized Director,TRUE,751
+5788582140,Shilpa Shah,Managing Director,TRUE,891
+5788582140,Prakash Chatterjee,Director / Shareholder,FALSE,864
+5788582140,Padma Sarkar,Director / Shareholder,FALSE,655
+5788582140,Lakshmi Sinha,Director / Shareholder,FALSE,865
+5571924521,Manju Chandra,Authorized Director,TRUE,857
+5571924521,Sunil Iyer,Executive Director,TRUE,749
+5571924521,Rekha Sinha,Director / Shareholder,FALSE,884
+5571924521,Savita Mishra,Director / Shareholder,FALSE,819
+5439203292,Geetha Sawant,Executive Director,TRUE,755
+5439203292,Nilesh Kamath,Executive Director,TRUE,785
+5439203292,Vijay Mukherjee,Director / Shareholder,FALSE,747
+5439203292,Karthik Bose,Director / Shareholder,FALSE,676
+5439203292,Geetha Sarkar,Director / Shareholder,FALSE,784
+5231944223,Seema Iyer,Authorized Director,TRUE,778
+5231944223,Prakash Murthy,Executive Director,TRUE,483
+5231944223,Hemant Agarwal,Authorized Director,TRUE,806
+5231944223,Shyam Menon,Director / Shareholder,FALSE,709
+5231944223,Santosh Singh,Director / Shareholder,FALSE,830
+5231944223,Nilesh Pillai,Director / Shareholder,FALSE,791
+5231944223,Sudha Bajaj,Director / Shareholder,FALSE,741
+5231944223,Ravi Dubey,Director / Shareholder,FALSE,612
+5231944223,Arjun Kumar,Director / Shareholder,FALSE,787
+5231944223,Swati Tiwari,Director / Shareholder,FALSE,756
+5375547682,Radha Kulkarni,Managing Director,TRUE,633
+5375547682,Santosh Verma,Executive Director,TRUE,722
+5375547682,Seema Dey,Director / Shareholder,FALSE,825
+5375547682,Lakshmi Sarkar,Director / Shareholder,FALSE,683
+5375547682,Yogesh Gupta,Director / Shareholder,FALSE,733
+5375547682,Santosh Yadav,Director / Shareholder,FALSE,617
+5375547682,Nitin Murthy,Director / Shareholder,FALSE,738
+5517234465,Manoj Gupta,Managing Partner,TRUE,532
+5517234465,Ashok Walia,Partner,TRUE,840
+5689898956,Vimala Naik,Managing Partner,TRUE,837
+5689898956,Poonam Desai,Partner,TRUE,773
+5689898956,Divya Mehta,Partner,FALSE,376
+5916563528,Venkat Sawant,Authorized Director,TRUE,690
+5916563528,Anil Joshi,Authorized Director,TRUE,762
+5916563528,Satish Hegde,Director / Shareholder,FALSE,780
+5916563528,Rashmi Kumar,Director / Shareholder,FALSE,535
+5916563528,Kavita Menon,Director / Shareholder,FALSE,752
+5916563528,Pooja Chandra,Director / Shareholder,FALSE,813
+5916563528,Manoj Bose,Director / Shareholder,FALSE,798
+5916563528,Sudha Iyer,Director / Shareholder,FALSE,782
+5768691195,Poonam Das,Managing Director,TRUE,883
+5768691195,Priya Shetty,Executive Director,TRUE,638
+5719191208,Bala Murthy,Managing Partner,TRUE,383
+5719191208,Aarti Chatterjee,Partner,TRUE,781
+5719191208,Arjun Patil,Partner,FALSE,637
+5719191208,Nilesh Kumar,Partner,FALSE,701
+5706015702,Ganesh Sen,Executive Director,TRUE,797
+5706015702,Tanuja Desai,Managing Director,TRUE,371
+5706015702,Latha Kulkarni,Managing Director,TRUE,864
+5706015702,Arjun Bajaj,Director / Shareholder,FALSE,601
+5706015702,Girija Rao,Director / Shareholder,FALSE,760
+5706015702,Ajay Khanna,Director / Shareholder,FALSE,854
+5706015702,Anil Ghosh,Director / Shareholder,FALSE,620
+5706015702,Jyoti Patil,Director / Shareholder,FALSE,710
+5948467197,Pooja Joshi,Authorized Director,TRUE,703
+5948467197,Ajay Kamath,Managing Director,TRUE,900
+5948467197,Bala Banerjee,Managing Director,TRUE,695
+5948467197,Santosh Sinha,Director / Shareholder,FALSE,727
+5948467197,Nitin Murthy,Director / Shareholder,FALSE,726
+5948467197,Suresh Kumar,Director / Shareholder,FALSE,815
+5233072042,Mohit Naik,Executive Director,TRUE,807
+5233072042,Anil Ghosh,Managing Director,TRUE,859
+5233072042,Neha Mukherjee,Director / Shareholder,FALSE,699
+5532855864,Shyam Chandra,Authorized Director,TRUE,767
+5532855864,Ajay Chatterjee,Executive Director,TRUE,896
+5532855864,Shilpa Desai,Authorized Director,TRUE,620
+5532855864,Manju Gupta,Director / Shareholder,FALSE,747
+5532855864,Amit Roy,Director / Shareholder,FALSE,867
+5532855864,Swati Sen,Director / Shareholder,FALSE,368
+5532855864,Shyam Sharma,Director / Shareholder,FALSE,746
+5532855864,Manju Shukla,Director / Shareholder,FALSE,358
+5657877487,Nitin Patil,Managing Director,TRUE,433
+5657877487,Padma Iyer,Managing Director,TRUE,746
+5657877487,Divya Sarkar,Director / Shareholder,FALSE,889
+5657877487,Gopal Chatterjee,Director / Shareholder,FALSE,608
+5657877487,Satish Shukla,Director / Shareholder,FALSE,355
+5657877487,Poonam Chandra,Director / Shareholder,FALSE,873
+5657877487,Arun Krishnan,Director / Shareholder,FALSE,521
+5657877487,Seema Shukla,Director / Shareholder,FALSE,707
+5097574138,Arjun Chatterjee,Authorized Director,TRUE,724
+5097574138,Usha Pillai,Executive Director,TRUE,765
+5097574138,Rajesh Krishnan,Director / Shareholder,FALSE,612
+5097574138,Priya Shukla,Director / Shareholder,FALSE,713
+5097574138,Swati Rajan,Director / Shareholder,FALSE,767
+5097574138,Suresh Kapoor,Director / Shareholder,FALSE,780
+5097574138,Aarti Gupta,Director / Shareholder,FALSE,792
+5097574138,Neha Sinha,Director / Shareholder,FALSE,849
+5613499114,Rashmi Nair,Executive Director,TRUE,758
+5613499114,Mohan Dey,Executive Director,TRUE,789
+5613499114,Shyam Sarkar,Executive Director,TRUE,744
+5613499114,Swati Chakraborty,Director / Shareholder,FALSE,730
+5613499114,Girish Desai,Director / Shareholder,FALSE,706
+5613499114,Amit Bose,Director / Shareholder,FALSE,623
+5613499114,Nirmala Modi,Director / Shareholder,FALSE,845
+5613499114,Venkat Biswas,Director / Shareholder,FALSE,637
+5613499114,Varsha Bajaj,Director / Shareholder,FALSE,787
+5613499114,Latha Bajaj,Director / Shareholder,FALSE,719
+5319556371,Divya Verma,Managing Partner,TRUE,722
+5319556371,Mohit Kapoor,Partner,TRUE,681
+5319556371,Yogesh Singh,Partner,FALSE,646
+5319556371,Karthik Das,Partner,FALSE,411
+5621570250,Manju Khanna,Executive Director,TRUE,802
+5621570250,Ravi Kumar,Managing Director,TRUE,718
+5621570250,Gopal Khanna,Director / Shareholder,FALSE,848
+5621570250,Deepa Mehta,Director / Shareholder,FALSE,750
+5621570250,Hemant Patil,Director / Shareholder,FALSE,839
+5621570250,Mohit Rao,Director / Shareholder,FALSE,711
+5621570250,Anil Dubey,Director / Shareholder,FALSE,831
+5621570250,Radha Shah,Director / Shareholder,FALSE,549
+5016891225,Vikram Mitra,Executive Director,TRUE,789
+5016891225,Vijay Reddy,Executive Director,TRUE,820
+5016891225,Hemlata Verma,Director / Shareholder,FALSE,743
+5016891225,Shyam Kamath,Director / Shareholder,FALSE,481
+5016891225,Sushma Paul,Director / Shareholder,FALSE,836
+5016891225,Vikram Khanna,Director / Shareholder,FALSE,745
+5016891225,Bala Walia,Director / Shareholder,FALSE,742
+5016891225,Satish Pillai,Director / Shareholder,FALSE,772
+5016891225,Amit Pillai,Director / Shareholder,FALSE,867
+5016891225,Bala Modi,Director / Shareholder,FALSE,721
+5717917047,Venkat Menon,Executive Director,TRUE,766
+5717917047,Jyoti Kamath,Authorized Director,TRUE,892
+5717917047,Venkat Mishra,Authorized Director,TRUE,708
+5717917047,Shyam Basu,Director / Shareholder,FALSE,856
+5717917047,Prakash Shetty,Director / Shareholder,FALSE,301
+5717917047,Rohit Iyer,Director / Shareholder,FALSE,627
+5420003671,Ravi Sinha,Executive Director,TRUE,402
+5420003671,Prakash Rajan,Authorized Director,TRUE,348
+5420003671,Bala Kulkarni,Director / Shareholder,FALSE,819
+5420003671,Nilesh Biswas,Director / Shareholder,FALSE,437
+5420003671,Gopal Roy,Director / Shareholder,FALSE,858
+5420003671,Mohit Sawant,Director / Shareholder,FALSE,631
+5612966401,Ramesh Mitra,Managing Partner,TRUE,858
+5612966401,Vikram Yadav,Partner,TRUE,634
+5486477556,Rohit Modi,Managing Partner,TRUE,868
+5486477556,Geetha Nair,Partner,TRUE,893
+5486477556,Rohit Pillai,Partner,FALSE,746
+5352344586,Poonam Nair,Managing Partner,TRUE,745
+5352344586,Suresh Paul,Partner,TRUE,804
+5352344586,Rashmi Bhat,Partner,FALSE,703
+5350347107,Kamala Pandey,Authorized Director,TRUE,808
+5350347107,Shilpa Basu,Authorized Director,TRUE,662
+5350347107,Rashmi Paul,Director / Shareholder,FALSE,878
+5350347107,Saroja Rao,Director / Shareholder,FALSE,702
+5350347107,Usha Sinha,Director / Shareholder,FALSE,842
+5350347107,Sunita Mitra,Director / Shareholder,FALSE,731
+5784557251,Suresh Krishnan,Executive Director,TRUE,703
+5784557251,Padma Sen,Executive Director,TRUE,668
+5784557251,Latha Bajaj,Director / Shareholder,FALSE,788
+5784557251,Satish Kumar,Director / Shareholder,FALSE,630
+5784557251,Meena Desai,Director / Shareholder,FALSE,854
+5168836893,Suresh Shukla,Authorized Director,TRUE,889
+5168836893,Deepa Naidu,Managing Director,TRUE,773
+5168836893,Rakesh Agarwal,Authorized Director,TRUE,743
+5168836893,Bala Biswas,Director / Shareholder,FALSE,728
+5168836893,Sudha Patel,Director / Shareholder,FALSE,816
+5168836893,Meena Dey,Director / Shareholder,FALSE,708
+5552652514,Rakesh Das,Authorized Director,TRUE,886
+5552652514,Arun Dey,Managing Director,TRUE,802
+5552652514,Rekha Rao,Managing Director,TRUE,639
+5552652514,Vikram Shah,Director / Shareholder,FALSE,725
+5552652514,Santosh Joshi,Director / Shareholder,FALSE,823
+5552652514,Nirmala Trivedi,Director / Shareholder,FALSE,836
+5552652514,Tarun Agarwal,Director / Shareholder,FALSE,621
+5552652514,Tarun Hegde,Director / Shareholder,FALSE,678
+5083011794,Nirmala Mukherjee,Managing Partner,TRUE,800
+5083011794,Divya Mukherjee,Partner,TRUE,702
+5083011794,Beena Hegde,Partner,FALSE,775
+5083011794,Shyam Patel,Partner,FALSE,602
+5097038802,Savita Agarwal,Authorized Director,TRUE,729
+5097038802,Satish Desai,Executive Director,TRUE,467
+5097038802,Pallavi Rajan,Director / Shareholder,FALSE,767
+5097038802,Ashok Chandra,Director / Shareholder,FALSE,713
+5097038802,Mohit Chandra,Director / Shareholder,FALSE,780
+5097038802,Kavita Joshi,Director / Shareholder,FALSE,726
+5097038802,Pallavi Shah,Director / Shareholder,FALSE,769
+5097038802,Neha Pillai,Director / Shareholder,FALSE,786
+5097038802,Pallavi Yadav,Director / Shareholder,FALSE,494
+5279451638,Manju Patil,Managing Director,TRUE,824
+5279451638,Rahul Banerjee,Managing Director,TRUE,866
+5279451638,Usha Rajan,Director / Shareholder,FALSE,749
+5239023500,Geetha Kapoor,Authorized Director,TRUE,866
+5239023500,Suresh Rao,Executive Director,TRUE,728
+5239023500,Naresh Gupta,Managing Director,TRUE,303
+5239023500,Yogesh Shah,Director / Shareholder,FALSE,884
+5239023500,Tarun Sarkar,Director / Shareholder,FALSE,897
+5239023500,Manoj Patil,Director / Shareholder,FALSE,819
+5239023500,Ajay Walia,Director / Shareholder,FALSE,715
+5239023500,Naresh Bajaj,Director / Shareholder,FALSE,643
+5239023500,Sushma Mukherjee,Director / Shareholder,FALSE,704
+5957271389,Anil Banerjee,Managing Partner,TRUE,559
+5957271389,Rohit Tiwari,Partner,TRUE,854
+5957271389,Tarun Chandra,Partner,FALSE,802
+5751761173,Rashmi Shukla,Managing Director,TRUE,436
+5751761173,Geetha Verma,Executive Director,TRUE,758
+5751761173,Sunita Rao,Director / Shareholder,FALSE,707
+5751761173,Ganesh Chatterjee,Director / Shareholder,FALSE,324
+5474828538,Rajesh Shukla,Managing Partner,TRUE,717
+5474828538,Sanjay Mukherjee,Partner,TRUE,754
+5474828538,Rakesh Nair,Partner,FALSE,645
