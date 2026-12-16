@@ -1,0 +1,131 @@
+rm_emp_id,rm_name,grade_band,band_title,numeric_tier,department,branch_id,branch_city,region,doj,reports_to_emp_id,reports_to_name,reports_to_band,hierarchy_level
+1526635,Namrata Dey,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0868506,Lucknow,North,2016-01-08,339785.0,Rahul Agarwal,F1,1
+1454875,Gopal Das,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0468924,Chandigarh,North,2013-11-18,428204.0,Pooja Kapoor,F1,1
+1004615,Bala Mitra,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0248682,Mumbai,West,2024-10-15,428204.0,Pooja Kapoor,F1,1
+691731,Satish Gowda,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0931800,Chandigarh,North,2019-09-08,363387.0,Kavita Banerjee,F1,1
+1390113,Kavita Reddy,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0355546,Guwahati,East,2018-02-27,309647.0,Sunil Biswas,F1,1
+1031017,Poonam Gowda,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0690208,Patna,East,2018-06-03,354375.0,Yogesh Sharma,F1,1
+1467957,Sita Paul,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0697243,Jalandhar,North,2018-02-05,314665.0,Anjali Biswas,F1,1
+1147601,Radha Paul,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0981028,Agra,North,2017-11-24,314665.0,Anjali Biswas,F1,1
+836405,Vimala Sawant,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0818167,Hyderabad,South,2014-04-25,316993.0,Saroja Biswas,F1,1
+1219746,Nitin Walia,D1,Off-role Employee,Junior,Credit & Operations Support,IDFB0255161,Ajmer,North,2016-12-23,389764.0,Vijay Kamath,F1,1
+947365,Rakesh Pandey,D2,BDM (New),Junior,Business Banking & MSME,IDFB0550379,Guwahati,East,2014-02-08,371661.0,Ramesh Arora,E3,1
+1228575,Seema Agarwal,D2,BDM (New),Junior,Business Banking & MSME,IDFB0307670,Coimbatore,South,2016-09-04,330022.0,Meena Hegde,E3,1
+1339325,Geetha Desai,D2,BDM (New),Junior,Retail Banking,IDFB0537421,Siliguri,East,2023-06-29,331831.0,Preeti Walia,E3,1
+1491044,Latha Naidu,D2,BDM (New),Junior,Business Banking & MSME,IDFB0841157,Faridabad,North,2017-01-27,497354.0,Nilesh Kumar,E3,1
+929043,Nisha Pandey,D2,BDM (New),Junior,Business Banking & MSME,IDFB0914389,Kozhikode,South,2022-05-27,412918.0,Amit Sharma,E3,1
+1949876,Pooja Tiwari,D2,BDM (New),Junior,Retail Banking,IDFB0370823,Pune,West,2019-02-27,331831.0,Preeti Walia,E3,1
+1588218,Saroja Das,D2,BDM (New),Junior,Retail Banking,IDFB0594345,Navi Mumbai,West,2018-11-20,331831.0,Preeti Walia,E3,1
+1689867,Bhavna Bose,D2,BDM (New),Junior,Business Banking & MSME,IDFB0176014,Mangalore,South,2017-11-18,412918.0,Amit Sharma,E3,1
+1257276,Deepa Mehta,D2,BDM (New),Junior,Retail Banking,IDFB0894651,Visakhapatnam,South,2021-01-25,331831.0,Preeti Walia,E3,1
+750073,Amit Rajan,D2,BDM (New),Junior,Retail Banking,IDFB0837873,Chandigarh,North,2021-08-16,435064.0,Vikram Kamath,E3,1
+1299795,Nirmala Menon,D2,BDM (New),Junior,Retail Banking,IDFB0606716,Dehradun,North,2024-08-25,331831.0,Preeti Walia,E3,1
+1133839,Satish Desai,D2,BDM (New),Junior,Retail Banking,IDFB0314226,Gwalior,Central,2018-05-07,405736.0,Arjun Rajan,E3,1
+893693,Rekha Hegde,D3,Assistant Manager,Junior,Retail Banking,IDFB0987684,Mysore,South,2015-11-12,435064.0,Vikram Kamath,E3,1
+1154898,Bala Trivedi,D3,Assistant Manager,Junior,Business Banking & MSME,IDFB0505288,Hyderabad,South,2023-09-26,412918.0,Amit Sharma,E3,1
+1584145,Ritu Gowda,D3,Assistant Manager,Junior,Business Banking & MSME,IDFB0329378,Salem,South,2018-11-04,371661.0,Ramesh Arora,E3,1
+1897068,Rakesh Mehta,D3,Assistant Manager,Junior,Wealth Management,IDFB0123892,Kanpur,North,2017-08-05,487304.0,Deepak Trivedi,E3,1
+1621920,Vinod Shukla,D3,Assistant Manager,Junior,SME & Wholesale Banking,IDFB0627050,Jammu,North,2022-02-03,412750.0,Hemant Verma,E3,1
+1583867,Hemlata Verma,D3,Assistant Manager,Junior,Wealth Management,IDFB0872957,Chandigarh,North,2015-04-21,487304.0,Deepak Trivedi,E3,1
+1223426,Rohit Sinha,D3,Assistant Manager,Junior,SME & Wholesale Banking,IDFB0670421,Patna,East,2016-02-24,349360.0,Preeti Patil,E3,1
+1822031,Rupa Naik,D3,Assistant Manager,Junior,Retail Banking,IDFB0818167,Hyderabad,South,2013-04-04,405736.0,Arjun Rajan,E3,1
+1885000,Kiran Nair,D3,Assistant Manager,Junior,SME & Wholesale Banking,IDFB0965196,Shimla,North,2017-11-07,349360.0,Preeti Patil,E3,1
+1897948,Poonam Chatterjee,D3,Assistant Manager,Junior,SME & Wholesale Banking,IDFB0188381,Vijayawada,South,2021-05-24,348088.0,Hemlata Kamath,E3,1
+688516,Girija Kumar,D3,Assistant Manager,Junior,SME & Wholesale Banking,IDFB0495106,Vadodara,West,2021-10-20,348088.0,Hemlata Kamath,E3,1
+1527419,Jyoti Paul,D3,Assistant Manager,Junior,Retail Banking,IDFB0388101,Mysore,South,2020-05-12,435064.0,Vikram Kamath,E3,1
+1975003,Pooja Verma,D3,Assistant Manager,Junior,Wealth Management,IDFB0664470,Patna,East,2016-07-23,468788.0,Deepa Sinha,E3,1
+923452,Hemant Chatterjee,D3,Assistant Manager,Junior,Wealth Management,IDFB0436385,Allahabad,North,2016-09-27,409935.0,Jyoti Hegde,E3,1
+1591450,Sita Das,E1,New RM,Junior,Business Banking & MSME,IDFB0474957,Bhubaneswar,East,2020-09-01,497354.0,Nilesh Kumar,E3,2
+816236,Rupa Sawant,E1,New RM,Junior,Wealth Management,IDFB0398361,Noida,North,2018-10-07,468788.0,Deepa Sinha,E3,2
+1968392,Amit Basu,E1,New RM,Junior,SME & Wholesale Banking,IDFB0691518,Udaipur,North,2021-10-12,348088.0,Hemlata Kamath,E3,2
+631991,Vimala Shah,E1,New RM,Junior,SME & Wholesale Banking,IDFB0245131,Lucknow,North,2014-03-24,348088.0,Hemlata Kamath,E3,2
+1728685,Arun Patil,E1,New RM,Junior,Wealth Management,IDFB0471793,Varanasi,North,2020-04-20,468788.0,Deepa Sinha,E3,2
+651564,Sunita Reddy,E1,New RM,Junior,SME & Wholesale Banking,IDFB0796874,Puducherry,South,2020-10-14,412750.0,Hemant Verma,E3,2
+1686392,Arun Menon,E1,New RM,Junior,SME & Wholesale Banking,IDFB0307333,Nashik,West,2017-03-04,412750.0,Hemant Verma,E3,2
+1306171,Rohit Krishnan,E1,New RM,Junior,Wealth Management,IDFB0522173,Rajahmundry,South,2021-02-18,487304.0,Deepak Trivedi,E3,2
+658405,Deepak Singh,E1,New RM,Junior,Business Banking & MSME,IDFB0405033,Hyderabad,South,2022-03-21,384120.0,Ramesh Dey,E3,2
+633437,Pooja Nair,E1,New RM,Junior,Wealth Management,IDFB0357656,Kolhapur,West,2023-05-29,468788.0,Deepa Sinha,E3,2
+1300853,Jyoti Reddy,E1,New RM,Junior,Wealth Management,IDFB0420947,Thrissur,South,2016-01-18,487304.0,Deepak Trivedi,E3,2
+1147196,Varsha Tiwari,E1,New RM,Junior,SME & Wholesale Banking,IDFB0431453,Ujjain,Central,2023-08-12,349360.0,Preeti Patil,E3,2
+1769645,Girish Shah,E1,New RM,Junior,Business Banking & MSME,IDFB0719665,Delhi,North,2018-02-15,384120.0,Ramesh Dey,E3,2
+991888,Gopal Sharma,E1,New RM,Junior,Business Banking & MSME,IDFB0458669,Bhopal,Central,2021-11-01,330022.0,Meena Hegde,E3,2
+1647170,Varsha Chakraborty,E1,New RM,Junior,Business Banking & MSME,IDFB0248682,Mumbai,West,2014-10-10,384120.0,Ramesh Dey,E3,2
+1053787,Sunil Gupta,E1,New RM,Junior,SME & Wholesale Banking,IDFB0346844,Thane,West,2013-06-08,412750.0,Hemant Verma,E3,2
+1958330,Satish Arora,E1,New RM,Junior,Business Banking & MSME,IDFB0123892,Kanpur,North,2016-07-05,371661.0,Ramesh Arora,E3,2
+837705,Dinesh Krishnan,E1,New RM,Junior,Business Banking & MSME,IDFB0717291,Rajkot,West,2024-01-03,371661.0,Ramesh Arora,E3,2
+1274944,Manju Bhat,E1,New RM,Junior,SME & Wholesale Banking,IDFB0156070,Rohtak,North,2021-03-25,455547.0,Anita Desai,E3,2
+997087,Rajiv Pillai,E1,New RM,Junior,Wealth Management,IDFB0314835,Bikaner,North,2021-02-15,468788.0,Deepa Sinha,E3,2
+1577399,Preeti Rao,E1,New RM,Junior,Business Banking & MSME,IDFB0835437,Nashik,West,2014-06-03,412918.0,Amit Sharma,E3,2
+1978025,Smita Kumar,E1,New RM,Junior,Retail Banking,IDFB0323601,Pune,West,2023-02-17,405736.0,Arjun Rajan,E3,2
+584668,Dinesh Modi,E1,New RM,Junior,Wealth Management,IDFB0176014,Mangalore,South,2022-04-04,487304.0,Deepak Trivedi,E3,2
+612075,Sunil Menon,E1,New RM,Junior,Wealth Management,IDFB0312539,Kozhikode,South,2021-11-30,487304.0,Deepak Trivedi,E3,2
+1030461,Vinod Bajaj,E2,Existing / Portfolio RM,Junior,Wealth Management,IDFB0333372,Mangalore,South,2018-08-25,487304.0,Deepak Trivedi,E3,2
+884994,Harish Chakraborty,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0396846,Agra,North,2017-08-06,339827.0,Yogesh Kulkarni,E3,2
+1690068,Manju Kapoor,E2,Existing / Portfolio RM,Junior,Business Banking & MSME,IDFB0781056,Panaji,West,2015-10-26,330022.0,Meena Hegde,E3,2
+837253,Ravi Mishra,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0423427,Navi Mumbai,West,2021-06-15,455547.0,Anita Desai,E3,2
+984528,Bhavna Agarwal,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0423427,Navi Mumbai,West,,339827.0,Yogesh Kulkarni,E3,2
+1062082,Shweta Shah,E2,Existing / Portfolio RM,Junior,Business Banking & MSME,IDFB0355546,Guwahati,East,2022-05-28,412918.0,Amit Sharma,E3,2
+1310890,Manisha Rao,E2,Existing / Portfolio RM,Junior,Wealth Management,IDFB0186793,Bhopal,Central,2014-02-03,487304.0,Deepak Trivedi,E3,2
+588905,Girish Bhat,E2,Existing / Portfolio RM,Junior,Retail Banking,IDFB0536465,Kochi,South,2020-12-30,405736.0,Arjun Rajan,E3,2
+1348455,Harish Basu,E2,Existing / Portfolio RM,Junior,Retail Banking,IDFB0778688,Ajmer,North,2013-08-06,331831.0,Preeti Walia,E3,2
+859094,Shilpa Nair,E2,Existing / Portfolio RM,Junior,Wealth Management,IDFB0354119,Jammu,North,2019-12-08,468788.0,Deepa Sinha,E3,2
+969073,Satish Sen,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0775969,Jamshedpur,East,2022-02-26,339827.0,Yogesh Kulkarni,E3,2
+1708780,Jyoti Arora,E2,Existing / Portfolio RM,Junior,Business Banking & MSME,IDFB0574257,Gurgaon,North,2017-11-10,384120.0,Ramesh Dey,E3,2
+808057,Santosh Agarwal,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0475182,Salem,South,2015-05-28,412750.0,Hemant Verma,E3,2
+1523971,Padma Kumar,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0223084,Salem,South,2016-05-29,412750.0,Hemant Verma,E3,2
+1066639,Nitin Naik,E2,Existing / Portfolio RM,Junior,Retail Banking,IDFB0307333,Nashik,West,2016-03-22,435064.0,Vikram Kamath,E3,2
+1074649,Nirmala Verma,E2,Existing / Portfolio RM,Junior,Wealth Management,IDFB0652246,Visakhapatnam,South,2014-10-26,487304.0,Deepak Trivedi,E3,2
+1267231,Tarun Menon,E2,Existing / Portfolio RM,Junior,Business Banking & MSME,IDFB0577824,Siliguri,East,2014-02-24,412918.0,Amit Sharma,E3,2
+514951,Rajendra Chandra,E2,Existing / Portfolio RM,Junior,Retail Banking,IDFB0596268,Chandigarh,North,2014-10-05,435064.0,Vikram Kamath,E3,2
+1205266,Rupa Rao,E2,Existing / Portfolio RM,Junior,Business Banking & MSME,IDFB0195074,Mumbai,West,2017-07-15,497354.0,Nilesh Kumar,E3,2
+1515555,Vikram Yadav,E2,Existing / Portfolio RM,Junior,Wealth Management,IDFB0316539,Kozhikode,South,2020-11-18,487304.0,Deepak Trivedi,E3,2
+1668887,Deepa Sinha,E2,Existing / Portfolio RM,Junior,Wealth Management,IDFB0528889,Shimla,North,2018-08-30,468788.0,Deepa Sinha,E3,2
+1109859,Seema Banerjee,E2,Existing / Portfolio RM,Junior,Business Banking & MSME,IDFB0685918,Visakhapatnam,South,2022-12-10,412918.0,Amit Sharma,E3,2
+868780,Sunita Joshi,E2,Existing / Portfolio RM,Junior,Retail Banking,IDFB0996231,Guntur,South,2015-09-01,405736.0,Arjun Rajan,E3,2
+1068381,Hemlata Patel,E2,Existing / Portfolio RM,Junior,Retail Banking,IDFB0591429,Jabalpur,Central,2019-12-15,435064.0,Vikram Kamath,E3,2
+521962,Venkat Nair,E2,Existing / Portfolio RM,Junior,Wealth Management,IDFB0205206,Pune,West,2021-03-06,409935.0,Jyoti Hegde,E3,2
+1013913,Preeti Naidu,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0131543,Delhi,North,2021-12-15,348088.0,Hemlata Kamath,E3,2
+1511002,Vimala Ghosh,E2,Existing / Portfolio RM,Junior,Retail Banking,IDFB0235750,Kanpur,North,2022-03-01,331831.0,Preeti Walia,E3,2
+519894,Swati Mehta,E2,Existing / Portfolio RM,Junior,Retail Banking,IDFB0629236,Bhopal,Central,2018-02-05,331831.0,Preeti Walia,E3,2
+1274517,Shyam Khanna,E2,Existing / Portfolio RM,Junior,Wealth Management,IDFB0307333,Nashik,West,2019-03-18,468788.0,Deepa Sinha,E3,2
+1814718,Alka Shukla,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0555036,Shimla,North,2020-12-10,348088.0,Hemlata Kamath,E3,2
+639819,Bhavna Rajan,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0917143,Kanpur,North,2015-02-11,348088.0,Hemlata Kamath,E3,2
+947976,Preeti Agarwal,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0822535,Visakhapatnam,South,,412750.0,Hemant Verma,E3,2
+1645545,Arun Arora,E2,Existing / Portfolio RM,Junior,Business Banking & MSME,IDFB0916327,Chennai,South,2017-08-15,497354.0,Nilesh Kumar,E3,2
+721926,Rekha Mehta,E2,Existing / Portfolio RM,Junior,SME & Wholesale Banking,IDFB0459162,Surat,West,2021-05-12,412750.0,Hemant Verma,E3,2
+412918,Amit Sharma,E3,Team Lead,SeniorMid,Business Banking & MSME,IDFB0474957,Bhubaneswar,East,2021-12-19,309647.0,Sunil Biswas,F1,3
+405736,Arjun Rajan,E3,Team Lead,SeniorMid,Retail Banking,IDFB0692330,Mysore,South,2017-08-04,363387.0,Kavita Banerjee,F1,3
+384120,Ramesh Dey,E3,Team Lead,SeniorMid,Business Banking & MSME,IDFB0719665,Delhi,North,2015-06-07,354375.0,Yogesh Sharma,F1,3
+412750,Hemant Verma,E3,Team Lead,SeniorMid,SME & Wholesale Banking,IDFB0782837,Warangal,South,2024-03-14,363387.0,Kavita Banerjee,F1,3
+371661,Ramesh Arora,E3,Team Lead,SeniorMid,Business Banking & MSME,IDFB0173978,Amritsar,North,2021-10-01,354375.0,Yogesh Sharma,F1,3
+348088,Hemlata Kamath,E3,Team Lead,SeniorMid,SME & Wholesale Banking,IDFB0998285,Meerut,North,2013-03-24,389764.0,Vijay Kamath,F1,3
+468788,Deepa Sinha,E3,Team Lead,SeniorMid,Wealth Management,IDFB0189052,Chandigarh,North,2020-09-23,339785.0,Rahul Agarwal,F1,3
+487304,Deepak Trivedi,E3,Team Lead,SeniorMid,Wealth Management,IDFB0409814,Puducherry,South,2024-04-28,314665.0,Anjali Biswas,F1,3
+331831,Preeti Walia,E3,Team Lead,SeniorMid,Retail Banking,IDFB0832590,Amritsar,North,2023-03-02,389764.0,Vijay Kamath,F1,3
+409935,Jyoti Hegde,E3,Team Lead,SeniorMid,Wealth Management,IDFB0948851,Jamshedpur,East,2018-02-28,316993.0,Saroja Biswas,F1,3
+435064,Vikram Kamath,E3,Team Lead,SeniorMid,Retail Banking,IDFB0164954,Agra,North,2023-02-18,309647.0,Sunil Biswas,F1,3
+455547,Anita Desai,E3,Team Lead,SeniorMid,SME & Wholesale Banking,IDFB0656173,Dehradun,North,2014-03-24,389764.0,Vijay Kamath,F1,3
+339827,Yogesh Kulkarni,E3,Team Lead,SeniorMid,SME & Wholesale Banking,IDFB0722720,Agra,North,2020-05-12,309647.0,Sunil Biswas,F1,3
+349360,Preeti Patil,E3,Team Lead,SeniorMid,SME & Wholesale Banking,IDFB0562318,Bhopal,Central,2022-01-07,316993.0,Saroja Biswas,F1,3
+497354,Nilesh Kumar,E3,Team Lead,SeniorMid,Business Banking & MSME,IDFB0587524,Kolkata,East,2018-04-02,339785.0,Rahul Agarwal,F1,3
+330022,Meena Hegde,E3,Team Lead,SeniorMid,Business Banking & MSME,IDFB0977758,Indore,Central,2018-08-25,428204.0,Pooja Kapoor,F1,3
+316993,Saroja Biswas,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0677033,Bhopal,Central,2013-11-10,24902.0,Padma Pandey,F2,4
+389764,Vijay Kamath,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0214907,Jodhpur,North,2020-10-28,12453.0,Poonam Yadav,F2,4
+354375,Yogesh Sharma,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0382859,Dehradun,North,2022-07-29,12453.0,Poonam Yadav,F2,4
+428204,Pooja Kapoor,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0390241,Indore,Central,2018-05-09,19029.0,Kavita Iyer,F2,4
+328120,Pallavi Shukla,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0370823,Pune,West,2024-01-04,15734.0,Sunita Chakraborty,F2,4
+363387,Kavita Banerjee,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0781694,Thrissur,South,2024-02-21,23617.0,Ganesh Mitra,F2,4
+314665,Anjali Biswas,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0955057,Thiruvananthapuram,South,2014-06-23,24902.0,Padma Pandey,F2,4
+339785,Rahul Agarwal,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0237860,Rohtak,North,2015-04-02,12453.0,Poonam Yadav,F2,4
+309647,Sunil Biswas,F1,Cluster Head (CH),SeniorMid,Cluster Leadership - All Segments,IDFB0758384,Ludhiana,North,2017-12-04,12453.0,Poonam Yadav,F2,4
+12453,Poonam Yadav,F2,Regional Head (RH),Regional,Regional Leadership - All Segments,IDFB0354119,Jammu,North,2017-01-28,7230.0,Pooja Kumar,F3,5
+15734,Sunita Chakraborty,F2,Regional Head (RH),Regional,Regional Leadership - All Segments,IDFB0877238,Kolhapur,West,2023-06-12,14127.0,Anand Rajan,F3,5
+19029,Kavita Iyer,F2,Regional Head (RH),Regional,Regional Leadership - All Segments,IDFB0107316,Noida,North,2017-08-21,7230.0,Pooja Kumar,F3,5
+23617,Ganesh Mitra,F2,Regional Head (RH),Regional,Regional Leadership - All Segments,IDFB0258004,Madurai,South,2017-06-03,7230.0,Pooja Kumar,F3,5
+24902,Padma Pandey,F2,Regional Head (RH),Regional,Regional Leadership - All Segments,IDFB0479263,Vijayawada,South,2013-05-06,7230.0,Pooja Kumar,F3,5
+14127,Anand Rajan,F3,Zonal Head (ZH),Regional,Retail Banking,IDFB0220194,Shimla,North,2019-04-01,14272.0,Rohit Modi,G1,6
+22761,Venkat Walia,F3,Zonal Head (ZH),Regional,Business Banking & MSME,IDFB0847936,Tirupati,South,2017-09-13,9427.0,Priya Nair,G1,6
+28112,Ravi Joshi,F3,Zonal Head (ZH),Regional,SME & Wholesale Banking,IDFB0563399,Surat,West,2023-06-19,14272.0,Rohit Modi,G1,6
+7230,Pooja Kumar,F3,Zonal Head (ZH),Regional,Wealth Management,IDFB0693747,Chennai,South,2018-10-20,9427.0,Priya Nair,G1,6
+14272,Rohit Modi,G1,Business Head (BH),Regional,Executive Leadership - Pan India,IDFB0331982,Varanasi,North,2021-01-07,,,,7
+9427,Priya Nair,G1,Business Head (BH),Regional,Executive Leadership - Pan India,IDFB0235750,Kanpur,North,2017-08-11,,,,7

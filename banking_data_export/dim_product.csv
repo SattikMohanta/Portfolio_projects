@@ -1,0 +1,52 @@
+product_key,product_name,product_group,product_category,segment_scope
+HL,Home Loan (HL),Loan,Retail Secured Loan,Retail
+LAP,Loan Against Property (LAP),Loan,Retail Secured Loan,Retail
+Edu_Loan,Education Loan,Loan,Retail Unsecured/Partly Secured Loan,Retail
+LAS,Loan Against Securities/MF (LAS),Loan,Wealth Lending,"Wealth,SME"
+LRD,Lease Rental Discounting (LRD),Loan,Structured Term Loan,SME
+OD,Overdraft (OD),Loan,Working Capital,"Business_Banking,SME"
+CC,Cash Credit (CC),Loan,Working Capital,"Business_Banking,SME"
+TL,Term Loan (TL),Loan,Term Loan,"Business_Banking,SME"
+BG,Bank Guarantee (BG),Loan,Trade Finance - Non Fund Based,"Business_Banking,SME,Wealth"
+LC,Letter of Credit (LC),Loan,Trade Finance - Non Fund Based,"Business_Banking,SME,Wealth"
+SBLC,Standby Letter of Credit (SBLC),Loan,Trade Finance - Non Fund Based,"Wealth,SME"
+Buyers_Credit,Buyer's Credit,Loan,Trade Finance - Import,"Business_Banking,SME,Wealth"
+PCFC,Pre-Shipment Credit (PCFC),Loan,Trade Finance - Export,"Business_Banking,SME,Wealth"
+EPC,Export Packing Credit (EPC),Loan,Trade Finance - Export,"Business_Banking,SME,Wealth"
+BC,Bill Collection Facility (BC),Loan,Trade Finance,"Business_Banking,SME"
+Bill_Discounting,Bill Discounting,Loan,Trade Finance,"Business_Banking,SME"
+CGTMSE,CGTMSE Collateral-Free Loan,Loan,MSME Guarantee Scheme Loan,MSME
+FDOD,Overdraft Against FD (FDOD),Loan,FD-Backed Facility,"Retail,Business_Banking,SME"
+FDBG,Bank Guarantee - FD Backed (FDBG),Loan,FD-Backed Facility,"Retail,Business_Banking,SME"
+FDCC,Credit Card Against FD (FDCC),Loan,FD-Backed Facility,"Retail,Business_Banking,SME"
+SBLC_FD,SBLC - FD Backed,Loan,FD-Backed Facility,"Retail,Business_Banking,SME"
+SAV_BASIC,Future FIRST Savings - Basic,CASA,CASA - Savings,All
+SAV_SELECT,Future FIRST Savings - Select,CASA,CASA - Savings,All
+SAV_SENIOR,Senior Citizen Savings,CASA,CASA - Savings,All
+SAV_WOMEN,Women FIRST Savings,CASA,CASA - Savings,All
+SAV_YOUTH,Youth FIRST Savings,CASA,CASA - Savings,All
+SAV_PLUS,Smart Savings Plus,CASA,CASA - Savings,All
+CUR_STARTER,Future FIRST Current - Starter,CASA,CASA - Current,All
+CUR_BIZEDGE,Business Edge Current,CASA,CASA - Current,All
+CUR_SMARTPLAT,SmartCurrent Platinum,CASA,CASA - Current,All
+CUR_MSMEPRO,MSME Current Pro,CASA,CASA - Current,All
+CUR_TRADEGOLD,Trade Current Gold,CASA,CASA - Current,All
+CUR_PREMIUM5L,Premium Current (5L AMB),CASA,CASA - Current,All
+CUR_ELITE10L,Elite Current (10L+ AMB),CASA,CASA - Current,All
+CUR_PRIORITY,Priority Current,CASA,CASA - Current,All
+CUR_MEGA25L,Mega Current (25L+ AMB),CASA,CASA - Current,All
+CC_MILLENIA,FIRST Millenia Credit Card,CrossSell,Credit Card,All
+CC_SELECT,FIRST Select Credit Card,CrossSell,Credit Card,All
+CC_WEALTH,FIRST Wealth Credit Card,CrossSell,Credit Card,All
+CC_FIRSTUP,FirstUp Credit Card,CrossSell,Credit Card,All
+CC_CLASSIC,FIRST Classic Credit Card,CrossSell,Credit Card,All
+CC_REGALIA,FIRST Regalia Credit Card,CrossSell,Credit Card,All
+COMCARD_BIZ,Commercial Credit Card - Business,CrossSell,Commercial Card,All
+COMCARD_CORP,Corporate Charge Card,CrossSell,Commercial Card,All
+CMS_COLLECT,CMS - Collections Suite,CrossSell,Cash Management,All
+CMS_PAY,CMS - Payments Suite,CrossSell,Cash Management,All
+CMS_INTEGRATED,CMS - Integrated,CrossSell,Cash Management,All
+SAL_CLASSIC,Salary Classic,CrossSell,Salary Account,All
+SAL_PREMIUM,Salary Premium,CrossSell,Salary Account,All
+SAL_CORP_ELITE,Salary Corporate Elite,CrossSell,Salary Account,All
+TFX_STD,Trade Forex Account (TFX),CrossSell,Trade Forex,All

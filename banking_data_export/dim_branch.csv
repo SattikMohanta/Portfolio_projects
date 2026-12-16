@@ -1,0 +1,501 @@
+branch_id,branch_locality,city,state,region,branch_open_date,city_seniority_rank,city_tier
+IDFB0418139,Cantt Area,Mumbai,Maharashtra,West,2014-01-26,1,Tier1_Metro
+IDFB0248682,Sector 1 Extension,Mumbai,Maharashtra,West,2014-02-16,2,Tier1_Metro
+IDFB0195074,Central Avenue,Mumbai,Maharashtra,West,2017-01-24,3,Tier1_Metro
+IDFB0664861,Market Yard,Mumbai,Maharashtra,West,2017-03-22,4,Tier1_Metro
+IDFB0948973,Old City,Mumbai,Maharashtra,West,2017-09-11,5,Tier1_Metro
+IDFB0131543,Civil Lines,Delhi,Delhi,North,2012-03-02,1,Tier1_Metro
+IDFB0915905,,Delhi,Delhi,North,2012-06-20,2,Tier1_Metro
+IDFB0586470,Airport Road,Delhi,Delhi,North,2013-10-07,3,Tier1_Metro
+IDFB0442143,Business District,Delhi,Delhi,North,2016-06-10,4,Tier1_Metro
+IDFB0561930,Main Road,Delhi,Delhi,North,2017-01-29,5,Tier1_Metro
+IDFB0719665,City Centre,Delhi,Delhi,North,2017-12-04,6,Tier1_Metro
+IDFB0526538,MG Road,Bangalore,Karnataka,South,2014-08-15,1,Tier1_Metro
+IDFB0678046,Civil Lines,Bangalore,Karnataka,South,2015-04-19,2,Tier1_Metro
+IDFB0981029,Old City,Bangalore,Karnataka,South,2017-08-09,3,Tier1_Metro
+IDFB0187245,Commercial Complex,Bangalore,Karnataka,South,2017-10-27,4,Tier1_Metro
+IDFB0405033,Civil Lines,Hyderabad,Telangana,South,2012-05-01,1,Tier1_Metro
+IDFB0505288,Airport Road,Hyderabad,Telangana,South,2014-07-29,2,Tier1_Metro
+IDFB0170072,Market Yard,Hyderabad,Telangana,South,2014-11-06,3,Tier1_Metro
+IDFB0117710,Model Town,Hyderabad,Telangana,South,2015-03-29,4,Tier1_Metro
+IDFB0988468,Bypass Road,Hyderabad,Telangana,South,2015-07-15,5,Tier1_Metro
+IDFB0818167,New Town,Hyderabad,Telangana,South,2017-10-01,6,Tier1_Metro
+IDFB0693747,Model Town,Chennai,Tamil Nadu,South,2012-08-02,1,Tier1_Metro
+IDFB0760031,Railway Station Road,Chennai,Tamil Nadu,South,2014-05-09,2,Tier1_Metro
+IDFB0308131,New Town,Chennai,Tamil Nadu,South,2014-05-24,3,Tier1_Metro
+IDFB0916327,Civil Lines,Chennai,Tamil Nadu,South,2017-04-09,4,Tier1_Metro
+IDFB0162802,New Town,Kolkata,West Bengal,East,2012-03-03,1,Tier1_Metro
+IDFB0587524,Market Yard,Kolkata,West Bengal,East,2012-12-22,2,Tier1_Metro
+IDFB0935737,Ring Road,Kolkata,West Bengal,East,2015-01-10,3,Tier1_Metro
+IDFB0610471,Main Road,Kolkata,West Bengal,East,2015-06-28,4,Tier1_Metro
+IDFB0286309,Airport Road,Kolkata,West Bengal,East,2015-09-24,5,Tier1_Metro
+IDFB0815210,MG Road,Kolkata,West Bengal,East,2015-10-11,6,Tier1_Metro
+IDFB0704986,Business District,Pune,Maharashtra,West,2017-04-22,1,Tier2
+IDFB0205206,MG Road,Pune,Maharashtra,West,2017-06-20,2,Tier2
+IDFB0144153,Commercial Complex,Pune,Maharashtra,West,2018-02-10,3,Tier2
+IDFB0253468,City Centre,Pune,Maharashtra,West,2018-02-20,4,Tier2
+IDFB0323601,Airport Road,Pune,Maharashtra,West,2020-04-20,5,Tier2
+IDFB0562990,Market Yard,Pune,Maharashtra,West,2020-06-05,6,Tier2
+IDFB0370823,Civil Lines,Pune,Maharashtra,West,2020-09-13,7,Tier2
+IDFB0110040,Railway Station Road,Pune,Maharashtra,West,2020-09-19,8,Tier2
+IDFB0910223,Cantt Area,Pune,Maharashtra,West,2021-01-06,9,Tier2
+IDFB0739980,,Pune,Maharashtra,West,2021-09-15,10,Tier2
+IDFB0242331,Railway Station Road,Ahmedabad,Gujarat,West,2016-03-04,1,Tier2
+IDFB0504852,,Ahmedabad,Gujarat,West,2016-10-27,2,Tier2
+IDFB0291708,Airport Road,Ahmedabad,Gujarat,West,2016-10-31,3,Tier2
+IDFB0757713,Old City,Ahmedabad,Gujarat,West,2017-01-04,4,Tier2
+IDFB0261622,Ring Road,Ahmedabad,Gujarat,West,2018-05-04,5,Tier2
+IDFB0425909,City Centre,Ahmedabad,Gujarat,West,2018-09-22,6,Tier2
+IDFB0339477,Main Road,Ahmedabad,Gujarat,West,2019-04-28,7,Tier2
+IDFB0957527,Cantt Area,Ahmedabad,Gujarat,West,2020-04-30,8,Tier2
+IDFB0963730,Market Yard,Jaipur,Rajasthan,North,2016-07-13,1,Tier2
+IDFB0725440,Station Road,Jaipur,Rajasthan,North,2016-11-17,2,Tier2
+IDFB0614850,Cantt Area,Jaipur,Rajasthan,North,2017-03-01,3,Tier2
+IDFB0407689,Commercial Complex,Jaipur,Rajasthan,North,2017-10-11,4,Tier2
+IDFB0645337,Main Road,Jaipur,Rajasthan,North,2018-02-16,5,Tier2
+IDFB0283955,Gandhi Nagar,Jaipur,Rajasthan,North,2018-03-16,6,Tier2
+IDFB0855345,Old City,Jaipur,Rajasthan,North,2018-10-18,7,Tier2
+IDFB0172116,Business District,Jaipur,Rajasthan,North,2020-05-09,8,Tier2
+IDFB0232540,Ring Road,Jaipur,Rajasthan,North,2020-09-22,9,Tier2
+IDFB0339490,Model Town,Jaipur,Rajasthan,North,2021-05-30,10,Tier2
+IDFB0196670,Main Road,Lucknow,Uttar Pradesh,North,2016-03-08,1,Tier2
+IDFB0479736,Station Road,Lucknow,Uttar Pradesh,North,2016-10-10,2,Tier2
+IDFB0245131,Airport Road,Lucknow,Uttar Pradesh,North,2016-10-30,3,Tier2
+IDFB0572221,Central Avenue,Lucknow,Uttar Pradesh,North,2018-04-15,4,Tier2
+IDFB0447041,City Centre,Lucknow,Uttar Pradesh,North,2018-05-19,5,Tier2
+IDFB0788843,Cantt Area,Lucknow,Uttar Pradesh,North,2019-01-07,6,Tier2
+IDFB0868506,Commercial Complex,Lucknow,Uttar Pradesh,North,2019-02-21,7,Tier2
+IDFB0824798,Sector 1 Extension,Lucknow,Uttar Pradesh,North,2020-08-12,8,Tier2
+IDFB0647292,Civil Lines,Lucknow,Uttar Pradesh,North,2020-12-30,9,Tier2
+IDFB0872892,Civil Lines,Chandigarh,Chandigarh,North,2016-03-14,1,Tier2
+IDFB0872957,City Centre,Chandigarh,Chandigarh,North,2016-03-28,2,Tier2
+IDFB0837873,Industrial Area,Chandigarh,Chandigarh,North,2016-05-17,3,Tier2
+IDFB0235837,Ring Road,Chandigarh,Chandigarh,North,2016-05-23,4,Tier2
+IDFB0931800,Railway Station Road,Chandigarh,Chandigarh,North,2016-11-02,5,Tier2
+IDFB0458208,Station Road,Chandigarh,Chandigarh,North,2017-07-28,6,Tier2
+IDFB0468924,Main Road,Chandigarh,Chandigarh,North,2019-07-01,7,Tier2
+IDFB0189052,Commercial Complex,Chandigarh,Chandigarh,North,,8,Tier2
+IDFB0818427,Central Avenue,Chandigarh,Chandigarh,North,2021-04-28,9,Tier2
+IDFB0596268,MG Road,Chandigarh,Chandigarh,North,2021-05-29,10,Tier2
+IDFB0221194,Airport Road,Kochi,Kerala,South,2016-02-29,1,Tier2
+IDFB0369697,MG Road,Kochi,Kerala,South,2016-05-03,2,Tier2
+IDFB0536465,Civil Lines,Kochi,Kerala,South,2020-04-02,3,Tier2
+IDFB0863580,Bypass Road,Kochi,Kerala,South,2020-04-15,4,Tier2
+IDFB0446187,Cantt Area,Kochi,Kerala,South,2020-09-04,5,Tier2
+IDFB0507305,Industrial Area,Kochi,Kerala,South,2021-08-09,6,Tier2
+IDFB0811078,MG Road,Surat,Gujarat,West,2016-05-02,1,Tier2
+IDFB0741474,Main Road,Surat,Gujarat,West,2016-12-09,2,Tier2
+IDFB0312414,Market Yard,Surat,Gujarat,West,2016-12-25,3,Tier2
+IDFB0643576,Sector 1 Extension,Surat,Gujarat,West,2019-06-24,4,Tier2
+IDFB0277845,Cantt Area,Surat,Gujarat,West,2020-12-09,5,Tier2
+IDFB0890386,Ring Road,Surat,Gujarat,West,2021-02-17,6,Tier2
+IDFB0459162,Railway Station Road,Surat,Gujarat,West,2021-03-09,7,Tier2
+IDFB0792049,Central Avenue,Surat,Gujarat,West,2021-05-23,8,Tier2
+IDFB0563399,Old City,Surat,Gujarat,West,2021-10-08,9,Tier2
+IDFB0622516,Civil Lines,Surat,Gujarat,West,2021-10-25,10,Tier2
+IDFB0467782,Model Town,Indore,Madhya Pradesh,Central,2018-03-24,1,Tier2
+IDFB0977758,Main Road,Indore,Madhya Pradesh,Central,2018-03-31,2,Tier2
+IDFB0989947,Industrial Area,Indore,Madhya Pradesh,Central,2018-05-27,3,Tier2
+IDFB0142543,Business District,Indore,Madhya Pradesh,Central,2018-10-23,4,Tier2
+IDFB0845765,Ring Road,Indore,Madhya Pradesh,Central,2019-09-01,5,Tier2
+IDFB0167254,Civil Lines,Indore,Madhya Pradesh,Central,2020-07-15,6,Tier2
+IDFB0390241,Airport Road,Indore,Madhya Pradesh,Central,2020-10-30,7,Tier2
+IDFB0133015,Cantt Area,Nagpur,Maharashtra,West,2017-04-07,1,Tier2
+IDFB0391633,Sector 1 Extension,Nagpur,Maharashtra,West,2018-05-26,2,Tier2
+IDFB0737067,Industrial Area,Nagpur,Maharashtra,West,2019-02-01,3,Tier2
+IDFB0143503,Old City,Nagpur,Maharashtra,West,2020-04-15,4,Tier2
+IDFB0811201,Bypass Road,Nagpur,Maharashtra,West,2020-08-22,5,Tier2
+IDFB0843053,Station Road,Nagpur,Maharashtra,West,2021-01-19,6,Tier2
+IDFB0394723,New Town,Nagpur,Maharashtra,West,2021-04-14,7,Tier2
+IDFB0181755,Ring Road,Coimbatore,Tamil Nadu,South,2016-03-19,1,Tier2
+IDFB0817742,Station Road,Coimbatore,Tamil Nadu,South,2016-04-11,2,Tier2
+IDFB0307670,Market Yard,Coimbatore,Tamil Nadu,South,2017-07-10,3,Tier2
+IDFB0309024,Old City,Coimbatore,Tamil Nadu,South,2018-02-16,4,Tier2
+IDFB0963856,Bypass Road,Coimbatore,Tamil Nadu,South,2018-08-30,5,Tier2
+IDFB0598222,Industrial Area,Coimbatore,Tamil Nadu,South,2018-12-27,6,Tier2
+IDFB0368479,Commercial Complex,Coimbatore,Tamil Nadu,South,2019-06-19,7,Tier2
+IDFB0287365,Cantt Area,Coimbatore,Tamil Nadu,South,2019-12-21,8,Tier2
+IDFB0848917,Model Town,Coimbatore,Tamil Nadu,South,2020-07-17,9,Tier2
+IDFB0111289,Central Avenue,Coimbatore,Tamil Nadu,South,2021-02-05,10,Tier2
+IDFB0755934,Model Town,Vadodara,Gujarat,West,2016-05-28,1,Tier2
+IDFB0107053,Main Road,Vadodara,Gujarat,West,2017-10-14,2,Tier2
+IDFB0495106,Civil Lines,Vadodara,Gujarat,West,2018-01-03,3,Tier2
+IDFB0676730,New Town,Vadodara,Gujarat,West,2018-07-16,4,Tier2
+IDFB0696444,Railway Station Road,Vadodara,Gujarat,West,2019-01-20,5,Tier2
+IDFB0784378,Bypass Road,Vadodara,Gujarat,West,2019-11-17,6,Tier2
+IDFB0627067,Airport Road,Vadodara,Gujarat,West,2021-08-11,7,Tier2
+IDFB0935471,Cantt Area,Vadodara,Gujarat,West,2021-11-01,8,Tier2
+IDFB0959255,Market Yard,Vadodara,Gujarat,West,2021-12-30,9,Tier2
+IDFB0465436,Civil Lines,Bhopal,Madhya Pradesh,Central,2017-02-09,1,Tier2
+IDFB0629236,City Centre,Bhopal,Madhya Pradesh,Central,2017-05-20,2,Tier2
+IDFB0186793,Bypass Road,Bhopal,Madhya Pradesh,Central,2018-04-19,3,Tier2
+IDFB0138938,Industrial Area,Bhopal,Madhya Pradesh,Central,2018-05-23,4,Tier2
+IDFB0562318,Commercial Complex,Bhopal,Madhya Pradesh,Central,2018-09-19,5,Tier2
+IDFB0458669,Old City,Bhopal,Madhya Pradesh,Central,2019-08-30,6,Tier2
+IDFB0677033,Gandhi Nagar,Bhopal,Madhya Pradesh,Central,2020-05-17,7,Tier2
+IDFB0541887,MG Road,Bhopal,Madhya Pradesh,Central,2021-03-14,8,Tier2
+IDFB0822535,Industrial Area,Visakhapatnam,Andhra Pradesh,South,2016-04-26,1,Tier2
+IDFB0190202,Ring Road,Visakhapatnam,Andhra Pradesh,South,2016-05-23,2,Tier2
+IDFB0894651,Sector 1 Extension,Visakhapatnam,Andhra Pradesh,South,2016-09-19,3,Tier2
+IDFB0332169,Airport Road,Visakhapatnam,Andhra Pradesh,South,2017-12-09,4,Tier2
+IDFB0560767,Old City,Visakhapatnam,Andhra Pradesh,South,2018-06-13,5,Tier2
+IDFB0652246,Bypass Road,Visakhapatnam,Andhra Pradesh,South,2020-10-22,6,Tier2
+IDFB0685918,Main Road,Visakhapatnam,Andhra Pradesh,South,2021-06-19,7,Tier2
+IDFB0404264,City Centre,Visakhapatnam,Andhra Pradesh,South,2021-12-23,8,Tier2
+IDFB0495344,Commercial Complex,Patna,Bihar,East,2017-08-01,1,Tier2
+IDFB0129103,Airport Road,Patna,Bihar,East,2017-11-04,2,Tier2
+IDFB0664470,Sector 1 Extension,Patna,Bihar,East,2018-05-02,3,Tier2
+IDFB0146087,Business District,Patna,Bihar,East,2018-11-16,4,Tier2
+IDFB0641083,New Town,Patna,Bihar,East,2019-06-01,5,Tier2
+IDFB0520042,Railway Station Road,Patna,Bihar,East,2019-06-30,6,Tier2
+IDFB0670421,Station Road,Patna,Bihar,East,2020-04-10,7,Tier2
+IDFB0939981,Old City,Patna,Bihar,East,2021-10-07,8,Tier2
+IDFB0690208,MG Road,Patna,Bihar,East,2021-11-11,9,Tier2
+IDFB0227853,City Centre,Patna,Bihar,East,2021-11-17,10,Tier2
+IDFB0539918,Sector 1 Extension,Kanpur,Uttar Pradesh,North,2016-09-26,1,Tier2
+IDFB0747909,Ring Road,Kanpur,Uttar Pradesh,North,2017-01-16,2,Tier2
+IDFB0130843,Industrial Area,Kanpur,Uttar Pradesh,North,2017-11-14,3,Tier2
+IDFB0372863,New Town,Kanpur,Uttar Pradesh,North,2018-10-05,4,Tier2
+IDFB0235750,Railway Station Road,Kanpur,Uttar Pradesh,North,2019-01-07,5,Tier2
+IDFB0836212,Commercial Complex,Kanpur,Uttar Pradesh,North,2020-07-13,6,Tier2
+IDFB0917143,,Kanpur,Uttar Pradesh,North,2020-08-21,7,Tier2
+IDFB0123892,Station Road,Kanpur,Uttar Pradesh,North,2021-02-22,8,Tier2
+IDFB0137355,Market Yard,Kanpur,Uttar Pradesh,North,2021-04-22,9,Tier2
+IDFB0753814,Railway Station Road,Nashik,Maharashtra,West,2016-02-18,1,Tier2
+IDFB0362724,Sector 1 Extension,Nashik,Maharashtra,West,2017-09-29,2,Tier2
+IDFB0852559,Market Yard,Nashik,Maharashtra,West,2018-07-19,3,Tier2
+IDFB0307333,Airport Road,Nashik,Maharashtra,West,2018-09-28,4,Tier2
+IDFB0835437,Bypass Road,Nashik,Maharashtra,West,2019-03-09,5,Tier2
+IDFB0656114,,Nashik,Maharashtra,West,2019-08-12,6,Tier2
+IDFB0557992,Commercial Complex,Nashik,Maharashtra,West,2019-12-26,7,Tier2
+IDFB0876755,Business District,Ludhiana,Punjab,North,2017-10-16,1,Tier2
+IDFB0758384,Cantt Area,Ludhiana,Punjab,North,2018-04-16,2,Tier2
+IDFB0949879,Railway Station Road,Ludhiana,Punjab,North,2020-03-19,3,Tier2
+IDFB0464480,Ring Road,Ludhiana,Punjab,North,2020-08-20,4,Tier2
+IDFB0289933,Main Road,Ludhiana,Punjab,North,2021-12-08,5,Tier2
+IDFB0431217,Old City,Ludhiana,Punjab,North,2021-12-27,6,Tier2
+IDFB0200722,Model Town,Bhubaneswar,Odisha,East,2016-12-27,1,Tier2
+IDFB0310694,Market Yard,Bhubaneswar,Odisha,East,2017-01-31,2,Tier2
+IDFB0697583,New Town,Bhubaneswar,Odisha,East,2017-06-26,3,Tier2
+IDFB0815530,Bypass Road,Bhubaneswar,Odisha,East,2017-07-02,4,Tier2
+IDFB0474957,Ring Road,Bhubaneswar,Odisha,East,2018-03-07,5,Tier2
+IDFB0960853,Airport Road,Bhubaneswar,Odisha,East,2018-03-08,6,Tier2
+IDFB0478875,Business District,Bhubaneswar,Odisha,East,2018-06-12,7,Tier2
+IDFB0221016,Industrial Area,Bhubaneswar,Odisha,East,2018-09-07,8,Tier2
+IDFB0838943,Railway Station Road,Bhubaneswar,Odisha,East,2018-11-28,9,Tier2
+IDFB0630244,MG Road,Bhubaneswar,Odisha,East,2019-07-14,10,Tier2
+IDFB0280870,Bypass Road,Agra,Uttar Pradesh,North,2018-04-10,1,Tier3
+IDFB0981028,Cantt Area,Agra,Uttar Pradesh,North,2018-06-03,2,Tier3
+IDFB0265703,Sector 1 Extension,Agra,Uttar Pradesh,North,2018-10-16,3,Tier3
+IDFB0396846,Ring Road,Agra,Uttar Pradesh,North,2019-03-11,4,Tier3
+IDFB0805626,Business District,Agra,Uttar Pradesh,North,2020-02-14,5,Tier3
+IDFB0199873,Civil Lines,Agra,Uttar Pradesh,North,2021-11-07,6,Tier3
+IDFB0707942,Station Road,Agra,Uttar Pradesh,North,2023-05-29,7,Tier3
+IDFB0164954,Market Yard,Agra,Uttar Pradesh,North,2023-08-22,8,Tier3
+IDFB0471793,Model Town,Varanasi,Uttar Pradesh,North,2018-11-14,1,Tier3
+IDFB0550972,Old City,Varanasi,Uttar Pradesh,North,2019-02-01,2,Tier3
+IDFB0320290,New Town,Varanasi,Uttar Pradesh,North,2021-08-31,3,Tier3
+IDFB0730120,Cantt Area,Varanasi,Uttar Pradesh,North,2023-03-08,4,Tier3
+IDFB0734254,Old City,Meerut,Uttar Pradesh,North,2018-02-24,1,Tier3
+IDFB0273095,Gandhi Nagar,Meerut,Uttar Pradesh,North,2018-06-17,2,Tier3
+IDFB0199406,Airport Road,Meerut,Uttar Pradesh,North,2020-01-13,3,Tier3
+IDFB0637458,Model Town,Meerut,Uttar Pradesh,North,2020-03-31,4,Tier3
+IDFB0930838,Business District,Meerut,Uttar Pradesh,North,2022-07-29,5,Tier3
+IDFB0713013,Airport Road,Rajkot,Gujarat,West,2018-12-14,1,Tier3
+IDFB0457537,Business District,Rajkot,Gujarat,West,2021-08-18,2,Tier3
+IDFB0943916,Cantt Area,Rajkot,Gujarat,West,2022-07-15,3,Tier3
+IDFB0525455,Industrial Area,Amritsar,Punjab,North,2019-04-22,1,Tier3
+IDFB0316875,Bypass Road,Amritsar,Punjab,North,2019-06-30,2,Tier3
+IDFB0857737,Gandhi Nagar,Amritsar,Punjab,North,2019-10-18,3,Tier3
+IDFB0293795,New Town,Amritsar,Punjab,North,2021-02-18,4,Tier3
+IDFB0173978,Central Avenue,Amritsar,Punjab,North,2022-07-20,5,Tier3
+IDFB0454225,Railway Station Road,Jalandhar,Punjab,North,2018-02-13,1,Tier3
+IDFB0326542,Station Road,Jalandhar,Punjab,North,2019-02-18,2,Tier3
+IDFB0791809,Main Road,Jalandhar,Punjab,North,,3,Tier3
+IDFB0525859,Commercial Complex,Jalandhar,Punjab,North,2021-12-27,4,Tier3
+IDFB0697243,City Centre,Jalandhar,Punjab,North,2023-04-05,5,Tier3
+IDFB0702840,Sector 1 Extension,Raipur,Chhattisgarh,Central,2018-11-11,1,Tier3
+IDFB0123929,Business District,Raipur,Chhattisgarh,Central,2022-05-15,2,Tier3
+IDFB0220343,Market Yard,Raipur,Chhattisgarh,Central,2023-10-10,3,Tier3
+IDFB0745289,Model Town,Raipur,Chhattisgarh,Central,2023-12-24,4,Tier3
+IDFB0898286,Model Town,Ranchi,Jharkhand,East,2020-08-28,1,Tier3
+IDFB0304940,Cantt Area,Ranchi,Jharkhand,East,2020-11-17,2,Tier3
+IDFB0779487,Station Road,Ranchi,Jharkhand,East,2022-12-23,3,Tier3
+IDFB0565928,Bypass Road,Jamshedpur,Jharkhand,East,2018-02-14,1,Tier3
+IDFB0948851,Railway Station Road,Jamshedpur,Jharkhand,East,2019-02-08,2,Tier3
+IDFB0775969,Cantt Area,Jamshedpur,Jharkhand,East,2020-10-24,3,Tier3
+IDFB0179897,New Town,Jamshedpur,Jharkhand,East,2020-11-25,4,Tier3
+IDFB0676104,Market Yard,Jamshedpur,Jharkhand,East,2021-02-03,5,Tier3
+IDFB0726562,Industrial Area,Jamshedpur,Jharkhand,East,2021-10-28,6,Tier3
+IDFB0656173,New Town,Dehradun,Uttarakhand,North,2018-07-04,1,Tier3
+IDFB0399631,Sector 1 Extension,Dehradun,Uttarakhand,North,2018-08-28,2,Tier3
+IDFB0606716,Railway Station Road,Dehradun,Uttarakhand,North,2019-10-18,3,Tier3
+IDFB0786934,City Centre,Dehradun,Uttarakhand,North,2019-11-24,4,Tier3
+IDFB0382859,Model Town,Dehradun,Uttarakhand,North,2022-04-30,5,Tier3
+IDFB0687878,Cantt Area,Dehradun,Uttarakhand,North,2022-05-02,6,Tier3
+IDFB0397301,Ring Road,Dehradun,Uttarakhand,North,2023-04-17,7,Tier3
+IDFB0795827,Central Avenue,Dehradun,Uttarakhand,North,2023-07-23,8,Tier3
+IDFB0550379,Station Road,Guwahati,Assam,East,2018-02-27,1,Tier3
+IDFB0854056,Industrial Area,Guwahati,Assam,East,2018-04-21,2,Tier3
+IDFB0600808,Model Town,Guwahati,Assam,East,2018-06-25,3,Tier3
+IDFB0363111,Railway Station Road,Guwahati,Assam,East,2019-10-04,4,Tier3
+IDFB0892198,Airport Road,Guwahati,Assam,East,2020-09-30,5,Tier3
+IDFB0355546,Cantt Area,Guwahati,Assam,East,,6,Tier3
+IDFB0147640,Bypass Road,Guwahati,Assam,East,2022-05-17,7,Tier3
+IDFB0648782,Market Yard,Guwahati,Assam,East,2022-08-02,8,Tier3
+IDFB0754571,Railway Station Road,Siliguri,West Bengal,East,2019-08-15,1,Tier3
+IDFB0537421,Market Yard,Siliguri,West Bengal,East,2020-10-01,2,Tier3
+IDFB0577824,Station Road,Siliguri,West Bengal,East,2023-04-03,3,Tier3
+IDFB0480949,Cantt Area,Durgapur,West Bengal,East,2018-08-02,1,Tier3
+IDFB0564376,Ring Road,Durgapur,West Bengal,East,2020-04-14,2,Tier3
+IDFB0246568,Market Yard,Durgapur,West Bengal,East,2022-01-01,3,Tier3
+IDFB0987684,,Mysore,Karnataka,South,2019-07-16,1,Tier3
+IDFB0476631,Main Road,Mysore,Karnataka,South,2020-12-09,2,Tier3
+IDFB0388101,Sector 1 Extension,Mysore,Karnataka,South,2021-04-03,3,Tier3
+IDFB0384700,Market Yard,Mysore,Karnataka,South,2022-01-31,4,Tier3
+IDFB0739430,City Centre,Mysore,Karnataka,South,2022-09-04,5,Tier3
+IDFB0818315,Model Town,Mysore,Karnataka,South,2022-09-15,6,Tier3
+IDFB0860296,Commercial Complex,Mysore,Karnataka,South,2023-02-09,7,Tier3
+IDFB0692330,Bypass Road,Mysore,Karnataka,South,2023-12-15,8,Tier3
+IDFB0207447,Station Road,Mangalore,Karnataka,South,2018-06-11,1,Tier3
+IDFB0333372,MG Road,Mangalore,Karnataka,South,2020-02-17,2,Tier3
+IDFB0667959,Commercial Complex,Mangalore,Karnataka,South,2020-02-18,3,Tier3
+IDFB0391806,Bypass Road,Mangalore,Karnataka,South,2020-03-13,4,Tier3
+IDFB0176014,New Town,Mangalore,Karnataka,South,2020-09-07,5,Tier3
+IDFB0892501,Airport Road,Mangalore,Karnataka,South,2020-10-16,6,Tier3
+IDFB0190640,City Centre,Mangalore,Karnataka,South,2021-02-15,7,Tier3
+IDFB0809131,Old City,Mangalore,Karnataka,South,2023-08-19,8,Tier3
+IDFB0618422,Gandhi Nagar,Hubli,Karnataka,South,2020-08-19,1,Tier3
+IDFB0881007,Business District,Hubli,Karnataka,South,2022-03-09,2,Tier3
+IDFB0239840,Industrial Area,Hubli,Karnataka,South,2023-05-15,3,Tier3
+IDFB0979287,Bypass Road,Hubli,Karnataka,South,2023-06-06,4,Tier3
+IDFB0509076,Old City,Madurai,Tamil Nadu,South,2019-05-06,1,Tier3
+IDFB0949217,New Town,Madurai,Tamil Nadu,South,2020-05-23,2,Tier3
+IDFB0258004,Commercial Complex,Madurai,Tamil Nadu,South,2023-01-07,3,Tier3
+IDFB0182321,Gandhi Nagar,Tiruchirappalli,Tamil Nadu,South,2019-09-21,1,Tier3
+IDFB0670040,Airport Road,Tiruchirappalli,Tamil Nadu,South,2020-01-24,2,Tier3
+IDFB0187054,Market Yard,Tiruchirappalli,Tamil Nadu,South,2021-04-06,3,Tier3
+IDFB0552972,Old City,Tiruchirappalli,Tamil Nadu,South,2021-08-25,4,Tier3
+IDFB0691623,Industrial Area,Tiruchirappalli,Tamil Nadu,South,2022-10-18,5,Tier3
+IDFB0329378,Railway Station Road,Salem,Tamil Nadu,South,2018-02-08,1,Tier3
+IDFB0475182,Civil Lines,Salem,Tamil Nadu,South,2018-11-08,2,Tier3
+IDFB0789190,City Centre,Salem,Tamil Nadu,South,2020-05-23,3,Tier3
+IDFB0861240,Sector 1 Extension,Salem,Tamil Nadu,South,2021-05-09,4,Tier3
+IDFB0442953,Industrial Area,Salem,Tamil Nadu,South,2021-06-24,5,Tier3
+IDFB0484192,Ring Road,Salem,Tamil Nadu,South,2023-03-14,6,Tier3
+IDFB0223084,Airport Road,Salem,Tamil Nadu,South,2023-06-09,7,Tier3
+IDFB0188381,Old City,Vijayawada,Andhra Pradesh,South,2021-02-17,1,Tier3
+IDFB0479263,Industrial Area,Vijayawada,Andhra Pradesh,South,2021-06-02,2,Tier3
+IDFB0968770,Main Road,Vijayawada,Andhra Pradesh,South,2022-11-30,3,Tier3
+IDFB0483321,Model Town,Vijayawada,Andhra Pradesh,South,2022-12-12,4,Tier3
+IDFB0125288,Bypass Road,Vijayawada,Andhra Pradesh,South,2023-12-12,5,Tier3
+IDFB0895813,Bypass Road,Guntur,Andhra Pradesh,South,2020-03-09,1,Tier3
+IDFB0576440,Ring Road,Guntur,Andhra Pradesh,South,2022-02-17,2,Tier3
+IDFB0996231,Central Avenue,Guntur,Andhra Pradesh,South,2022-05-07,3,Tier3
+IDFB0395126,Railway Station Road,Guntur,Andhra Pradesh,South,2022-05-18,4,Tier3
+IDFB0951288,Civil Lines,Guntur,Andhra Pradesh,South,2022-06-09,5,Tier3
+IDFB0123425,Bypass Road,Warangal,Telangana,South,2018-08-25,1,Tier3
+IDFB0782837,Central Avenue,Warangal,Telangana,South,2020-06-25,2,Tier3
+IDFB0982573,City Centre,Warangal,Telangana,South,2023-10-14,3,Tier3
+IDFB0882019,Market Yard,Aurangabad,Maharashtra,West,2018-09-20,1,Tier3
+IDFB0955902,Industrial Area,Aurangabad,Maharashtra,West,2018-12-01,2,Tier3
+IDFB0780529,Civil Lines,Aurangabad,Maharashtra,West,2018-12-11,3,Tier3
+IDFB0542553,MG Road,Aurangabad,Maharashtra,West,2021-01-25,4,Tier3
+IDFB0357373,Ring Road,Aurangabad,Maharashtra,West,2021-06-05,5,Tier3
+IDFB0846799,Station Road,Aurangabad,Maharashtra,West,2021-10-02,6,Tier3
+IDFB0805049,Model Town,Solapur,Maharashtra,West,2021-10-17,1,Tier3
+IDFB0243356,Gandhi Nagar,Solapur,Maharashtra,West,2023-02-24,2,Tier3
+IDFB0617642,Industrial Area,Solapur,Maharashtra,West,2023-06-26,3,Tier3
+IDFB0611748,Bypass Road,Solapur,Maharashtra,West,2023-11-07,4,Tier3
+IDFB0941223,Old City,Kolhapur,Maharashtra,West,2018-01-16,1,Tier3
+IDFB0215266,Bypass Road,Kolhapur,Maharashtra,West,2018-07-09,2,Tier3
+IDFB0542091,MG Road,Kolhapur,Maharashtra,West,2018-10-24,3,Tier3
+IDFB0540880,Cantt Area,Kolhapur,Maharashtra,West,2019-01-01,4,Tier3
+IDFB0253290,Gandhi Nagar,Kolhapur,Maharashtra,West,2021-12-01,5,Tier3
+IDFB0357656,Sector 1 Extension,Kolhapur,Maharashtra,West,2022-03-29,6,Tier3
+IDFB0877238,Airport Road,Kolhapur,Maharashtra,West,2022-08-09,7,Tier3
+IDFB0387351,Model Town,Navi Mumbai,Maharashtra,West,2019-11-18,1,Tier3
+IDFB0162083,New Town,Navi Mumbai,Maharashtra,West,2020-04-17,2,Tier3
+IDFB0594345,Cantt Area,Navi Mumbai,Maharashtra,West,2021-08-07,3,Tier3
+IDFB0423427,City Centre,Navi Mumbai,Maharashtra,West,2022-03-19,4,Tier3
+IDFB0346844,Station Road,Thane,Maharashtra,West,2018-03-12,1,Tier3
+IDFB0729173,Industrial Area,Thane,Maharashtra,West,2018-09-13,2,Tier3
+IDFB0852084,Market Yard,Thane,Maharashtra,West,2019-04-16,3,Tier3
+IDFB0594836,Business District,Thane,Maharashtra,West,2019-09-29,4,Tier3
+IDFB0723678,Central Avenue,Thane,Maharashtra,West,2020-01-05,5,Tier3
+IDFB0633316,Sector 1 Extension,Thane,Maharashtra,West,2021-05-28,6,Tier3
+IDFB0334838,Bypass Road,Thane,Maharashtra,West,2023-02-23,7,Tier3
+IDFB0563421,City Centre,Thane,Maharashtra,West,2023-05-25,8,Tier3
+IDFB0608307,Bypass Road,Rajahmundry,Andhra Pradesh,South,2019-12-08,1,Tier3
+IDFB0522173,Railway Station Road,Rajahmundry,Andhra Pradesh,South,2021-02-25,2,Tier3
+IDFB0458691,Sector 1 Extension,Rajahmundry,Andhra Pradesh,South,2021-06-30,3,Tier3
+IDFB0792322,Commercial Complex,Rajahmundry,Andhra Pradesh,South,2022-07-07,4,Tier3
+IDFB0111405,Model Town,Tirupati,Andhra Pradesh,South,2018-07-23,1,Tier3
+IDFB0595605,Cantt Area,Tirupati,Andhra Pradesh,South,2019-01-14,2,Tier3
+IDFB0489609,Airport Road,Tirupati,Andhra Pradesh,South,2019-07-05,3,Tier3
+IDFB0571878,Commercial Complex,Tirupati,Andhra Pradesh,South,2020-06-09,4,Tier3
+IDFB0935477,Station Road,Tirupati,Andhra Pradesh,South,2020-06-24,5,Tier3
+IDFB0358529,Industrial Area,Tirupati,Andhra Pradesh,South,2022-06-25,6,Tier3
+IDFB0847936,Market Yard,Tirupati,Andhra Pradesh,South,2023-05-31,7,Tier3
+IDFB0699654,Cantt Area,Gwalior,Madhya Pradesh,Central,2019-08-16,1,Tier3
+IDFB0907799,Ring Road,Gwalior,Madhya Pradesh,Central,2019-10-05,2,Tier3
+IDFB0286960,Commercial Complex,Gwalior,Madhya Pradesh,Central,2019-10-07,3,Tier3
+IDFB0101431,Railway Station Road,Gwalior,Madhya Pradesh,Central,2020-11-28,4,Tier3
+IDFB0314226,Station Road,Gwalior,Madhya Pradesh,Central,2021-08-11,5,Tier3
+IDFB0961319,Civil Lines,Gwalior,Madhya Pradesh,Central,2022-08-31,6,Tier3
+IDFB0827388,Railway Station Road,Jabalpur,Madhya Pradesh,Central,2018-12-04,1,Tier3
+IDFB0591429,Cantt Area,Jabalpur,Madhya Pradesh,Central,2019-06-10,2,Tier3
+IDFB0186883,Market Yard,Jabalpur,Madhya Pradesh,Central,2021-01-10,3,Tier3
+IDFB0884959,Sector 1 Extension,Jabalpur,Madhya Pradesh,Central,2021-12-11,4,Tier3
+IDFB0426535,Old City,Ujjain,Madhya Pradesh,Central,2018-03-19,1,Tier3
+IDFB0431453,Business District,Ujjain,Madhya Pradesh,Central,2019-01-08,2,Tier3
+IDFB0425841,,Ujjain,Madhya Pradesh,Central,2020-02-09,3,Tier3
+IDFB0525157,New Town,Ujjain,Madhya Pradesh,Central,2020-03-01,4,Tier3
+IDFB0179718,Sector 1 Extension,Ujjain,Madhya Pradesh,Central,2021-05-28,5,Tier3
+IDFB0683417,Civil Lines,Ujjain,Madhya Pradesh,Central,2022-09-04,6,Tier3
+IDFB0420551,Cantt Area,Ujjain,Madhya Pradesh,Central,2023-09-04,7,Tier3
+IDFB0844495,Old City,Udaipur,Rajasthan,North,2018-10-02,1,Tier3
+IDFB0598342,Market Yard,Udaipur,Rajasthan,North,2018-11-01,2,Tier3
+IDFB0349013,Railway Station Road,Udaipur,Rajasthan,North,2019-03-10,3,Tier3
+IDFB0407723,MG Road,Udaipur,Rajasthan,North,2019-07-30,4,Tier3
+IDFB0691518,Model Town,Udaipur,Rajasthan,North,2022-01-13,5,Tier3
+IDFB0218829,Gandhi Nagar,Udaipur,Rajasthan,North,2022-06-03,6,Tier3
+IDFB0309657,Industrial Area,Jodhpur,Rajasthan,North,2018-02-12,1,Tier3
+IDFB0494841,Model Town,Jodhpur,Rajasthan,North,2019-09-16,2,Tier3
+IDFB0866974,Bypass Road,Jodhpur,Rajasthan,North,2020-04-26,3,Tier3
+IDFB0214907,Civil Lines,Jodhpur,Rajasthan,North,2021-04-04,4,Tier3
+IDFB0445398,Commercial Complex,Jodhpur,Rajasthan,North,2021-05-06,5,Tier3
+IDFB0424759,Market Yard,Jodhpur,Rajasthan,North,2022-03-21,6,Tier3
+IDFB0288608,Market Yard,Kota,Rajasthan,North,2019-01-13,1,Tier3
+IDFB0302548,Ring Road,Kota,Rajasthan,North,2021-09-20,2,Tier3
+IDFB0521820,Railway Station Road,Kota,Rajasthan,North,2022-04-16,3,Tier3
+IDFB0138248,Airport Road,Kota,Rajasthan,North,2023-01-05,4,Tier3
+IDFB0977573,Central Avenue,Kota,Rajasthan,North,2023-04-09,5,Tier3
+IDFB0636415,New Town,Ajmer,Rajasthan,North,2018-05-13,1,Tier3
+IDFB0245808,Railway Station Road,Ajmer,Rajasthan,North,2019-01-05,2,Tier3
+IDFB0778688,Civil Lines,Ajmer,Rajasthan,North,2019-02-16,3,Tier3
+IDFB0315433,Industrial Area,Ajmer,Rajasthan,North,2019-05-24,4,Tier3
+IDFB0904112,Airport Road,Ajmer,Rajasthan,North,2019-10-06,5,Tier3
+IDFB0255161,Old City,Ajmer,Rajasthan,North,2020-07-17,6,Tier3
+IDFB0782331,Railway Station Road,Bikaner,Rajasthan,North,2018-03-05,1,Tier3
+IDFB0562666,Cantt Area,Bikaner,Rajasthan,North,2020-09-30,2,Tier3
+IDFB0211440,MG Road,Bikaner,Rajasthan,North,2021-07-25,3,Tier3
+IDFB0684269,Commercial Complex,Bikaner,Rajasthan,North,2021-09-19,4,Tier3
+IDFB0495955,Industrial Area,Bikaner,Rajasthan,North,2022-04-30,5,Tier3
+IDFB0314835,Market Yard,Bikaner,Rajasthan,North,2022-06-30,6,Tier3
+IDFB0634104,Central Avenue,Bikaner,Rajasthan,North,2022-08-16,7,Tier3
+IDFB0448919,,Bikaner,Rajasthan,North,2023-06-01,8,Tier3
+IDFB0641103,Gandhi Nagar,Faridabad,Haryana,North,2019-02-25,1,Tier3
+IDFB0850136,Cantt Area,Faridabad,Haryana,North,2019-10-11,2,Tier3
+IDFB0841157,Airport Road,Faridabad,Haryana,North,2020-08-16,3,Tier3
+IDFB0976109,Ring Road,Faridabad,Haryana,North,2020-11-05,4,Tier3
+IDFB0306782,Business District,Faridabad,Haryana,North,2021-05-07,5,Tier3
+IDFB0574257,Industrial Area,Gurgaon,Haryana,North,2018-04-20,1,Tier3
+IDFB0865231,Railway Station Road,Gurgaon,Haryana,North,2018-12-07,2,Tier3
+IDFB0242191,Civil Lines,Gurgaon,Haryana,North,2019-07-13,3,Tier3
+IDFB0350222,Gandhi Nagar,Gurgaon,Haryana,North,2020-03-21,4,Tier3
+IDFB0696979,Commercial Complex,Gurgaon,Haryana,North,2020-09-28,5,Tier3
+IDFB0669823,Main Road,Gurgaon,Haryana,North,2022-09-07,6,Tier3
+IDFB0672679,Station Road,Gurgaon,Haryana,North,2023-05-12,7,Tier3
+IDFB0674469,City Centre,Panipat,Haryana,North,2018-01-16,1,Tier3
+IDFB0950658,Gandhi Nagar,Panipat,Haryana,North,2018-09-18,2,Tier3
+IDFB0179976,Main Road,Panipat,Haryana,North,2019-05-18,3,Tier3
+IDFB0576421,Airport Road,Panipat,Haryana,North,2019-08-20,4,Tier3
+IDFB0133576,Central Avenue,Panipat,Haryana,North,2019-11-22,5,Tier3
+IDFB0522985,Civil Lines,Panipat,Haryana,North,2020-12-18,6,Tier3
+IDFB0288814,Railway Station Road,Panipat,Haryana,North,2021-10-02,7,Tier3
+IDFB0452575,Station Road,Rohtak,Haryana,North,2018-03-08,1,Tier3
+IDFB0645019,Ring Road,Rohtak,Haryana,North,2019-07-21,2,Tier3
+IDFB0237860,Cantt Area,Rohtak,Haryana,North,2019-10-12,3,Tier3
+IDFB0376465,Model Town,Rohtak,Haryana,North,2020-03-28,4,Tier3
+IDFB0355990,Market Yard,Rohtak,Haryana,North,2021-06-14,5,Tier3
+IDFB0695627,City Centre,Rohtak,Haryana,North,2022-04-13,6,Tier3
+IDFB0448229,Business District,Rohtak,Haryana,North,2022-08-15,7,Tier3
+IDFB0156070,Civil Lines,Rohtak,Haryana,North,2023-04-02,8,Tier3
+IDFB0528889,Railway Station Road,Shimla,Himachal Pradesh,North,2018-06-05,1,Tier3
+IDFB0965196,Airport Road,Shimla,Himachal Pradesh,North,2019-02-24,2,Tier3
+IDFB0555036,New Town,Shimla,Himachal Pradesh,North,2019-08-16,3,Tier3
+IDFB0223070,City Centre,Shimla,Himachal Pradesh,North,2021-11-15,4,Tier3
+IDFB0693459,Sector 1 Extension,Shimla,Himachal Pradesh,North,2022-07-10,5,Tier3
+IDFB0220194,Old City,Shimla,Himachal Pradesh,North,2022-08-13,6,Tier3
+IDFB0651519,Main Road,Shimla,Himachal Pradesh,North,2023-04-09,7,Tier3
+IDFB0446412,Gandhi Nagar,Shimla,Himachal Pradesh,North,2023-07-31,8,Tier3
+IDFB0173190,Railway Station Road,Jammu,Jammu and Kashmir,North,2018-04-10,1,Tier3
+IDFB0356211,New Town,Jammu,Jammu and Kashmir,North,2018-08-12,2,Tier3
+IDFB0230489,Model Town,Jammu,Jammu and Kashmir,North,2021-04-27,3,Tier3
+IDFB0985398,Industrial Area,Jammu,Jammu and Kashmir,North,2021-08-06,4,Tier3
+IDFB0568669,City Centre,Jammu,Jammu and Kashmir,North,2022-09-18,5,Tier3
+IDFB0354119,Old City,Jammu,Jammu and Kashmir,North,2022-11-06,6,Tier3
+IDFB0627050,Sector 1 Extension,Jammu,Jammu and Kashmir,North,2023-11-03,7,Tier3
+IDFB0944373,Model Town,Panaji,Goa,West,2018-08-01,1,Tier3
+IDFB0272097,Main Road,Panaji,Goa,West,2019-03-08,2,Tier3
+IDFB0332552,Civil Lines,Panaji,Goa,West,2020-09-06,3,Tier3
+IDFB0781056,Gandhi Nagar,Panaji,Goa,West,2021-06-08,4,Tier3
+IDFB0882890,New Town,Panaji,Goa,West,2023-05-03,5,Tier3
+IDFB0542049,City Centre,Panaji,Goa,West,2023-11-26,6,Tier3
+IDFB0165676,MG Road,Thiruvananthapuram,Kerala,South,2018-10-21,1,Tier3
+IDFB0562181,City Centre,Thiruvananthapuram,Kerala,South,2019-02-08,2,Tier3
+IDFB0571899,Main Road,Thiruvananthapuram,Kerala,South,2019-05-18,3,Tier3
+IDFB0955057,Airport Road,Thiruvananthapuram,Kerala,South,2019-05-23,4,Tier3
+IDFB0656225,Railway Station Road,Thiruvananthapuram,Kerala,South,2019-06-17,5,Tier3
+IDFB0516551,Central Avenue,Thiruvananthapuram,Kerala,South,2023-01-31,6,Tier3
+IDFB0248141,Civil Lines,Thiruvananthapuram,Kerala,South,2023-10-30,7,Tier3
+IDFB0914389,Industrial Area,Kozhikode,Kerala,South,2018-05-08,1,Tier3
+IDFB0914258,City Centre,Kozhikode,Kerala,South,2018-07-07,2,Tier3
+IDFB0595599,Railway Station Road,Kozhikode,Kerala,South,2020-08-03,3,Tier3
+IDFB0316539,Sector 1 Extension,Kozhikode,Kerala,South,2021-06-08,4,Tier3
+IDFB0312539,Ring Road,Kozhikode,Kerala,South,2023-02-07,5,Tier3
+IDFB0300810,MG Road,Thrissur,Kerala,South,2018-08-30,1,Tier3
+IDFB0152431,Central Avenue,Thrissur,Kerala,South,2020-03-11,2,Tier3
+IDFB0781694,Bypass Road,Thrissur,Kerala,South,,3,Tier3
+IDFB0211254,Business District,Thrissur,Kerala,South,2021-12-21,4,Tier3
+IDFB0420947,Main Road,Thrissur,Kerala,South,2023-04-20,5,Tier3
+IDFB0346882,Central Avenue,Puducherry,Puducherry,South,2018-11-20,1,Tier3
+IDFB0625785,Main Road,Puducherry,Puducherry,South,2019-07-07,2,Tier3
+IDFB0796874,City Centre,Puducherry,Puducherry,South,2021-01-26,3,Tier3
+IDFB0409814,Market Yard,Puducherry,Puducherry,South,2021-07-05,4,Tier3
+IDFB0928888,Business District,Puducherry,Puducherry,South,2021-10-03,5,Tier3
+IDFB0386574,Ring Road,Puducherry,Puducherry,South,2022-08-28,6,Tier3
+IDFB0490611,Civil Lines,Puducherry,Puducherry,South,2022-09-18,7,Tier3
+IDFB0942755,Gandhi Nagar,Puducherry,Puducherry,South,2022-12-29,8,Tier3
+IDFB0656597,Ring Road,Noida,Uttar Pradesh,North,2019-04-20,1,Tier3
+IDFB0147544,Civil Lines,Noida,Uttar Pradesh,North,2020-01-10,2,Tier3
+IDFB0107316,Old City,Noida,Uttar Pradesh,North,2020-07-14,3,Tier3
+IDFB0728830,Airport Road,Noida,Uttar Pradesh,North,2020-07-26,4,Tier3
+IDFB0715054,Bypass Road,Noida,Uttar Pradesh,North,2021-02-07,5,Tier3
+IDFB0398361,Sector 1 Extension,Noida,Uttar Pradesh,North,2021-05-17,6,Tier3
+IDFB0663352,Commercial Complex,Noida,Uttar Pradesh,North,2023-10-15,7,Tier3
+IDFB0363091,Station Road,Noida,Uttar Pradesh,North,2023-11-18,8,Tier3
+IDFB0135244,Commercial Complex,Ghaziabad,Uttar Pradesh,North,2018-12-24,1,Tier3
+IDFB0752122,Bypass Road,Ghaziabad,Uttar Pradesh,North,2019-11-05,2,Tier3
+IDFB0584056,,Ghaziabad,Uttar Pradesh,North,2020-01-05,3,Tier3
+IDFB0887052,Central Avenue,Ghaziabad,Uttar Pradesh,North,2020-02-16,4,Tier3
+IDFB0713307,Ring Road,Ghaziabad,Uttar Pradesh,North,2020-10-04,5,Tier3
+IDFB0503398,Old City,Ghaziabad,Uttar Pradesh,North,2021-03-13,6,Tier3
+IDFB0436385,Civil Lines,Allahabad,Uttar Pradesh,North,2018-09-04,1,Tier3
+IDFB0790238,Bypass Road,Allahabad,Uttar Pradesh,North,2020-01-07,2,Tier3
+IDFB0606979,,Allahabad,Uttar Pradesh,North,2023-08-10,3,Tier3
+IDFB0722720,Cantt Area,Agra,Uttar Pradesh,North,2021-04-08,1,Tier3
+IDFB0917526,Bypass Road,Agra,Uttar Pradesh,North,2023-09-03,2,Tier3
+IDFB0908697,Central Avenue,Agra,Uttar Pradesh,North,2023-10-18,3,Tier3
+IDFB0612877,Bypass Road,Varanasi,Uttar Pradesh,North,2019-04-05,1,Tier3
+IDFB0670592,Commercial Complex,Varanasi,Uttar Pradesh,North,2020-08-21,2,Tier3
+IDFB0331982,Main Road,Varanasi,Uttar Pradesh,North,,3,Tier3
+IDFB0994051,Airport Road,Varanasi,Uttar Pradesh,North,2022-12-10,4,Tier3
+IDFB0858265,Industrial Area,Meerut,Uttar Pradesh,North,2018-05-25,1,Tier3
+IDFB0375718,Ring Road,Meerut,Uttar Pradesh,North,2018-08-04,2,Tier3
+IDFB0998285,MG Road,Meerut,Uttar Pradesh,North,2020-01-08,3,Tier3
+IDFB0937308,Sector 1 Extension,Meerut,Uttar Pradesh,North,2020-04-09,4,Tier3
+IDFB0132434,New Town,Meerut,Uttar Pradesh,North,2020-12-06,5,Tier3
+IDFB0176059,Commercial Complex,Meerut,Uttar Pradesh,North,2023-01-11,6,Tier3
+IDFB0219840,Main Road,Meerut,Uttar Pradesh,North,2023-08-06,7,Tier3
+IDFB0918631,New Town,Rajkot,Gujarat,West,2018-08-10,1,Tier3
+IDFB0377582,Station Road,Rajkot,Gujarat,West,2019-08-22,2,Tier3
+IDFB0902470,Industrial Area,Rajkot,Gujarat,West,2020-09-01,3,Tier3
+IDFB0717291,Cantt Area,Rajkot,Gujarat,West,2021-06-27,4,Tier3
+IDFB0589522,Central Avenue,Amritsar,Punjab,North,2018-12-29,1,Tier3
+IDFB0482122,Sector 1 Extension,Amritsar,Punjab,North,2019-12-04,2,Tier3
+IDFB0832590,Old City,Amritsar,Punjab,North,2020-10-13,3,Tier3
+IDFB0326854,Station Road,Amritsar,Punjab,North,2020-11-09,4,Tier3
+IDFB0837950,Industrial Area,Amritsar,Punjab,North,2022-04-01,5,Tier3
+IDFB0144162,Business District,Amritsar,Punjab,North,2023-09-23,6,Tier3
