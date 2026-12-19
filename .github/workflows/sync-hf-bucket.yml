@@ -19,4 +19,4 @@ jobs:
       - name: Sync repo to HF Bucket
         run: |
           export PATH="$HOME/.local/bin:$PATH"
-          hf sync ./ hf://buckets/USERNAME/BUCKET_NAME/
+          hf sync ./ hf://buckets/SattikM/scb_synthetic_portfolio
