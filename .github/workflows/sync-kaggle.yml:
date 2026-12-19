@@ -1,0 +1,32 @@
+name: Sync to Kaggle Dataset
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GIT_DEFAULT_HASH: sha256
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install Kaggle CLI
+        run: pip install kaggle
+
+      - name: Sync to Kaggle Dataset
+        run: |
+          if kaggle datasets status "${{ secrets.sattikm }}/portfolio-projects" >/dev/null 2>&1; then
+            kaggle datasets version -p ./ -m "Sync from GitHub (${{ github.sha }})" --dir-mode zip
+          else
+            kaggle datasets create -p ./ --dir-mode zip
+          fi
