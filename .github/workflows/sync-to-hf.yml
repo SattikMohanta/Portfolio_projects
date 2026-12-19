@@ -1,0 +1,22 @@
+name: Sync to Hugging Face Bucket
+
+on:
+  push:
+    branches: [main] # change to 'master' if needed
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Hugging Face CLI
+        run: curl -LsSf https://hf.co/cli/install.sh | bash
+
+      - name: Sync repo to HF Bucket
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          hf sync ./ hf://buckets/SattikM/banking_data_export
