@@ -1,9 +1,12 @@
-name: Sync to Hugging Face Bucket
+name: Sync banking_data_export
 
 on:
   push:
-    branches: [main] # change to 'master' if needed
+    branches: [main]
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   sync:
@@ -12,6 +15,8 @@ jobs:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Install Hugging Face CLI
         run: curl -LsSf https://hf.co/cli/install.sh | bash
